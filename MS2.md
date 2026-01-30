@@ -88,24 +88,14 @@
   | Question | Purpose |
   | :--- | :--- |
   | Tell me a bit about yourself and your current semester. | To understand the interviewee’s profile and academic and personal context. |
-
   | How do you currently organize your class schedule and personal activities? | To learn how the user currently manages their time and daily routines. |
-
   | How easy or difficult is it for you to coordinate schedules with friends or classmates? Can you share a recent experience? | To identify the level of difficulty in schedule coordination and gather a real example. |
-
   | What is the main problem you face when trying to meet or work with other people? | To identify the main problem from the user’s perspective. |
-
   | Why do you think this problem repeats every semester? | To understand the structural and recurring causes of the problem. |
-
   | What tools or methods do you currently use to organize yourself and coordinate with others? What works and what doesn’t? | To identify existing tools, current practices, and their limitations. |
-
-
   | How does this problem affect your academic or personal life? | To analyze the impact of the problem on well-being, performance, and relationships. |
-
   | When schedules do not align, what do you usually do? | To understand the user’s behavior when schedules do not align. |
-
   | What type of information would help you most to better organize yourself with other people? | To identify key information needs for better coordination. |
-
   | If there were an app that showed shared schedules and common free time, how would it change the way you study or socialize? | To explore the perceived value and potential impact of a digital solution. |
 
 
