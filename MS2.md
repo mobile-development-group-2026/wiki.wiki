@@ -1,6 +1,3 @@
-#  **MS2: Design Thinking** 
----
-
 # Micro Sprint 2: Design Thinking Process Practice
 
 ## 1. Selected Problems 
@@ -105,7 +102,7 @@
 
 | Member | Role | Link |
 | :--- | :--- | :--- |
-| **Andy Ortiz** | Freshman university student| [[audio link]](#/MS2) |
+| **Andy Ortiz** | Freshman university student| [[audio link]](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/ms2-design-thinking-process-practice/andy-ortiz/files/output.mp3) |
 | **Member 2** | [Role] | [[audio link]](#) |
 | **Member 3** | [Role] | [[audio link]](#) |
 | **Member 4** | [Role] | [[audio link]](#) |
