@@ -102,7 +102,7 @@
 
 | Member | Role | Link |
 | :--- | :--- | :--- |
-| **Andy Ortiz** | Freshman university student| [[audio link]](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/ms2-design-thinking-process-practice/andy-ortiz/files/output.mp3) |
+| **Andy Ortiz** | Freshman university student| [[audio link]](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/output.mp3) |
 | **Member 2** | [Role] | [[audio link]](#) |
 | **Member 3** | [Role] | [[audio link]](#) |
 | **Member 4** | [Role] | [[audio link]](#) |
@@ -246,7 +246,7 @@ It would change it a lot! It’s like *Rate My Professor*. If a rating is too lo
 
 | Member | Problem | Journey Map |
 | :--- | :--- |:--- |
-| **Andy Ortiz**<br>**Member 2**<br>**Member 3** | Student Housing & Roommates |  [[Journey map link #1]](#)
+| **Andy Ortiz**<br>**Member 2**<br>**Member 3** | Student Housing & Roommates |  [[Journey map link #1]](https://docs.google.com/gview?url=https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/journey-maps/journey-map-student-housing.pdf)
 | **Member 3**<br>**Member 4**<br>**Member 5** | Journey map 2 |  [[Journey map link #2]](#)
 
 
