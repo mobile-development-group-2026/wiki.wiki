@@ -4,8 +4,8 @@
 | Member | Problem|
 | :--- | :--- |
 | **Andy Ortiz** | Student Housing & Roommates |
-| **Member 2** | Problem description |
-| **Member 3** | Problem description |
+| **Nicole Martínez** | Food waste in Bogota |
+| **Alejandro Charry** | Univeristy gastronomic offer |
 | **Member 4** | Problem description |
 | **Member 5** | Problem description |
 | **Member 6** | Problem description |
@@ -35,26 +35,47 @@
 </details>
 
 <details>
-  <summary><b>(Member 2)</b></summary>
+  <summary><b>(Nicole Martínez)</b></summary>
 
   ### Interview Design
-  **Objective:** Validate the hypothesis that students feel "unsafe" and "uninformed" during the informal roommate search.
+  **Objective:** To learn how people think about food waste and if they would use an app to get extra food from nearby shops.
 
-  | Question | Purpose |
-  | :--- | :--- |
-  | [Insert Table Here] | [Insert Purpose Here] |
+  | Question | Purpose of the question |
+  |----------|-------------------------|
+  | Can you tell me a little about yourself? | To understand the person's background. |
+  | How often do you eat outside or buy food from restaurants? | To know their frequency of eating out. |
+  | Do you live alone or with family? | To understand their household size. |
+  | Can you tell me about the last time you saw food being thrown away? | To start the topic and understand their experience. |
+  | How do you feel when you see good food being wasted? | To build rapport and explore emotions. |
+  | Have you ever tried to get extra food from a restaurant or bakery before it closes? | To check a specific behavior. |
+  | What would be your first step if you wanted to find extra food nearby tonight? | To understand their current process. |
+  | If an app showed you nearby places with extra food, what would you want to know before using it? | To get more details about their concerns. |
+  | Would you be willing to try the app if it offered a discount? | To identify possible additional functionalities. |
+  | What if the app required you to pick up food late in the evening? | To explore willingness in different situations. |
+  | Why wouldn’t you use an app like this? | To identify possible problems. |
 
 </details>
 
 <details>
-  <summary><b>(Member 3)</b></summary>
+  <summary><b>(Alejandro Charry)</b></summary>
 
   ### Interview Design
-  **Objective:** Validate the hypothesis that students feel "unsafe" and "uninformed" during the informal roommate search.
+  **Objective:** To understand how students choose where to eat on campus, their interest in food diversity, and whether they would use an app to receive or share meal recommendations.
 
-  | Question | Purpose |
-  | :--- | :--- |
-  | [Insert Table Here] | [Insert Purpose Here] |
+  | Question | Purpose of the question |
+  |----------|-------------------------|
+  | Can you tell me a little about yourself? | To understand the person’s background (student, semester, faculty). |
+  | How often do you eat on campus during the week? | To understand eating habits on campus. |
+  | Where do you usually eat when you are at the university? | To identify commonly used food places. |
+  | How do you usually decide where to eat on campus? | To understand the current decision-making process. |
+  | Do you feel there is enough variety in the university’s gastronomic offer? Why or why not? | To explore perceptions of diversity and satisfaction. |
+  | Have you ever wanted to try a new place on campus but didn’t know what to choose? | To identify pain points related to exploration. |
+  | How do you usually find out about new food places or meals at the university? | To understand current discovery channels. |
+  | What information would you like to know before trying a new place (price, waiting time, reviews, menu, etc.)? | To identify key features for the app. |
+  | Would you trust recommendations made by other students? Why? | To explore social influence and trust. |
+  | Would you use an app that recommends food places based on your preferences or past choices? | To validate interest in the app concept. |
+  | What would stop you from using an app like this? | To identify potential barriers or concerns. |
+  | ... | ... |
 
 </details>
 
@@ -100,14 +121,14 @@
 ## 3. Individual Interview Audio Files 
 *Each member conducted an independent interview to validate our hypothesis.*
 
-| Member | Role | Link |
-| :--- | :--- | :--- |
-| **Andy Ortiz** | Freshman university student| [[audio link]](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/output.mp3) |
-| **Member 2** | [Role] | [[audio link]](#) |
-| **Member 3** | [Role] | [[audio link]](#) |
-| **Member 4** | [Role] | [[audio link]](#) |
-| **Member 5** | [Role] | [[audio link]](#) |
-| **Member 6** | [Role] | [[audio link]](#) |
+| Member | Role | Link Complete Interview | Link Summary Interview |
+| :--- | :--- | :--- | :--- |
+| **Andy Ortiz** | Freshman university student| [[audio link]](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/output.mp3) | |
+| **Nicole Martínez** | Student | [[audio link]](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview%201.m4a) | [audio link] (https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview%201%20Summary.m4a) |
+| **Alejandro Charry** | Student | [[audio link]](#) | |
+| **Member 4** | [Role] | [[audio link]](#) | |
+| **Member 5** | [Role] | [[audio link]](#) | |
+| **Member 6** | [Role] | [[audio link]](#) | |
 
 ## 4. Individual Audio Transcripts
 <details>
@@ -211,7 +232,93 @@ It would change it a lot! It’s like *Rate My Professor*. If a rating is too lo
 
 
 <details>
-<summary><b>(Member 2)</b></summary>
+<summary><b>(Nicole Martínez)</b></summary>
+Nicole
+Hi, uh, hi. First, um, if it's okay if I record the, the interview? 
+
+Isabella
+Hi. Yeah, it's okay. 
+
+Nicole
+Um, for the record, can you tell me, please, uh, what's your name, how old are you, and what do you do for a living? 
+
+Isabella
+Yeah. So I'm Isabella. I'm 20 years old, and I'm currently a college student. 
+
+Nicole
+Okay. Um, so, uh, we find a problem about food waste in Bogota, so that means that restaurants and bakeries, eh, make more food that what, um, yeah, that what they finally sell it. So, uh, we want to test if people will use an app to buy or collect extra food before it, it is wasted. So, um, how often do you eat outside or buy food from restaurants? 
+
+Isabella
+Mm, like, currently, I'm living my-- by my own, so, like, once in a week or less. 
+
+Nicole
+Okay. So do you live alone? 
+
+Isabella
+Yeah, right now I'm, I'm living by myself. 
+
+Nicole
+Okay. Um, can you tell me about the last time you saw food being thrown away? 
+
+Isabella
+Mm. Yeah, eh, actually, it was at, uh, the restaurant of the university. A lot of people, uh-- like, a lot of people don't eat all the food, so they throw it away, and also they don't sell all the plates, uh, so they just throw away the food because they don't know what to do it. So yeah, I saw it, like, last week that I went to a university restaurant. It was, like, 9:00 p.m., and they still had a lot of, of food to sell, so they just wasted it. 
+
+Nicole
+How do you feel when you see food, good food being wasted? 
+
+Isabella
+I mean, it's, it's a little bit sad. Well, not a little bit. It's, it's really sad because, uh, there's a lot of people that, uh, could use that food. Actually, like, even me, while living by myself, I could use that food for, uh, next day, making something for lunch maybe. And, uh, thinking about that there's a lot of people that really don't have something to eat, and then here we just waste food because no one buys it. It's, it's really sad. It's upsetting. 
+
+Nicole
+Mm-hmm. Um, you say that, uh, you can e-- you could use that food. So have you ever tried to get extra food from a restaurant or bakery before it closes? 
+
+Isabella
+Uh, before it closes? Uh, not really. Uh, well, I, I tried it once, like, when I started to live alone. I, I tried it once, and it, it was good. They gave me a nice plate of food. Uh, but it was too far away, so I didn't repeat it anymore. 
+
+Nicole
+Okay. What will be your first step if you want to find extra food in the original app? 
+
+Isabella
+Uh, well, where I'm living, everything closes really early, so I couldn't go outside. I would need to use, like, uh, an application like Glovo or takeaway, like Rappi, to see if there's any restaurants open, um, and try to order, like, a pizza or something like that. 
+
+Nicole
+Okay. If an app nearby places with extra food, what would you want to know before using it? 
+
+Isabella
+Uh, it could be really useful, like, uh, the quality of the food, um, the range of prices, like how expensive are they, and, uh, also the distance of the place, uh, where the food is. Like, if I, I would have to go and pick it up, or if they will bring it to me, distance is pretty relevant. Uh, well, type of food, uh... It could be good to know how, how many-- how much food is, uh, can I get from that place. Um, yeah, I think mainly that, like, pri- price, quality of the food, and amounts of it, and distance that I have to eat. 
+
+Nicole
+Okay. Will you be willing to try the app if it offered a discount? 
+
+Isabella
+Yeah, for sure. [chuckles] The cheapest, the best. 
+
+Nicole
+[chuckles] Um, what if the app required you to pick up food late in the evening? 
+
+Isabella
+I mean, it's difficult. That's the main reason why I stopped using, uh, a similar application that is here available in, in Belgium, 'cause I'm, I'm living in Belgium right now. 
+
+Nicole
+Okay. 
+
+Isabella
+Uh, there is an application that is not back in Colombia, and I think it's really good, but then, uh, you need to go out and pick food at 10:00 p.m. or 9:00 p.m.... and it's a really long distance, so when you're tired and hungry, like, uh, you don't really wanna go, uh, that far away for food. It could be nice if you could, uh, take it a little bit earlier, not when the restaurant is already closed, but like at, at 7:00 PM, I think it's fine, like, um, yeah. 
+
+Nicole
+Um, why wouldn't you use an app like this, uh, not only for the reason that you mentioned before? 
+
+Isabella
+Oh, okay. Uh, additionally, from going outside at night, uh, if it's too expensive, then- 
+
+Nicole
+Yeah, it is that. Okay. 
+
+Isabella
+I, I wouldn't, uh, use it if restaurants are pretty expensive, and if I'm not sure that the food of the quality is, is good. Um, also, if I'm not sure what the restaurant is giving to me because, uh, the app I use here, uh, that is called, uh, Too Good To Go, they don't specify what they are going to give me. Like, not even a, a possibility. They just say something general, like Asian food, or, or not even that, just like a good plate of food. So when I don't know what I'm going to eat, it's a little bit, uh, concerning that I will get something that maybe I'm allergic to or, or that I won't like. So, uh, a brief description of the possibilities that I could... Like, I think it's a must, otherwise I, I, I won't be tempted to buy any food from the app. 
+
+Nicole
+Okay. So that's all. Thank you so much!
 </details>
 
 <details>
@@ -235,8 +342,22 @@ It would change it a lot! It’s like *Rate My Professor*. If a rating is too lo
 ### Andy Ortiz (Student Housing & Roommates)
 <img width="975" height="517" alt="Screenshot 2026-01-29 at 10 13 29 PM" src="https://github.com/user-attachments/assets/84070205-b243-478f-bfb3-6c785743fede" />
 
-### Member 2
-### Member 3
+### Nicole Martínez (Food waste in Bogota)
+| Insight | What? | Why? | How? | Who? |
+  |---------|-------|------|------|------|
+  | Insight 1 | She feels frustrated and sad seeing restaurants throw away edible food, knowing she could have eaten it the next day. | As a student living alone abroad with limited budget, she values food and hates waste. | She observes waste but feels powerless because there’s no easy way to “rescue” food as a customer. | College student, lives alone on a tight budget. |
+  | Insight 2 | She tried to get surplus food once, but the location was far and pickup time was too late, so she didn’t try again. | Convenience and safety are more important than saving money or reducing waste. | She prioritizes her time and security over extra effort, even if food is cheap or free. | Same student, values convenience and personal safety. |
+  | Insight 3 | She would use an app that offers cheap food options because she eats out only once a week due to tight budget. | Saving money is a strong motivator, especially as an exchange student with limited income. | She would actively search for affordable options if they were nearby and easy to access. | A student on a tight budget who often eats out and looks for cheap deals.| 
+  | Insight 4 | Restaurant workers are forced to throw away unsold food due to store policy, even if they disagree with it. | Employees follow rules but feel conflicted about waste, especially knowing there are people in need. | They discard food at closing time, often without alternatives to redistribute it. | Restaurant employees, following protocols, possibly willing to donate if allowed. |
+
+### Alejandro Charry (University Gastronomic Offer)
+| Insight | What? | Why? | How? | Who? |
+  |---------|-------|------|------|------|
+  | Insight 1 | The student usually eats at the same well-known food places on campus and rarely tries new options. | Because she already knows what to expect from these places and does not have enough information or motivation to explore new options. Lack of visibility and guidance discourages her from trying something different. | She behaves in a routine-oriented way, choosing familiar chains and traditional restaurants. She seems cautious and avoids experimentation when it comes to food choices.| A psychology student in her ninth semester who spends a significant amount of time on campus and values certainty and familiarity in her daily decisions. |
+  | Insight 2 | The student perceives that there is enough gastronomic offer at the university, but she is not aware of most available options. | Because there is no clear or centralized way to discover all the available food places, making it hard for her to explore beyond her usual choices. | She acknowledges the diversity in theory, but in practice feels disconnected from it. Her knowledge of food options is limited to a few places she already knows. | A senior university student who is aware that options exist but lacks tools to easily access or compare them. |
+  | Insight 3 | The student relies heavily on recommendations, reviews, and prices before deciding to try a new place to eat. | Because food decisions involve money, time, and expectations, and she wants to reduce the risk of having a bad experience. | She carefully evaluates information such as prices and other people’s opinions, showing a thoughtful and selective decision-making process. | A budget-conscious student who values peer opinions and uses social proof to guide her choices. |
+  | Insight 4 | The student would be willing to use an app that recommends food places on campus based on preferences and student reviews. | Because such an app would make it easier to discover new places while still feeling confident about her choice. | She shows openness and enthusiasm toward the idea, as long as the app provides trustworthy reviews and does not overemphasize commercial or overly popular restaurants. | A digitally open student who trusts recommendations from other students and seeks practical tools to improve her campus experience. |
+
 ### Member 4
 ### Member 5
 ### Member 6
