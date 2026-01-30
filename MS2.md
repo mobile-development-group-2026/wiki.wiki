@@ -6,7 +6,7 @@
 | **Andy Ortiz** | Student Housing & Roommates |
 | **Nicole Martínez** | Food waste in Bogota |
 | **Alejandro Charry** | Univeristy gastronomic offer |
-| **Member 4** | Problem description |
+| **Juan David Ortiz Prada** | Smart Schedule |
 | **Member 5** | Problem description |
 | **Member 6** | Problem description |
 
@@ -80,14 +80,36 @@
 </details>
 
 <details>
-  <summary><b>(Member 4)</b></summary>
+  <summary><b>(Juan David Ortiz Prada)</b></summary>
 
   ### Interview Design
   **Objective:** Validate the hypothesis that students feel "unsafe" and "uninformed" during the informal roommate search.
 
   | Question | Purpose |
   | :--- | :--- |
-  | [Insert Table Here] | [Insert Purpose Here] |
+  | Tell me a bit about yourself and your current semester. | To understand the interviewee’s profile and academic and personal context. |
+
+  | How do you currently organize your class schedule and personal activities? | To learn how the user currently manages their time and daily routines. |
+
+  | How easy or difficult is it for you to coordinate schedules with friends or classmates? Can you share a recent experience? | To identify the level of difficulty in schedule coordination and gather a real example. |
+
+  | What is the main problem you face when trying to meet or work with other people? | To identify the main problem from the user’s perspective. |
+
+  | Why do you think this problem repeats every semester? | To understand the structural and recurring causes of the problem. |
+
+  | What tools or methods do you currently use to organize yourself and coordinate with others? What works and what doesn’t? | To identify existing tools, current practices, and their limitations. |
+
+
+  | How does this problem affect your academic or personal life? | To analyze the impact of the problem on well-being, performance, and relationships. |
+
+  | When schedules do not align, what do you usually do? | To understand the user’s behavior when schedules do not align. |
+
+  | What type of information would help you most to better organize yourself with other people? | To identify key information needs for better coordination. |
+
+  | If there were an app that showed shared schedules and common free time, how would it change the way you study or socialize? | To explore the perceived value and potential impact of a digital solution. |
+
+
+
 
 </details>
 
@@ -326,7 +348,48 @@ Okay. So that's all. Thank you so much!
 </details>
 
 <details>
-<summary><b>(Member 4)</b></summary>
+<summary><b>(Juan David Ortiz Prada)</b></summary>
+Juan David: Tell me a bit about yourself and your current semester.
+
+Mariana: My name is Mariana Osorio. I am currently studying Finance and Systems Engineering, and I am in my eighth semester of Finance. This semester, my academic workload consists of my Finance internship and six emphasis credits that I had pending. I enrolled these credits as coterminal courses, meaning they are master’s-level subjects that I will divide: one in the first half of the semester and the other in the second half. Because of this, my class schedule is basically a workday schedule, from eight in the morning to five in the afternoon, and additionally, once a week I have a class from six to ten at night.
+
+Juan David: How do you currently organize your class schedule and personal activities?
+
+Mariana: Regarding my personal activities, I like going to the gym, swimming, and spending time with friends. I do these activities during the time I have outside of my class schedule. I usually prefer to work out in the morning, and at night is when I meet with my friends.
+
+Juan David: How easy or difficult is it for you to coordinate schedules with friends or classmates? Can you tell me about a recent experience?
+
+Mariana: Coordinating schedules with my friends or classmates depends a lot on the purpose of the meeting. If it is for class work, it is quite complicated, since many times they are people I do not know very well or whose schedules and extracurricular activities I am not aware of. For this reason, coordinating in-person meetings is difficult, and we usually end up meeting virtually at night. On the other hand, with my friends it is a bit easier because we already know our schedules better, and we can meet for lunch, in the afternoon, or during a break between classes.
+
+A recent experience was at the end of last semester, when I had to work in a group of seven people. Coordinating everyone was very complicated, especially because we did not know each other well; I only knew two of the seven people. We held virtual meetings, and even then it was difficult to get everyone to connect, since some had activities like sports training until ten at night. Connecting at eleven was very difficult, so many times we met at seven without that person and then had to update them afterward.
+
+Juan David: What is the main problem you face when trying to meet or work with other people?
+
+Mariana: The main problem I encounter is the diversity of schedules that people have, which makes it very difficult to find a common time. Additionally, in virtual meetings there are people who connect but do not really stay engaged, since they get up to do other things and do not fulfill the purpose of the meeting.
+
+Juan David: Why do you think this problem repeats every semester?
+
+Mariana: This problem repeats because university schedules are not like school schedules, where everyone finished at the same time. Each person has different additional responsibilities: some work, others are high-performance athletes, others prioritize family or social activities. This diversity of responsibilities makes it very difficult to coordinate a time when everyone can connect or meet in person.
+
+Juan David: What tools or methods do you currently use to organize yourself and coordinate with others? What works and what doesn’t?
+
+Mariana: Regarding organizational tools, I really do not know many. In some classes we have used Gantt charts to divide tasks and set deadlines, and we work with sprints where we update the group on what has been done and what will be done for the next meeting. However, I do not know of specific applications that help organize this type of coordination.
+
+Juan David: How does this problem affect your academic or personal life?
+
+Mariana: This problem mainly affects me in terms of stress, since many people leave everything until the last minute. This also affects performance, because working under pressure does not allow things to turn out in the best way. In addition, it impacts relationships and leads to wasted time, since meetings are sometimes canceled or academic meetings are prioritized that ultimately do not take place, which means missing out on time with friends. In some cases, conflicts within the group can even arise and affect friendships.
+
+Juan David: When schedules do not align, what do you usually do?
+
+Mariana: When schedules do not align, for example in a group of four people where only three can meet, what we do is move forward and then update the person who could not attend. We cannot always stop just because someone cannot make it, so we choose to share the information afterward.
+
+Juan David: What information would help you most to better organize yourself with other people?
+
+Mariana: To better organize myself with other people, it would help me to have access to their schedules and extracurricular activities, so I could clearly know when they are available and when they are not. I am not sure what other type of information could be helpful, but I think that would be a good starting point.
+
+Juan David: If there were an app that showed shared schedules and common free time, how would it change the way you study or socialize?
+
+Mariana: If an application like that existed, I would definitely use it, because it would change the way I study and socialize. I would have a much clearer idea of when I have study meetings and when I can meet with friends, which would allow me to have my time much more organized and structured and reduce wasted time.
 </details>
 
 <details>
@@ -358,7 +421,15 @@ Okay. So that's all. Thank you so much!
   | Insight 3 | The student relies heavily on recommendations, reviews, and prices before deciding to try a new place to eat. | Because food decisions involve money, time, and expectations, and she wants to reduce the risk of having a bad experience. | She carefully evaluates information such as prices and other people’s opinions, showing a thoughtful and selective decision-making process. | A budget-conscious student who values peer opinions and uses social proof to guide her choices. |
   | Insight 4 | The student would be willing to use an app that recommends food places on campus based on preferences and student reviews. | Because such an app would make it easier to discover new places while still feeling confident about her choice. | She shows openness and enthusiasm toward the idea, as long as the app provides trustworthy reviews and does not overemphasize commercial or overly popular restaurants. | A digitally open student who trusts recommendations from other students and seeks practical tools to improve her campus experience. |
 
-### Member 4
+### Juan David Ortiz Prada. Smart Schedule
+| Insight | What? | Why? | How? | Who? |
+|---------|-------|------|------|------|
+| Insight 1 | Coordinating schedules for group work is consistently difficult because finding a common time slot is rare. | University students have very different responsibilities such as work, sports, family, and social activities, which fragment their availability. | She attempts to schedule meetings at night or virtually, often without full group attendance. | University student with a high academic load and multiple extracurricular and personal commitments. |
+| Insight 2 | Group meetings often happen without all members present, leading to inefficiency and frustration. | There is no visibility into others’ real availability or constraints, making coordination based on assumptions. | She proceeds with partial attendance and later updates absent members. | Student working in group projects with classmates she does not know well. |
+| Insight 3 | Existing tools help organize tasks but fail to support schedule coordination between people. | Tools like Gantt charts and sprints focus on task distribution rather than shared time availability. | She separates task planning from meeting coordination, creating additional friction. | Student familiar with academic project management methods but lacking scheduling support. |
+| Insight 4 | Poor schedule coordination increases stress and negatively affects academic performance and relationships. | Last-minute work and unproductive meetings generate pressure, wasted time, and interpersonal conflict. | She sacrifices personal time or attends inefficient meetings to meet academic requirements. | Highly engaged student balancing academic, social, and personal life. |
+| Insight 5 | A shared scheduling app could significantly improve time management and reduce wasted time. | Clear visualization of shared schedules would simplify decision-making and coordination. | She would use an app that shows common free time to better plan study and social activities. | Digitally open university student who frequently coordinates with multiple people. |
+
 ### Member 5
 ### Member 6
 
@@ -367,8 +438,8 @@ Okay. So that's all. Thank you so much!
 
 | Member | Problem | Journey Map |
 | :--- | :--- |:--- |
-| **Andy Ortiz**<br>**Member 2**<br>**Member 3** | Student Housing & Roommates |  [[Journey map link #1]](https://docs.google.com/gview?url=https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/journey-maps/journey-map-student-housing.pdf)
-| **Member 3**<br>**Member 4**<br>**Member 5** | Journey map 2 |  [[Journey map link #2]](#)
+| **Andy Ortiz**<br>**Juan David Ortiz**<br>**Juan Esteban Quiroga** | Student Housing & Roommates |  [[Journey map link #1]](https://docs.google.com/gview?url=https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/journey-maps/journey-map-student-housing.pdf)
+| **Nicole Martinez**<br>**Alejandro Charry**<br>**Jeronimo** | Journey map 2 |  [[Journey map link #2]](#)
 
 
 ## 7. Brainstorming Process
