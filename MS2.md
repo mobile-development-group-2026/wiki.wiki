@@ -124,7 +124,7 @@
 | Member | Role | Link Complete Interview | Link Summary Interview |
 | :--- | :--- | :--- | :--- |
 | **Andy Ortiz** | Freshman university student| [[audio link]](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/output.mp3) | |
-| **Nicole Martínez** | Student | [[audio link]](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview%201.m4a) | [[audio link]] (https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview%201%20Summary.m4a) |
+| **Nicole Martínez** | Student | [[audio link]](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview%201.m4a) | [[audio link]](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview%201%20Summary.m4a) |
 | **Alejandro Charry** | Student | [[audio link]](#) | |
 | **Member 4** | [Role] | [[audio link]](#) | |
 | **Member 5** | [Role] | [[audio link]](#) | |
