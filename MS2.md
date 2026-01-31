@@ -160,7 +160,7 @@ Validate the hypothesis that students experience long, frustrating, and ineffici
 | :--- | :--- | :--- | :--- |
 | **Andy Ortiz** | Freshman university student| [[audio link]](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/output.mp3) | [[audio link]](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/summary.wav) |
 | **Nicole Martínez** | Student | [[audio link]](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview%201.m4a) | [[audio link]](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview%201%20Summary.m4a) |
-| **Alejandro Charry** | Student | [[audio link]](#) | |
+| **Alejandro Charry** | Student | [[audio link]](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms2-design-thinking-process-practice/Interview-2%20Alejandro.mp3) | [[audio link]](#)|
 | **Juan David Ortiz Prada** | Student | [[audio link]](https://github.com/user-attachments/assets/c1dcce1e-6634-4d21-85d5-a3ef8ad4deec) | [[audio link]](https://github.com/user-attachments/assets/24006485-6e01-4a96-b767-1412282b253f)|
 | **Ali Cifci** | Student | [[audio link]](sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/moviles_audio.m4a) | [[audio link]](sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/mov_corte.m4a)|
 | **Juan Esteban Quiroga** | Student | [[audio link]](https://youtu.be/ItoItuxVJ2M) |[[audio link]](https://youtu.be/6TuvHhX9o30) |
@@ -357,7 +357,69 @@ Okay. So that's all. Thank you so much!
 </details>
 
 <details>
-<summary><b>(Member 3)</b></summary>
+<summary><b>(Alejandro Charry)</b></summary>
+
+### Interview: Univeristy gastronomic offer
+
+**Alejandro Charry:** Ok, primero de todo, muchas gracias por aceptar hacer esta entrevista conmigo. Antes de comenzar, me gustaría saber si aceptaste ser grabada para esta entrevista.
+
+**Nailin:** Sí, no tengo problema.
+
+**Alejandro Charry:** Ok, gracias. Y la segunda pregunta antes de comenzar es si prefieres ir en inglés o si quieres hacerlo en español.
+
+**Nailin:** Me gustaría hablar en español, por favor.
+
+**Alejandro Charry:** Ok, muchas gracias. Entonces, la primera pregunta es que me cuentes un poco sobre ti. ¿Cuál es tu nombre, tu ocupación, si estudias en qué semestre vas y la carrera?
+
+**Nailin:** Bueno, mi nombre es Nailin, estudio psicología y ya voy en octavo semestre.
+
+**Alejandro Charry:** Perfecto, muchas gracias. La segunda pregunta es ¿qué tan seguido comes en el campus o pues en la universidad en general?
+
+**Nailin:** Suele ser seguido, aunque a veces como que evito comer ahí.
+
+**Alejandro Charry:** Ok, ok. Y cuando decides comer en la universidad, usualmente ¿cuáles son tus opciones?
+
+**Nailin:** Por lo general son como cadenas conocidas, como Crepes & Waffles, Baku y pues a veces en Montserrat. Es que es como un restaurante tipo corrientazo.
+
+**Alejandro Charry:** Ok, ok. ¿Y como qué factor o qué te lleva a escoger el lugar en donde quieres comer cuando comes en la universidad?
+
+**Nailin:** Bueno, generalmente es porque ya es conocido, como que ya he ido ahí antes, pero en sí como que no conozco muchos lugares fuera de los que ya mencioné, porque pues generalmente voy a ir a esos, no intento probar cosas nuevas.
+
+**Alejandro Charry:** ¿Y sientes que en la universidad y sus alrededores hay como suficiente oferta gastronómica? ¿Hay diferentes lugares de donde escoger?
+
+**Nailin:** Pues sí, sí creo que sí, pero pues no conozco muchos tampoco.
+
+**Alejandro Charry:** Ok, bueno seguido a esa respuesta que me acabas de dar, ¿sientes que alguna vez has querido probar un lugar nuevo pero no sabes cómo escoger?
+
+**Nailin:** Sí, muchas veces.
+
+**Alejandro Charry:** Ok. La siguiente pregunta sería Usualmente, ¿cómo descubres nuevos lugares de comida? Sí, ¿qué te hace como decidir que vas a ir a un nuevo lugar?
+
+**Nailin:** Por lo general, es por recomendaciones de mis amigos o por publicidad que puedo ver. Siempre me hace pensar mucho como en las reseñas.
+
+**Alejandro Charry:** Ok ok relacionada a esa respuesta pues qué tipo de información te gustaría saber sobre un lugar antes de probarlo por ejemplo los precios, si tienes que esperar mucho, las reseñas de las personas, el menú como qué tipo de información te gustaría saber antes de...
+
+**Nailin:** Pues sí, primero el menú y también los precios. Y ya con eso puedes ver qué es lo que opina la gente generalmente del lugar.
+
+**Alejandro Charry:** Ok, perfecto. Y basado en lo que opina la gente, ¿confiarías en las recomendaciones que te puedan hacer otros estudiantes?
+
+**Nailin:** Sí, sí.
+
+**Alejandro Charry:** Ok, perfecto. Y si existiera una aplicación que te ayudara con eso, ¿usarías esa aplicación que recomienda lugares para comer basado en tus preferencias o en la preferencia de otros estudiantes?
+
+**Nailin:** Sí, totalmente.
+
+**Alejandro Charry:** Ok, perfecto. Y ya mi última pregunta sería ¿cuál sería un factor para que decidieras dejar de usar esta aplicación?
+
+**Nailin:** Quizás porque las reseñas no sean confiables o porque tengan como los mismos restaurantes que ya todo el mundo conoce.
+
+**Alejandro Charry:** Ok, como que se le dé mucho foco a restaurantes comerciales.
+
+**Nailin:** Sí, exacto.
+
+**Alejandro Charry:** Ok, perfecto. Bueno, muchísimas gracias Nailin, esas eran todas mis preguntas por el día de hoy. Te agradezco mucho por el espacio y por haber compartido tus opiniones conmigo.
+
+**Nailin:** Ok, gracias a ti.
 </details>
 
 <details>
