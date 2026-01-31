@@ -445,7 +445,14 @@ Thank you. (9:51) You're welcome.
 | Insight 4 | Poor schedule coordination increases stress and negatively affects academic performance and relationships. | Last-minute work and unproductive meetings generate pressure, wasted time, and interpersonal conflict. | She sacrifices personal time or attends inefficient meetings to meet academic requirements. | Highly engaged student balancing academic, social, and personal life. |
 | Insight 5 | A shared scheduling app could significantly improve time management and reduce wasted time. | Clear visualization of shared schedules would simplify decision-making and coordination. | She would use an app that shows common free time to better plan study and social activities. | Digitally open university student who frequently coordinates with multiple people. |
 
-### Member 5
+### Ali Cifci  Application for real-time classroom availability
+| Insight | What? | Why? | How? | Who? |
+|---------|-------|------|------|------|
+| Insight 1 | Students frequently need a place to study between classes but struggle to find one. | Long schedules with gaps of 1–2 hours make it impractical to go home. | He looks for places on campus during free time between classes. | University student with long on-campus schedules (eighth-semester student). |
+| Insight 2 | Libraries are often noisy and overcrowded, reducing their usefulness as study spaces. | High student concentration during peak hours leads to noise and lack of silence. | He avoids certain library areas or struggles to concentrate when studying there. | Student who values quiet environments for studying. |
+| Insight 3 | Classrooms are avoided because their availability duration is uncertain. | Students do not know how long a classroom will remain empty before a class starts. | He chooses not to settle in classrooms to avoid being displaced shortly after. | Student who needs predictability to organize study time. |
+| Insight 4 | Searching for a study space reduces productivity rather than causing stress. | Time spent organizing and relocating interrupts focus and workflow. | He spends 15–20 minutes organizing himself before starting to study. | Student who adapts calmly but loses productive time. |
+| Insight 5 | The problem is worse during midday and early afternoon. | CPeak campus activity increases competition for spaces. | He avoids searching during these hours when possible. | Student attending classes mostly during daytime hours. |
 ### Member 6
 
 ## 6. Group Journey Maps
