@@ -426,7 +426,127 @@ Thank you. (9:51) You're welcome.
 </details>
 
 <details>
-<summary><b>(Member 6)</b></summary>
+<summary><b>(Juan Esteban Quiroga)</b></summary>
+### Interview Transcript: Sustainable transportation on a university campus
+
+**Juan Quiroga:**  
+Bueno, estamos acá con Juana Callejas. ¿Podrías decirme qué estudias y en qué semestre vas?
+
+**Juana Callejas:**  
+Estudio química en séptimo semestre y biología en quinto.
+
+---
+
+**Juan Quiroga:**  
+Ahora entrando más en materia, ¿cómo sueles desplazarte hacia el campus?
+
+**Juana Callejas:**  
+Siempre en TransMilenio. Eventualmente en SITP, pero principalmente TransMilenio.
+
+---
+
+**Juan Quiroga:**  
+¿Y desde el campus también?
+
+**Juana Callejas:**  
+Sí.
+
+---
+
+**Juan Quiroga:**  
+¿Con qué frecuencia vienes al campus en una semana?
+
+**Juana Callejas:**  
+Cinco días. Los sábados no.
+
+---
+
+**Juan Quiroga:**  
+¿Normalmente te desplazas sola o con otras personas?
+
+**Juana Callejas:**  
+Siempre voy sola. A veces me encuentro personas en TransMilenio y caminamos juntos el trayecto que es caminable.
+
+---
+
+**Juan Quiroga:**  
+¿Puedes contarme sobre las dificultades que enfrentas al desplazarte desde y hacia el campus?
+
+**Juana Callejas:**  
+Es muy cansón. Me programo para salir a cierta hora previendo retrasos del TransMilenio, pero aun así llego tarde. Incluso saliendo más de una hora antes, siempre hay retrasos.
+
+---
+
+**Juan Quiroga:**  
+¿Qué opinas sobre el impacto ambiental del transporte en el campus?
+
+**Juana Callejas:**  
+Las emisiones son bastante altas, tanto del transporte público como del privado. Hay muchos carros y las emisiones son muy significativas.
+
+---
+
+**Juan Quiroga:**  
+¿Has probado compartir carro, usar transporte compartido o venir en bicicleta?
+
+**Juana Callejas:**  
+En bicicleta no, porque no tengo y además queda muy lejos. Compartir carro es complicado porque por el sector donde vivo pasan pocas rutas muy temprano y se llenan rápido.
+
+---
+
+**Juan Quiroga:**  
+¿Cuál sería tu primer paso si quisieras una forma más sostenible de llegar al campus?
+
+**Juana Callejas:**  
+Vivir más cerca. La bicicleta sería ideal, pero la distancia lo hace difícil.
+
+---
+
+**Juan Quiroga:**  
+Si una app te ayudara a coordinar viajes compartidos, ¿te interesaría usarla?
+
+**Juana Callejas:**  
+Sí, sí podría ser.
+
+---
+
+**Juan Quiroga:**  
+¿Qué tan interesada estarías en usar bicicletas o scooters eléctricos?
+
+**Juana Callejas:**  
+Me interesan los scooters, porque minimizan el gasto energético desde mi casa hasta acá.
+
+---
+
+**Juan Quiroga:**  
+¿Y si la app te ayudara a ahorrar dinero?
+
+**Juana Callejas:**  
+Completamente sí. Me interesaría muchísimo.
+
+---
+
+**Juan Quiroga:**  
+¿Y si usar transporte sostenible implicara un mayor costo en tiempo?
+
+**Juana Callejas:**  
+Es un costo aceptable. Prefiero gastar más tiempo que contaminar más. Es muy importante cuidar los recursos naturales.
+
+---
+
+**Juan Quiroga:**  
+¿Por qué no usarías una app como esta?
+
+**Juana Callejas:**  
+Principalmente por los costos. Si generara gastos adicionales como una suscripción, podría no usarla. Pero de resto, sí la usaría.
+
+---
+
+**Juan Quiroga:**  
+Muchas gracias.
+
+**Juana Callejas:**  
+Bueno.
+
 </details>
 
 ## 5. Methodology: What, How, Why, Who
