@@ -427,7 +427,7 @@ Thank you. (9:51) You're welcome.
 
 <details>
 <summary><b>(Juan Esteban Quiroga)</b></summary>
- ### Interview Transcript: Sustainable transportation on a university campus
+ ### Interview: Sustainable transportation on a university campus
 
 **Juan Quiroga:**  
 Bueno, estamos acá con Juana Callejas. ¿Podrías decirme qué estudias y en qué semestre vas?
