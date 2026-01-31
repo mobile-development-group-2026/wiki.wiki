@@ -7,7 +7,7 @@
 | **Nicole Martínez** | Food waste in Bogota |
 | **Alejandro Charry** | Univeristy gastronomic offer |
 | **Juan David Ortiz Prada** | Smart Schedule |
-| **Member 5** | Problem description |
+| **Ali Cifci** | Application for real-time classroom availability at Universidad de los Andes |
 | **Member 6** | Problem description |
 
 ## 2. Individual Interview Structures 
@@ -105,14 +105,23 @@
 
 
 <details>
-  <summary><b>(Member 5)</b></summary>
+  <summary><b>(Ali Cifci)</b></summary>
 
   ### Interview Design
   **Objective:** Validate the hypothesis that students feel "unsafe" and "uninformed" during the informal roommate search.
 
   | Question | Purpose |
   | :--- | :--- |
-  | [Insert Table Here] | [Insert Purpose Here] |
+  | Can you tell me a bit about yourself and your daily routine at the university? | Get to know the interviewee and understand their context as a student. |
+  | How often do you look for a place to study between classes? |Understand how common the problem is in the interviewee’s daily life. |
+  | What difficulties do you usually face when trying to find an empty classroom or study space on campus? | Identify the main pain points related to the problem. |
+  | How do you currently decide where to go when you need a quiet place to study? | Understand current behaviors and strategies used by students. |
+  | Have you ever wasted time walking around campus looking for an available classroom? Can you describe that experience? | TCapture emotions, frustration, and inefficiencies caused by the problem. |
+  | How does this situation affect your productivity or stress levels during the day?| Understand the emotional and academic impact of the problem. |
+  | At what times do you think this problem is worse (for example, peak hours)? | Identify critical moments when the solution would be most valuable. |
+  | Are you aware of any tools or websites that show classroom availability, such as the one created by Open Source Uniandes? | Identify existing solutions and prior knowledge. |
+  | If there were a mobile or web application showing real-time classroom availability, how useful would it be for you? | Validate the relevance of the proposed solution. |
+  | What features would you expect or need in such an application? | Gather user requirements and desired functionalities. |
 
 </details>
 
