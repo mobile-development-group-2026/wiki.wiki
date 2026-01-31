@@ -479,7 +479,7 @@ Thank you. (9:51) You're welcome.
 
 
 ## 7. Brainstorming Process
-
+[[Brainstorming link]](https://docs.google.com/gview?url=https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/brainstorming.pdf)
 ## 8. Prototype
 
 
