@@ -604,7 +604,7 @@ Bueno.
 | Member | Problem | Journey Map |
 | :--- | :--- |:--- |
 | **Andy Ortiz**<br>**Juan David Ortiz**<br>**Juan Esteban Quiroga** | Student Housing & Roommates |  [[Journey map link #1]](https://docs.google.com/gview?url=https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms2-design-thinking-process-practice/journey-maps/journey-map-student-housing.pdf)
-| **Nicole Martinez**<br>**Alejandro Charry**<br>**ali cifci** | Journey map 2 |  [[Journey map link #2]](sprint-1/ms2-design-thinking-process-practice/journey-maps/Journey map 2.pdf)
+| **Nicole Martinez**<br>**Alejandro Charry**<br>**ali cifci** | Journey map 2 |  [[Journey map link #2]](https://github.com/mobile-development-group-2026/wiki/blob/551a2bd98ef1d2bf220b62d044ea90fa6c64d04c/sprint-1/ms2-design-thinking-process-practice/journey-maps/Journey%20map%202.pdf)
 
 
 ## 7. Brainstorming Process
