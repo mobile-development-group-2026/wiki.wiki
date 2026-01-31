@@ -8,7 +8,7 @@
 | **Alejandro Charry** | Univeristy gastronomic offer |
 | **Juan David Ortiz Prada** | Smart Schedule |
 | **Ali Cifci** | Application for real-time classroom availability at Universidad de los Andes |
-| **Member 6** | Problem description |
+| **Juan Esteban Quiroga** | Sustainable transportation on a university campus |
 
 ## 2. Individual Interview Structures 
 
@@ -126,14 +126,28 @@
 </details>
 
 <details>
-  <summary><b>(Member 6)</b></summary>
+  <summary><b>(Juan Esteban Quiroga)</b></summary>
 
   ### Interview Design
-  **Objective:** Validate hypothesis that students feel overwhelmed and stressed during the informal roommate search process
 
-  | Question | Purpose |
-  | :--- | :--- |
-  | [Insert Table Here] | [Insert Purpose Here] |
+**Objective:**  
+Validate the hypothesis that students experience long, frustrating, and inefficient commutes to campus and would be willing to adopt sustainable transportation solutions if they are accessible, affordable, and reliable.
+
+| Question | Purpose |
+|----------|---------|
+| Can you tell us about yourself and your role at the university? | Get to know the person and establish their academic context. |
+| How do you usually commute to and from campus? | Understand current transportation habits. |
+| How often do you come to campus during a typical week? | Identify commuting frequency and dependency on transportation. |
+| Do you usually commute alone or with others? | Explore opportunities for ride sharing or carpooling. |
+| Can you walk us through your daily commute to campus? | Identify pain points and inefficiencies in the commuting journey. |
+| What are the main difficulties you experience when traveling to campus? | Surface key problems such as delays, congestion, or fatigue. |
+| How do you feel about the environmental impact of transportation on campus? | Assess environmental awareness and sustainability concerns. |
+| Have you ever tried carpooling, biking, or other shared transportation options? | Understand past experience with sustainable alternatives. |
+| What would be your first step if you wanted a more sustainable way to get to campus? | Identify perceived accessibility of sustainable options. |
+| If an app helped you coordinate shared transportation, how would that affect your decision? | Test interest in a digital coordination solution. |
+| How would your decision change if the app helped you save money? | Evaluate the importance of financial incentives. |
+| What if using sustainable transportation meant longer travel times? | Explore willingness to accept trade-offs. |
+| What would prevent you from using an app like this? | Identify barriers, risks, and deal-breakers. |
 
 </details>
 
