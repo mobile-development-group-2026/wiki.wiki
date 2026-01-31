@@ -163,7 +163,7 @@ Validate the hypothesis that students experience long, frustrating, and ineffici
 | **Alejandro Charry** | Student | [[audio link]](#) | |
 | **Juan David Ortiz Prada** | Student | [[audio link]](https://github.com/user-attachments/assets/c1dcce1e-6634-4d21-85d5-a3ef8ad4deec) | [[audio link]](https://github.com/user-attachments/assets/24006485-6e01-4a96-b767-1412282b253f)|
 | **Ali Cifci** | Student | [[audio link]](sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/moviles_audio.m4a) | [[audio link]](sprint-1/ms2-design-thinking-process-practice/andy-ortiz/files/mov_corte.m4a)|
-| **Juan Esteban Quiroga** | Student | [[audio link]](https://youtu.be/ItoItuxVJ2M) | |
+| **Juan Esteban Quiroga** | Student | [[audio link]](https://youtu.be/ItoItuxVJ2M) |[[audio link]](https://youtu.be/6TuvHhX9o30) |
 
 ## 4. Individual Audio Transcripts
 <details>
