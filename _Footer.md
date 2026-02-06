@@ -1,9 +1,6 @@
 <div align="center">
 
 
-👥 **Team**  
-Andy Ortiz · Nicole Martínez · Alejandro Charry ·  
-Juan David Ortiz Prada · Ali Ciftçi · Juan Esteban Quiroga
 
 <br/>
 
