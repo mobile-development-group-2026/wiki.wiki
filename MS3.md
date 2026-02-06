@@ -64,6 +64,13 @@
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/replace-me-3.png)
 </details>
 
+<details>
+  <summary><b>Persona diagram #3 (Alec)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/replace-me-3.png)
+</details>
+
+
 ## 5. Description of solution 
 
 <details>
