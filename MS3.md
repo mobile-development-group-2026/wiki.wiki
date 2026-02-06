@@ -3,10 +3,10 @@
 <details>
   <summary><b>Brainstorming process</b></summary>
 
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/brainstorming/1.png)
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/brainstorming/2.png)
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/brainstorming/3.png)
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/brainstorming/4.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/brainstorming/5.png)
 
 </details>
 
