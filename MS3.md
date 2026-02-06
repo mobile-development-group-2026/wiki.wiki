@@ -61,7 +61,7 @@
 <details>
   <summary><b>Persona diagram #2 (Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/replace-me-3.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/04-persona-diagrams/diagram-2.png)
 </details>
 
 <details>
