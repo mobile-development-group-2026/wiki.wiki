@@ -1,9 +1,7 @@
 # 📱 Mobile Development Group — Wiki
 
 Welcome to the **Mobile Development Group 2026** wiki.  
-This space centralizes our **micro sprints, design thinking artifacts, and technical documentation**.
 
----
 
 ## Micro Sprints
 
