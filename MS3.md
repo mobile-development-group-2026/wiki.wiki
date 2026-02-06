@@ -54,8 +54,6 @@
   <summary><b>Persona diagram #1 (Nicole)</b></summary>
 
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/04-persona-diagrams/diagram-1/1.png)
-
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/04-persona-diagrams/diagram-1/2.png)
 </details>
 
 <details>
