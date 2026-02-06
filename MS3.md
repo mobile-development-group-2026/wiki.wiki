@@ -17,6 +17,7 @@
 
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/empathy-map-nicole.png)
 </details>
+
 ## 3. Empathy maps
 <details>
   <summary><b>Empathy map #1 (Nicole)</b></summary>
