@@ -22,7 +22,7 @@
 <details>
   <summary><b>Empathy map #1 (Nicole)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/empathy-map-nicole.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/Empathy%20map-%20Nicole.jpg)
 </details>
 
 <details>
