@@ -32,7 +32,7 @@
 </details>
 
 <details>
-  <summary><b>Empathy map #3 (Alec, Jeronimo, Andy, Nicole, Juan David, Esteban) </b></summary>
+  <summary><b>Empathy map #3 (Alec, Ali, Andy, Nicole, Juan David, Esteban) </b></summary>
 
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/replace-me-1.png)
 </details>
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-  <summary><b>Empathy map #5 (Jeronimo)</b></summary>
+  <summary><b>Empathy map #5 (Ali)</b></summary>
 
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/replace-me-3.png)
 </details>
