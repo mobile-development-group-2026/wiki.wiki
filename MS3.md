@@ -65,7 +65,7 @@
 <details>
   <summary><b>Persona diagram #3 (Alec)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/replace-me-3.png)
+<img width="1522" height="1636" alt="Copia de Diagrama sin título drawio" src="https://github.com/user-attachments/assets/19841e77-1a2c-4353-a0d6-11902ec5ccc4" />
 </details>
 
 
