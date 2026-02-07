@@ -34,7 +34,7 @@
 <details>
   <summary><b>Empathy map #3 (Alejandro, Ali, Andy, Nicole, Juan David, Esteban) </b></summary>
 
-![Copy of Detailed Empathy Map With Personas_page-0001](https://github.com/user-attachments/assets/a5a074d7-a440-4464-b484-ee4867be704a)
+<img width="1000" height="900" alt="image" src="https://github.com/user-attachments/assets/1df59e27-1ffa-4b4c-97e5-b8d0702b4e89" />
 
 </details>
 
