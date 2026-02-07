@@ -24,7 +24,7 @@ The Finance Tracker appeared practical but too basic, with limited opportunities
 
 In contrast, the Student Housing Trust Bridge, later refined into a roommate-matching platform for the university community, stood out during the convergence process. Interviews revealed that students face a complex and often stressful process when searching not only for housing but also for trustworthy roommates. This problem has a direct impact on students’ financial stability, safety, and overall university experience.
 
-Moreover, this idea offers a broad range of potential features, such as identity verification, compatibility matching, review systems, and secure communication channels. Compared to the alternatives, which only addressed fragments of student needs, this proposal provides a more comprehensive solution. The team also demonstrated high levels of engagement and creativity when discussing possible functionalities, which is an important factor for sustaining motivation throughout the semester project.
+Most important of all, this idea offers a broad range of potential features, such as identity verification, compatibility matching, review systems, and secure communication channels. Compared to the alternatives, which only addressed fragments of student needs, this proposal provides a more comprehensive solution. The team also demonstrated high levels of engagement and creativity when discussing possible functionalities, which is an important factor for sustaining motivation throughout the semester project.
 
 </details>
 
