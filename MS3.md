@@ -28,7 +28,7 @@
 <details>
   <summary><b>Empathy map #2 (Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/empathy-map-andy.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/9c05a5b9c47133c538a3fba8089e739f69d51ef7/sprint-1/ms3-defining-a-solution/03-empathy-maps/empathy_mapAli.png)
 </details>
 
 <details>
