@@ -75,13 +75,13 @@
 <details>
   <summary><b>Solution description (Andy, Alejandro)</b></summary>
  
-> The problem of finding student housing is made worse by scattered information, lack of trust, and poor ways to match roommates. Students often have to jump between social media, leasing offices, and informal contacts, while making fast decisions with very limited information.
-> 
-> The solution is a student housing and roommate-matching platform that brings these steps together in one place. The platform would support two main account types: students looking for roommates and housing, and landlords offering available units. All users would go through a basic identity and student verification process to increase trust and reduce unsafe interactions.
+>Finding student housing is often a stressful and inefficient process due to fragmented information, limited transparency, and unreliable roommate matching. Students are forced to navigate multiple platforms such as social media groups, leasing offices, and informal referrals, while making important decisions with little verified information and limited time.
 >
-> To help users narrow down options, the platform would include an intake questionnaire and a search and filtering system based on lifestyle preferences, budget, location, and housing needs. A map view would allow students to see housing locations alongside rent prices, making it easier to compare options visually.
-> 
-> To address compatibility and trust, the platform would include a roommate review system, where users can leave feedback at the end of a lease cycle, similar to how students review professors. This helps future users make better-informed decisions. Additional features such as short-term subletting options, promotions from landlords, and a simple contract and rent payment flow would help cover common real-world housing situations.
+>This solution proposes a centralized student housing and roommate-matching platform that brings the entire process together in one trusted space. The platform supports two primary user types: students searching for housing or roommates, and landlords offering available units. To improve safety and reliability, all users complete a basic identity and student verification process before accessing the platform.
 >
-> Overall, the platform reduces stress by centralizing housing search, improving trust, and helping students find compatible roommates and suitable housing more efficiently.
+>To help users narrow down their options, the platform uses an intake questionnaire combined with advanced search and filtering tools based on budget, location, lifestyle preferences, and housing needs. An interactive map view displays available listings alongside rental prices, allowing students to visually compare options and make faster, better-informed decisions.
+>
+>Trust and compatibility are further strengthened through a roommate review system, where users can leave feedback at the end of a lease period, similar to how students evaluate professors. This system promotes accountability and helps future users assess potential roommates beyond basic profile information. Additional features such as short-term subletting, landlord promotions, and a simplified contract and rent payment flow address common real-world housing scenarios faced by students.
+>
+>Overall, the platform reduces stress by centralizing information, improving trust, and enabling smarter matches between students, roommates, and housing options, allowing users to secure housing more efficiently and with greater confidence.
 </details>
