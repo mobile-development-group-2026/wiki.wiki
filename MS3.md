@@ -40,7 +40,7 @@
 <details>
   <summary><b>Empathy map #4 (Esteban)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/replace-me-2.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/empathy%20map%20Juan%20Quiroga.png)
 </details>
 
 <details>
