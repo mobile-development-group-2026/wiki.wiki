@@ -46,7 +46,7 @@
 <details>
   <summary><b>Empathy map #5 (Ali)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/blob/a78fc82215d7a71d7eae6ea4daca66e735b3b369/sprint-1/ms3-defining-a-solution/empathy_mapAli.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/blob/9c05a5b9c47133c538a3fba8089e739f69d51ef7/sprint-1/ms3-defining-a-solution/03-empathy-maps/empathy_mapAli.png)
 </details>
 
 ## 4. Persona diagrams 
