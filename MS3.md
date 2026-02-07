@@ -13,7 +13,7 @@
 
 ## 2. Decision process
 <details>
-  <summary><b>Process description (Juan David)</b></summary>
+  <summary><b>Decision Process description (Juan David)</b></summary>
 To select the idea for this semester, our team followed the PAS technique for each problem selected by each member. Therefore, we as a group applied divergence and convergence to every idea so that we could make sure to analyze in depth their viability. First, we defined the core problem behind the idea, second, we proposed all the tools and apps that we knew and that were mentioned in the interviews as current alternatives to solve the problem and third, every idea or function that came to our minds to build an original solution was evaluated on feasibility, potential, team motivation and impact.
 
 Some ideas were discarded due to important barriers. For example, the Food Waste concept addressed an environmentally important issue but was perceived as complex to implement as the explanation lacks clarification on what to work with and lacked strong interest from most team members. The Academic Material Re-use app raised concerns about duplicated or low-quality content, resistance from students who already sell materials, and possible conflicts with university policies regarding plagiarism and exam sharing.
