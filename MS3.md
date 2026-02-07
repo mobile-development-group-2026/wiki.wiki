@@ -32,9 +32,10 @@
 </details>
 
 <details>
-  <summary><b>Empathy map #3 (Alec, Ali, Andy, Nicole, Juan David, Esteban) </b></summary>
+  <summary><b>Empathy map #3 (Alejandro, Ali, Andy, Nicole, Juan David, Esteban) </b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/replace-me-1.png)
+![Copy of Detailed Empathy Map With Personas_page-0001](https://github.com/user-attachments/assets/a5a074d7-a440-4464-b484-ee4867be704a)
+
 </details>
 
 <details>
@@ -63,7 +64,7 @@
 </details>
 
 <details>
-  <summary><b>Persona diagram #3 (Alec)</b></summary>
+  <summary><b>Persona diagram #3 (Alejandro)</b></summary>
 
 <img width="1522" height="1636" alt="Copia de Diagrama sin título drawio" src="https://github.com/user-attachments/assets/19841e77-1a2c-4353-a0d6-11902ec5ccc4" />
 </details>
@@ -72,7 +73,7 @@
 ## 5. Description of solution 
 
 <details>
-  <summary><b>Solution description (Andy, Alec)</b></summary>
+  <summary><b>Solution description (Andy, Alejandro)</b></summary>
  
 > The problem of finding student housing is made worse by scattered information, lack of trust, and poor ways to match roommates. Students often have to jump between social media, leasing offices, and informal contacts, while making fast decisions with very limited information.
 > 
