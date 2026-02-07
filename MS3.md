@@ -64,7 +64,7 @@
 </details>
 
 <details>
-  <summary><b>Persona diagram #3 (Alejandro)</b></summary>
+  <summary><b>Persona diagram #3 (Alejandro, Ali, Andy, Nicole, Juan David, Esteban)</b></summary>
 
 <img width="1600" height="1636" alt="Copia de Diagrama sin título drawio" src="https://github.com/user-attachments/assets/19841e77-1a2c-4353-a0d6-11902ec5ccc4" />
 </details>
