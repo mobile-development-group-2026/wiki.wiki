@@ -14,8 +14,18 @@
 ## 2. Decision process
 <details>
   <summary><b>Process description (Juan David)</b></summary>
+To select the idea for this semester, our team followed the PAS technique for each problem selected by each member. Therefore, we as a group applied divergence and convergence to every idea so that we could make sure to analyze in depth their viability. First, we defined the core problem behind the idea, second, we proposed all the tools and apps that we knew and that were mentioned in the interviews as current alternatives to solve the problem and third, every idea or function that came to our minds to build an original solution was evaluated on feasibility, potential, team motivation and impact.
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/03-empathy-maps/empathy-map-nicole.png)
+Some ideas were discarded due to important barriers. For example, the Food Waste concept addressed an environmentally important issue but was perceived as complex to implement as the explanation lacks clarification on what to work with and lacked strong interest from most team members. The Academic Material Re-use app raised concerns about duplicated or low-quality content, resistance from students who already sell materials, and possible conflicts with university policies regarding plagiarism and exam sharing.
+
+The Sustainable Transportation proposal was considered interesting but presented high competition and limited room for innovation. Existing transportation systems, university buses, bike and scooter rentals, and "Wheels" already cover much of the need. Additionally, providing real-time public transportation data would require infrastructure and institutional cooperation that is currently unavailable.
+
+The Finance Tracker appeared practical but too basic, with limited opportunities for functional expansion. While it solves a real problem, the team felt it lacked sufficient impact. Similarly, the Smart Schedule & Friends Planner was validated through interviews as a genuine student difficulty that affects academic performance and social life. However, we concluded that a dedicated app was not essential to solve the problem, and the idea did not generate strong enthusiasm within the group.
+
+In contrast, the Student Housing Trust Bridge, later refined into a roommate-matching platform for the university community, stood out during the convergence process. Interviews revealed that students face a complex and often stressful process when searching not only for housing but also for trustworthy roommates. This problem has a direct impact on students’ financial stability, safety, and overall university experience.
+
+Moreover, this idea offers a broad range of potential features, such as identity verification, compatibility matching, review systems, and secure communication channels. Compared to the alternatives, which only addressed fragments of student needs, this proposal provides a more comprehensive solution. The team also demonstrated high levels of engagement and creativity when discussing possible functionalities, which is an important factor for sustaining motivation throughout the semester project.
+
 </details>
 
 ## 3. Empathy maps
