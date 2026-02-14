@@ -3,7 +3,7 @@
 <details>
   <summary><b>(Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/01-brainstorming/1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/problem-solution.png)
 
 </details>
 
@@ -11,25 +11,26 @@
 <details>
   <summary><b>(Alejandro , Nicole)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/01-brainstorming/1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/persona5.jpg)
 
 </details>
 
 
 ## 3. PAS diagram 
 <details>
-  <summary><b>(Andy, Ali)</b></summary>
+  <summary><b>(Ali, Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/01-brainstorming/1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/pas-01.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/pas-02.png)
 
 </details>
 
 
 ## 4. Context Canvas
 <details>
-  <summary><b>(Ali, Andy)</b></summary>
+  <summary><b>(Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/01-brainstorming/1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/context-canvas.png)
 
 </details>
 
@@ -37,7 +38,11 @@
 <details>
   <summary><b>(Ali, Andy, Esteban, Nicole)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/01-brainstorming/1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-01.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-02.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-03.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-04.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-05.png)
 
 </details>
 
