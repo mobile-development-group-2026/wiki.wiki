@@ -50,6 +50,6 @@
 <details>
   <summary><b>(Esteban, Juan David)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms3-defining-a-solution/01-brainstorming/1.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms4/VD%20MAP.jpg)
 
 </details>
