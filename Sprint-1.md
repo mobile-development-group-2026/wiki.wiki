@@ -72,21 +72,21 @@
 <details>
   <summary><b>(Nicole)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/05-Empathy-map-Nicole.jpg)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/05-empathy-maps/05-Empathy-map-Nicole.jpg)
 
 </details>
 
 <details>
   <summary><b>(Ali)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/05-empathy-map-Ali.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/05-empathy-maps/05-empathy-map-Ali.png)
 
 </details>
 
 <details>
   <summary><b>(Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/05-empathy-map-andy.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/05-empathy-maps/05-empathy-map-andy.png)
 
 </details>
 
@@ -94,7 +94,11 @@
 <details>
   <summary><b>(Ali, Andy, Esteban, Nicole)</b></summary>
 
-![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms4/VD%20MAP.jpg)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/06-business-questions/1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/06-business-questions/2.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/06-business-questions/3.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/06-business-questions/4.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/06-business-questions/5.png)
 
 </details>
 
