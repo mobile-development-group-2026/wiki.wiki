@@ -1,4 +1,4 @@
-# Sprint 1: Solution Context and Design
+# Solution Context and Design
 ## 1. Problem/Solution Descriptions
 <details>
   <summary><b>(Andy)</b></summary>
