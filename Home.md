@@ -14,7 +14,7 @@ Welcome to the **Mobile Development Group 2026** wiki.
 ## Sprints 
 | Sprint | Focus | Link |
 |------|------|------|
-| **Sprint 1** | _Problem Analysis, Context Modeling, and Solution Definition_ | 🟪  **[[Sprint 1]]** |
+| **Sprint 1** | _Solution Context and Design_ | 🟪  **[[Sprint 1]]** |
 
 
 
