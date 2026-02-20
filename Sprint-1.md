@@ -142,6 +142,13 @@
 
 </details>
 
+<details>
+<summary><b>(Esteban)</b></summary>
+
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/SPRINT-1/08-functional-scenarios/FS%20-%20Esteban%20Quiroga.png)
+
+</details>
+
 
 ## 9. Quality Scenarios
 
@@ -173,3 +180,11 @@
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/09-quality-scenarios/09-qs-juan.png)
 
 </details>
+
+<details>
+  <summary><b>(Esteban)</b></summary>
+
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/SPRINT-1/09-quality-scenarios/QS%20-%20Esteban%20Quiroga.png)
+
+</details>
+
