@@ -4,6 +4,11 @@
   <summary><b>(Andy)</b></summary>
 
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/01-problem-solution-revenue-value/1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/01-problem-solution-revenue-value/2.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/01-problem-solution-revenue-value/3.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/01-problem-solution-revenue-value/4.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/01-problem-solution-revenue-value/5.png)
+
 
 </details>
 
