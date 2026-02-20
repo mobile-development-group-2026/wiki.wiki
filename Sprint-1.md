@@ -14,9 +14,11 @@
 
 ## 2. Problem Analysis Using the PAS Structure
 <details>
-  <summary><b>(Alejandro , Nicole)</b></summary>
+  <summary><b>(Andy, Esteban, Juan David)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/persona5.jpg)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/02-PAS/1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/02-PAS/2.png)
+
 
 </details>
 
@@ -25,8 +27,7 @@
 <details>
   <summary><b>(Ali, Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/pas-01.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/pas-02.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/03-context-canvas.png)
 
 </details>
 
@@ -35,7 +36,31 @@
 <details>
   <summary><b>(Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/context-canvas.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-1.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-2.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-3.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-analytics-persona.jpg)
+
+</details>
+
+<details>
+  <summary><b>(Nicol)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-2.png)
+
+</details>
+
+<details>
+  <summary><b>(Alejandro, Ali, Andy, Nicole, Juan David, Esteban)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-3.png)
+
+</details>
+
+<details>
+  <summary><b>(Alejandro)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-analytics-persona.jpg)
 
 </details>
 
