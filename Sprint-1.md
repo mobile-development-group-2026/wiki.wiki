@@ -1,13 +1,13 @@
 # Solution Context and Design
-## 1. Problem/Solution Descriptions
+## 1. Problem Definition, Proposed Solution, Value Proposition, and Revenue Model
 <details>
   <summary><b>(Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/problem-solution.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/01-problem-solution-revenue-value/1.png)
 
 </details>
 
-## 2. Analytics Persona
+## 2. Problem Analysis Using the PAS Structure
 <details>
   <summary><b>(Alejandro , Nicole)</b></summary>
 
@@ -16,7 +16,7 @@
 </details>
 
 
-## 3. PAS diagram 
+## 3. Context Canvas of the Proposed Solution 
 <details>
   <summary><b>(Ali, Andy)</b></summary>
 
@@ -26,7 +26,7 @@
 </details>
 
 
-## 4. Context Canvas
+## 4. Persona Definitions (_Prospective Personas and Analytics Persona_)
 <details>
   <summary><b>(Andy)</b></summary>
 
@@ -34,7 +34,7 @@
 
 </details>
 
-## 5. Business Questions
+## 5. Empathy Maps
 <details>
   <summary><b>(Ali, Andy, Esteban, Nicole)</b></summary>
 
@@ -46,7 +46,25 @@
 
 </details>
 
-## 6. VD Map
+## 6. Business Questions Definition
+<details>
+  <summary><b>(Esteban, Juan David)</b></summary>
+
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms4/VD%20MAP.jpg)
+
+</details>
+
+## 7. Visualization-Data (VD) map
+
+<details>
+  <summary><b>(Esteban, Juan David)</b></summary>
+
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms4/VD%20MAP.jpg)
+
+</details>
+
+## 8. Quality Scenarios
+
 <details>
   <summary><b>(Esteban, Juan David)</b></summary>
 
