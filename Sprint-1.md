@@ -43,7 +43,7 @@
 <details>
   <summary><b>(Nicole)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-2.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/SPRINT-1/04-personas/Analytic%20Persona%20Nicole.drawio.png)
 
 </details>
 
