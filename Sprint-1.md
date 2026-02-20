@@ -148,14 +148,14 @@
 <details>
   <summary><b>(Andy)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/08-functional-scenarios/09-qs-andy.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/09-quality-scenarios/09-qs-andy.png)
 
 </details>
 
 <details>
   <summary><b>(Nicole)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/08-functional-scenarios/09-qs-nicole.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/09-quality-scenarios/09-qs-nicole.png)
 
 </details>
 
@@ -163,13 +163,13 @@
 <details>
   <summary><b>(Alejandro)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/08-functional-scenarios/09-qs-alec.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/09-quality-scenarios/09-qs-alec.png)
 
 </details>
 
 <details>
   <summary><b>(Juan David)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/08-functional-scenarios/09-qs-juan.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/09-quality-scenarios/09-qs-juan.png)
 
 </details>
