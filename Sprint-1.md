@@ -37,9 +37,6 @@
   <summary><b>(Andy)</b></summary>
 
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-1.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-2.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-persona-3.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/04-analytics-persona.jpg)
 
 </details>
 
@@ -66,19 +63,36 @@
 
 ## 5. Empathy Maps
 <details>
-  <summary><b>(Ali, Andy, Esteban, Nicole)</b></summary>
+  <summary><b>(Esteban)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-01.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-02.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-03.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-04.png)
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/ms4/bq-05.png)
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/05-empathy-maps/05-empathy-map-Juan-Quiroga.png)
+
+</details>
+
+<details>
+  <summary><b>(Nicole)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/05-Empathy-map-Nicole.jpg)
+
+</details>
+
+<details>
+  <summary><b>(Ali)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/05-empathy-map-Ali.png)
+
+</details>
+
+<details>
+  <summary><b>(Andy)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/04-personas/05-empathy-map-andy.png)
 
 </details>
 
 ## 6. Business Questions Definition
 <details>
-  <summary><b>(Esteban, Juan David)</b></summary>
+  <summary><b>(Ali, Andy, Esteban, Nicole)</b></summary>
 
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/ms4/VD%20MAP.jpg)
 
