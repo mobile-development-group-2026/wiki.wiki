@@ -586,7 +586,12 @@ Alright.
 ## 5. Methodology: What, How, Why, Who
 
 ### Andy Ortiz (Student Housing & Roommates)
-<img width="975" height="517" alt="Screenshot 2026-01-29 at 10 13 29 PM" src="https://github.com/user-attachments/assets/84070205-b243-478f-bfb3-6c785743fede" />
+| Situation              | What                                                                 | How                                                                                                                                                          | Why                                                                                                                                                         |
+|------------------------|----------------------|--------------------------|-----------------------|
+| Peer Discovery         | Filtering for roommates specifically within the "Class of 2029."   | Joins high-volume Facebook forums; scrolls through hundreds of informal posts. <br><br> **Pain Point:** Takes a really long time and feels like a lot of pressure. | **Stage-matching:** She needs people with the same lifestyle and academic urgency to avoid the friction of living with older strangers.                   |
+| Trust Verification     | Attempting to verify if a roommate or landlord is legitimate.      | Informal social media stalking. Checks for mutual friends and Instagram activity. <br><br> **Pain Point:** Feeling that direct contact with landlords is a security problem and unsafe. | **Institutional Safety:** She lacks a formal verification system (like RealID) and relies on "vibes" and social proof to mitigate risk.                   |
+| Lifestyle Alignment    | Screening for non-negotiable habits like noise and cleanliness.    | Conducting manual interviews or chats about sleep schedules, guests, and partying. <br><br> **Pain Point:** Risk of mismatched lifestyles ruining her academic performance. | **Academic Success:** She prioritizes sleep and quiet study time; she needs an environment that supports her high-stakes CS degree.                       |
+| Reputation Assessment  | Evaluating the true character of a potential roommate.             | Comparing potential roommates to a mental "Rate My Professor" score. <br><br> **Pain Point:** No historical data exists for roommates, unlike professors or products. | **Data-Driven Trust:** She wants to remove the randomness of shared housing. Peer reviews are her deciding factor to avoid nightmare scenarios.           |
 
 ### Nicole Martínez (Food waste in Bogota)
 | Insight | What? | Why? | How? | Who? |
