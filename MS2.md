@@ -361,66 +361,65 @@ Okay. So that's all. Thank you so much!
 
 ### Interview: Univeristy gastronomic offer
 
-**Alejandro Charry:** Ok, primero de todo, muchas gracias por aceptar hacer esta entrevista conmigo. Antes de comenzar, me gustaría saber si aceptaste ser grabada para esta entrevista.
+**Alejandro Charry:** Ok, first of all, thank you very much for agreeing to do this interview with me. Before we begin, I would like to know if you consent to being recorded for this interview.
 
-**Nailin:** Sí, no tengo problema.
+**Nailin:** Yes, I have no problem with that.
 
-**Alejandro Charry:** Ok, gracias. Y la segunda pregunta antes de comenzar es si prefieres ir en inglés o si quieres hacerlo en español.
+**Alejandro Charry:** Ok, thank you. And the second question before we start is whether you prefer to do it in English or if you would like to do it in Spanish.
 
-**Nailin:** Me gustaría hablar en español, por favor.
+**Nailin:** I would like to speak in Spanish, please.
 
-**Alejandro Charry:** Ok, muchas gracias. Entonces, la primera pregunta es que me cuentes un poco sobre ti. ¿Cuál es tu nombre, tu ocupación, si estudias en qué semestre vas y la carrera?
+**Alejandro Charry:** Ok, thank you very much. So, the first question is for you to tell me a little about yourself. What is your name, your occupation, if you study, what semester you are in, and your major?
 
-**Nailin:** Bueno, mi nombre es Nailin, estudio psicología y ya voy en octavo semestre.
+**Nailin:** Well, my name is Nailin, I study Psychology, and I’m currently in my eighth semester.
 
-**Alejandro Charry:** Perfecto, muchas gracias. La segunda pregunta es ¿qué tan seguido comes en el campus o pues en la universidad en general?
+**Alejandro Charry:** Perfect, thank you very much. The second question is: how often do you eat on campus or at the university in general?
 
-**Nailin:** Suele ser seguido, aunque a veces como que evito comer ahí.
+**Nailin:** It’s usually often, although sometimes I try to avoid eating there.
 
-**Alejandro Charry:** Ok, ok. Y cuando decides comer en la universidad, usualmente ¿cuáles son tus opciones?
+**Alejandro Charry:** Ok, ok. And when you decide to eat at the university, what are your usual options?
 
-**Nailin:** Por lo general son como cadenas conocidas, como Crepes & Waffles, Baku y pues a veces en Montserrat. Es que es como un restaurante tipo corrientazo.
+**Nailin:** Generally, they’re well-known chains, like Crepes & Waffles, Baku, and sometimes Montserrat. It’s like a traditional set-menu type of restaurant.
 
-**Alejandro Charry:** Ok, ok. ¿Y como qué factor o qué te lleva a escoger el lugar en donde quieres comer cuando comes en la universidad?
+**Alejandro Charry:** Ok, ok. And what factor leads you to choose the place where you want to eat when you eat at the university?
 
-**Nailin:** Bueno, generalmente es porque ya es conocido, como que ya he ido ahí antes, pero en sí como que no conozco muchos lugares fuera de los que ya mencioné, porque pues generalmente voy a ir a esos, no intento probar cosas nuevas.
+**Nailin:** Well, generally it’s because it’s already familiar, like I’ve been there before. But honestly, I don’t know many places other than the ones I mentioned, because I usually go to those. I don’t really try new things.
 
-**Alejandro Charry:** ¿Y sientes que en la universidad y sus alrededores hay como suficiente oferta gastronómica? ¿Hay diferentes lugares de donde escoger?
+**Alejandro Charry:** And do you feel that at the university and its surroundings there is enough gastronomic offer? Are there different places to choose from?
 
-**Nailin:** Pues sí, sí creo que sí, pero pues no conozco muchos tampoco.
+**Nailin:** Well yes, I think so, but I don’t know many of them either.
 
-**Alejandro Charry:** Ok, bueno seguido a esa respuesta que me acabas de dar, ¿sientes que alguna vez has querido probar un lugar nuevo pero no sabes cómo escoger?
+**Alejandro Charry:** Ok, following up on that answer, do you feel that you’ve ever wanted to try a new place but didn’t know how to choose?
 
-**Nailin:** Sí, muchas veces.
+**Nailin:** Yes, many times.
 
-**Alejandro Charry:** Ok. La siguiente pregunta sería Usualmente, ¿cómo descubres nuevos lugares de comida? Sí, ¿qué te hace como decidir que vas a ir a un nuevo lugar?
+**Alejandro Charry:** Ok. The next question would be: usually, how do you discover new food places? What makes you decide to go to a new place?
 
-**Nailin:** Por lo general, es por recomendaciones de mis amigos o por publicidad que puedo ver. Siempre me hace pensar mucho como en las reseñas.
+**Nailin:** Generally, it’s through recommendations from my friends or through advertisements I see. Reviews also make me think a lot about it.
 
-**Alejandro Charry:** Ok ok relacionada a esa respuesta pues qué tipo de información te gustaría saber sobre un lugar antes de probarlo por ejemplo los precios, si tienes que esperar mucho, las reseñas de las personas, el menú como qué tipo de información te gustaría saber antes de...
+Alejandro Charry: Ok, ok. Related to that answer, what kind of information would you like to know about a place before trying it? For example, prices, waiting time, people’s reviews, the menu — what kind of information would you like to know beforehand?
 
-**Nailin:** Pues sí, primero el menú y también los precios. Y ya con eso puedes ver qué es lo que opina la gente generalmente del lugar.
+**Nailin:** Well yes, first the menu and also the prices. And with that, you can see what people generally think about the place.
 
-**Alejandro Charry:** Ok, perfecto. Y basado en lo que opina la gente, ¿confiarías en las recomendaciones que te puedan hacer otros estudiantes?
+**Alejandro Charry:** Ok, perfect. And based on what people say, would you trust recommendations from other students?
 
-**Nailin:** Sí, sí.
+**Nailin:** Yes, yes.
 
-**Alejandro Charry:** Ok, perfecto. Y si existiera una aplicación que te ayudara con eso, ¿usarías esa aplicación que recomienda lugares para comer basado en tus preferencias o en la preferencia de otros estudiantes?
+**Alejandro Charry:** Ok, perfect. And if there were an app that helped you with that, would you use an app that recommends places to eat based on your preferences or other students’ preferences?
 
-**Nailin:** Sí, totalmente.
+Nailin: Yes, totally.
 
-**Alejandro Charry:** Ok, perfecto. Y ya mi última pregunta sería ¿cuál sería un factor para que decidieras dejar de usar esta aplicación?
+**Alejandro Charry:** Ok, perfect. And my last question would be: what would be a factor that would make you stop using this app?
 
-**Nailin:** Quizás porque las reseñas no sean confiables o porque tengan como los mismos restaurantes que ya todo el mundo conoce.
+**Nailin:** Maybe if the reviews weren’t trustworthy or if it only featured the same restaurants that everyone already knows.
 
-**Alejandro Charry:** Ok, como que se le dé mucho foco a restaurantes comerciales.
+**Alejandro Charry:** Ok, like if it focused too much on commercial restaurants.
 
-**Nailin:** Sí, exacto.
+**Nailin:** Yes, exactly.
 
-**Alejandro Charry:** Ok, perfecto. Bueno, muchísimas gracias Nailin, esas eran todas mis preguntas por el día de hoy. Te agradezco mucho por el espacio y por haber compartido tus opiniones conmigo.
+**Alejandro Charry:** Ok, perfect. Well, thank you very much, Nailin. Those were all my questions for today. I really appreciate your time and for sharing your opinions with me.
 
-**Nailin:** Ok, gracias a ti.
-</details>
+**Nailin:** Ok, thank you.</details>
 
 <details>
 <summary><b>(Juan David Ortiz Prada)</b></summary>
@@ -490,125 +489,97 @@ Thank you. (9:51) You're welcome.
 <details>
 <summary><b>(Juan Esteban Quiroga)</b></summary>
 
- ### Interview: Sustainable transportation on a university campus
+### Interview: Sustainable transportation on a university campus
 
-**Juan Quiroga:**  
-Bueno, estamos acá con Juana Callejas. ¿Podrías decirme qué estudias y en qué semestre vas?
+**Juan Quiroga:** 
+Well, we are here with Juana Callejas. Could you tell me what you study and which semester you are in?
 
-**Juana Callejas:**  
-Estudio química en séptimo semestre y biología en quinto.
+**Juana Callejas:**
+I study Chemistry in my seventh semester and Biology in my fifth.
 
----
+**Juan Quiroga:** 
+Now getting more into the topic, how do you usually commute to campus?
 
-**Juan Quiroga:**  
-Ahora entrando más en materia, ¿cómo sueles desplazarte hacia el campus?
+**Juana Callejas:**
+Always by TransMilenio. Occasionally by SITP, but mainly TransMilenio.
 
-**Juana Callejas:**  
-Siempre en TransMilenio. Eventualmente en SITP, pero principalmente TransMilenio.
+**Juan Quiroga:** 
+And from campus as well?
 
----
+**Juana Callejas:**
+Yes.
 
-**Juan Quiroga:**  
-¿Y desde el campus también?
+**Juan Quiroga:** 
+How often do you come to campus during a week?
 
-**Juana Callejas:**  
-Sí.
+**Juana Callejas:**
+Five days. Not on Saturdays.
 
----
+**Juan Quiroga:** 
+Do you usually commute alone or with other people?
 
-**Juan Quiroga:**  
-¿Con qué frecuencia vienes al campus en una semana?
+**Juana Callejas:**
+I always go alone. Sometimes I run into people on TransMilenio and we walk together for the part of the route that’s walkable.
 
-**Juana Callejas:**  
-Cinco días. Los sábados no.
+**Juan Quiroga:** 
+Can you tell me about the difficulties you face when commuting to and from campus?
 
----
+**Juana Callejas:**
+It’s very tiring. I plan to leave at a certain time anticipating TransMilenio delays, but I still arrive late. Even leaving more than an hour earlier, there are always delays.
 
-**Juan Quiroga:**  
-¿Normalmente te desplazas sola o con otras personas?
+**Juan Quiroga:** 
+What do you think about the environmental impact of transportation on campus?
 
-**Juana Callejas:**  
-Siempre voy sola. A veces me encuentro personas en TransMilenio y caminamos juntos el trayecto que es caminable.
+**Juana Callejas:**
+Emissions are quite high, both from public and private transportation. There are many cars, and the emissions are very significant.
 
----
+**Juan Quiroga:** 
+Have you tried carpooling, using shared transportation, or coming by bicycle?
 
-**Juan Quiroga:**  
-¿Puedes contarme sobre las dificultades que enfrentas al desplazarte desde y hacia el campus?
+**Juana Callejas:**
+Not by bicycle, because I don’t have one and it’s also very far. Carpooling is complicated because in the area where I live, few routes pass by very early, and they fill up quickly.
 
-**Juana Callejas:**  
-Es muy cansón. Me programo para salir a cierta hora previendo retrasos del TransMilenio, pero aun así llego tarde. Incluso saliendo más de una hora antes, siempre hay retrasos.
+**Juan Quiroga:** 
+What would be your first step if you wanted a more sustainable way to get to campus?
 
----
+**Juana Callejas:**
+Living closer. A bicycle would be ideal, but the distance makes it difficult.
 
-**Juan Quiroga:**  
-¿Qué opinas sobre el impacto ambiental del transporte en el campus?
+**Juan Quiroga:** 
+If an app helped you coordinate shared rides, would you be interested in using it?
 
-**Juana Callejas:**  
-Las emisiones son bastante altas, tanto del transporte público como del privado. Hay muchos carros y las emisiones son muy significativas.
+**Juana Callejas:**
+Yes, I could be.
 
----
+**Juan Quiroga:** 
+How interested would you be in using bicycles or electric scooters?
 
-**Juan Quiroga:**  
-¿Has probado compartir carro, usar transporte compartido o venir en bicicleta?
+**Juana Callejas:**
+I’m interested in scooters because they minimize the physical effort from my house to here.
 
-**Juana Callejas:**  
-En bicicleta no, porque no tengo y además queda muy lejos. Compartir carro es complicado porque por el sector donde vivo pasan pocas rutas muy temprano y se llenan rápido.
+**Juan Quiroga:** 
+And if the app helped you save money?
 
----
+**Juana Callejas:**
+Absolutely yes. I would be very interested.
 
-**Juan Quiroga:**  
-¿Cuál sería tu primer paso si quisieras una forma más sostenible de llegar al campus?
+**Juan Quiroga:** 
+And if using sustainable transportation involved a greater time cost?
 
-**Juana Callejas:**  
-Vivir más cerca. La bicicleta sería ideal, pero la distancia lo hace difícil.
+**Juana Callejas:**
+It’s an acceptable cost. I prefer spending more time rather than causing more pollution. It’s very important to take care of natural resources.
 
----
+**Juan Quiroga:** 
+Why wouldn’t you use an app like this?
 
-**Juan Quiroga:**  
-Si una app te ayudara a coordinar viajes compartidos, ¿te interesaría usarla?
+**Juana Callejas:**
+Mainly because of costs. If it generated additional expenses like a subscription, I might not use it. But otherwise, yes, I would use it.
 
-**Juana Callejas:**  
-Sí, sí podría ser.
+**Juan Quiroga:** 
+Thank you very much.
 
----
-
-**Juan Quiroga:**  
-¿Qué tan interesada estarías en usar bicicletas o scooters eléctricos?
-
-**Juana Callejas:**  
-Me interesan los scooters, porque minimizan el gasto energético desde mi casa hasta acá.
-
----
-
-**Juan Quiroga:**  
-¿Y si la app te ayudara a ahorrar dinero?
-
-**Juana Callejas:**  
-Completamente sí. Me interesaría muchísimo.
-
----
-
-**Juan Quiroga:**  
-¿Y si usar transporte sostenible implicara un mayor costo en tiempo?
-
-**Juana Callejas:**  
-Es un costo aceptable. Prefiero gastar más tiempo que contaminar más. Es muy importante cuidar los recursos naturales.
-
----
-
-**Juan Quiroga:**  
-¿Por qué no usarías una app como esta?
-
-**Juana Callejas:**  
-Principalmente por los costos. Si generara gastos adicionales como una suscripción, podría no usarla. Pero de resto, sí la usaría.
-
----
-
-**Juan Quiroga:**  
-Muchas gracias.
-
-**Juana Callejas:**  
-Bueno.
+**Juana Callejas:**
+Alright.
 
 </details>
 
