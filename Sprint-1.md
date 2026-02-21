@@ -89,6 +89,11 @@
 ![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/05-empathy-maps/05-empathy-map-andy.png)
 
 </details>
+<details>
+  <summary><b>(Alejandro, Ali, Andy, Nicole, Juan David, Esteban)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/05-empathy-maps/05-empathy-map-Alejandro.jpg)
+</details>
 
 ## 6. Business Questions Definition
 <details>
