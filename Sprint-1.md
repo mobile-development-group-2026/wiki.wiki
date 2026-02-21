@@ -209,8 +209,6 @@
 
 
 ## 10. Ethics Video
-<details>
 
-![](https://youtu.be/XQMPRI3qAGU)
+![The Ethics video - Sprint 1](https://youtu.be/XQMPRI3qAGU)
 
-</details>
