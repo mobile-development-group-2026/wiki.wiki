@@ -149,6 +149,13 @@
 
 </details>
 
+<details>
+  <summary><b>(Ali)</b></summary>
+
+![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/08-functional-scenarios/08-fs-ali.png)
+
+</details>
+
 
 ## 9. Quality Scenarios
 
