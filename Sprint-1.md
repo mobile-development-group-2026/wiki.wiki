@@ -209,5 +209,6 @@
 
 
 ## 10. Ethics Video
+<details>
 ![](https://youtu.be/XQMPRI3qAGU)
-
+</details>
