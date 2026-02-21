@@ -188,3 +188,10 @@
 
 </details>
 
+<details>
+  <summary><b>(Ali)</b></summary>
+
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-1/SPRINT-1/09-quality-scenarios/09-qs-ali.png)
+
+</details>
+
