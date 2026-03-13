@@ -83,7 +83,7 @@
   <summary><b>(Juan David Ortiz Prada)</b></summary>
 
   ### Interview Design
-  **Objective:** Validate the hypothesis that students feel "unsafe" and "uninformed" during the informal roommate search.
+  **Objective:** To address the current experience of a students schedule, its pros, cons and alternatives.
 
   | Question | Purpose |
   | :--- | :--- |
