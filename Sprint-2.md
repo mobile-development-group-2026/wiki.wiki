@@ -3,7 +3,7 @@
 <details>
   <summary><b>(Nicole)</b></summary>
 
-![](https://raw.githubusercontent.com/mobile-development-group-2026/wiki/main/sprint-1/SPRINT-1/01-problem-solution-revenue-value/1.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/BQ.png)
 
 
 </details>
