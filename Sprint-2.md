@@ -8,7 +8,7 @@
 
 </details>
 
-## 2. Analytics Pipeline
+## 3. Analytics Pipeline
 <details>
   <summary><b>(Nicole)</b></summary>
 
