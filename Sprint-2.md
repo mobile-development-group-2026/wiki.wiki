@@ -32,6 +32,15 @@
 
 </details>
 
+###2. iOS App
+<details>
+   <summary><b>(Juan David, Andy, Ali)</b></summary>
+
+
+
+
+</details>
+
 ## 4. Implemented Features
 
 [Link iOS repository](https://github.com/mobile-development-group-2026/swift)
