@@ -35,7 +35,7 @@
 ## 4. Implemented Features
 <details>
 
-[Link iOS repository](https://github.com/mobile-development-group-2026/swift) \\
+[Link iOS repository](https://github.com/mobile-development-group-2026/swift) \n
 [Link Andorid repository](https://github.com/mobile-development-group-2026/flutter)
 
   <summary><b>(Andy)</b></summary>
