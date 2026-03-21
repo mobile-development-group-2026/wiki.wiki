@@ -36,8 +36,11 @@
 <details>
    <summary><b>(Juan David, Andy, Ali)</b></summary>
 
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/043E6A24-9B23-4384-8C48-A64E8618DBF3.png)
+
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/A5340A88-C83D-4ACC-9919-66A66AEFFD50.png)
 
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/78BDA643-D938-4894-8D10-9C065CB66A15.png)
 
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/CB595112-479E-4725-B33D-8E9C586E80C0.png)
 
