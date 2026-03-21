@@ -12,7 +12,7 @@
 <details>
   <summary><b>(Nicole)</b></summary>
 
-![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/Analytics%20Pipeline.drawio.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/A5340A88-C83D-4ACC-9919-66A66AEFFD50.png)
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/AP.png)
 
 </details>
