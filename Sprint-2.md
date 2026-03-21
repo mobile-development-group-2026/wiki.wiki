@@ -37,8 +37,8 @@
    <summary><b>(Juan David, Andy, Ali)</b></summary>
 
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/architecture/full-architecture.svg)
-![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/architecture/mvvm-pattern.png)
-![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/architecture/observer-pattern.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/architecture/mvvm-pattern.svg)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/architecture/observer-pattern.svg)
 
 
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/78BDA643-D938-4894-8D10-9C065CB66A15.png)
