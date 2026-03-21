@@ -33,11 +33,11 @@
 </details>
 
 ## 4. Implemented Features
-<details>
 
-[Link iOS repository](https://github.com/mobile-development-group-2026/swift) \t
+[Link iOS repository](https://github.com/mobile-development-group-2026/swift)
 [Link Andorid repository](https://github.com/mobile-development-group-2026/flutter)
 
+<details>
   <summary><b>(Andy)</b></summary>
 
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/IF.png)
