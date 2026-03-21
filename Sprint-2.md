@@ -62,4 +62,4 @@
 
 ## 5. Ethics Video
 
-[Ethics Video Sprint 2](https://github.com/mobile-development-group-2026/swift)
+[Ethics Video Sprint 2](https://youtu.be/NYI82C5RkNQ?si=y04IQwWwc9AlLMgj)
