@@ -35,9 +35,11 @@
 ### 2. iOS App
 <details>
    <summary><b>(Juan David, Andy, Ali)</b></summary>
-
+#### Full-Architecture
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/architecture/full-architecture.svg)
+#### MVVM Pattern
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/architecture/mvvm-pattern.svg)
+#### Observer Pattern
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/architecture/observer-pattern.svg)
 
 
