@@ -8,23 +8,26 @@
 
 </details>
 
-## 3. Analytics Pipeline
+## 2. Analytics Pipeline
 <details>
   <summary><b>(Nicole)</b></summary>
 
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/Analytics%20Pipeline.drawio.png)
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/AP.png)
 
-
 </details>
 
-## 2. Architectural design
+## 3. Architectural design
 ### 1. Android App
 <details>
   <summary><b>(Nicole, Esteban)</b></summary>
 
-![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/Analytics%20Pipeline.drawio.png)
-![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/AP.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/MVVM.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/MVVM.drawio.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/Observer.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/Observer.drawio.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/Factory.png)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-2/Sprint%202/Factory.drawio.png)
 
 
 </details>
