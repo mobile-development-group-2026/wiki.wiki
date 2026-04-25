@@ -5,7 +5,7 @@
 
 [Link iOS repository](https://github.com/mobile-development-group-2026/swift)
 
-## 1. Strategies Design
+## 1. Strategies Design (Andy, Juan David, Ali)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -15,7 +15,7 @@ The architecture separates user intent from network success. When a user perform
 
 </details>
 
-## 2. Scenarios and Behavior
+## 2. Scenarios and Behavior (Andy, Juan David)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -35,7 +35,7 @@ Although the underlying principle of eventual connectivity is shared across both
 
 </details>
 
-## 3. Features in This Sprint
+## 3. Features in This Sprint (Juan David, Ali)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -47,7 +47,7 @@ Additionally, caching mechanisms and offline persistence ensure that the applica
 
 </details>
 
-## 4. Business Questions and Their Data Pipelines
+## 4. Business Questions and Their Data Pipelines (Andy, Juan David, Ali)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -63,7 +63,7 @@ The fifth business question analyzes which listing price ranges and property typ
 
 </details>
 
-## 5. Eventual Connectivity Strategies Implementation
+## 5. Eventual Connectivity Strategies Implementation (Andy, Juan David, Ali)
 <details>
 <summary><b>Explanation</b></summary>
 This strategy is used for Action-Oriented Intent. It ensures that the user's desire to change the state of the system is captured regardless of the network environment.
@@ -89,7 +89,7 @@ This model guarantees that no user action is lost, that the UI always reflects t
 </details>
 
 
-## 6. Local Storage Management
+## 6. Local Storage Management (Andy)
 
 <details>
 <summary><b>Explanation</b></summary>
@@ -107,7 +107,7 @@ This is used for Data Durability and Critical State. It is reserved for data tha
 
 </details>
 
-## 7. Multithreading Strategy
+## 7. Multithreading Strategy (Ali)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -141,7 +141,7 @@ This implementation avoids traditional thread management complexities such as lo
 
 </details>
 
-## 8. Cache Strategy
+## 8. Cache Strategy (Andy)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -162,7 +162,7 @@ Feed: The "listings" key stores the top 50 properties so the Discover tab is nev
 
 [Link Andorid repository](https://github.com/mobile-development-group-2026/flutter)
 
-## 1. Eventual Connectivity Strategies Design
+## 1. Eventual Connectivity Strategies Design (Nicole, Juan Esteban)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -174,7 +174,7 @@ The Rails API acts as the source of truth once synchronization succeeds. It expo
 
 </details>
 
-## 2. Scenarios and Behavior
+## 2. Scenarios and Behavior (Nicole, Juan Esteban)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -190,7 +190,7 @@ For GPS and map behavior, the app requests location permissions, obtains the cur
 
 </details>
 
-## 3. Features in This Sprint
+## 3. Features in This Sprint (Nicole, Juan Esteban)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -206,7 +206,7 @@ The sprint also includes connectivity services, local draft persistence, offline
 
 </details>
 
-## 4. Business Questions and Their Data Pipelines
+## 4. Business Questions and Their Data Pipelines (Juan Esteban)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -222,7 +222,7 @@ BQ5 asks which listing price ranges and property types have the highest favorite
 
 </details>
 
-## 5. 3 Eventual Connectivity Strategies Implementation
+## 5. 3 Eventual Connectivity Strategies Implementation (Nicole, Juan Esteban)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -234,7 +234,7 @@ The third implemented strategy is automatic synchronization after connectivity r
 
 </details>
 
-## 6. Local Storage Management
+## 6. Local Storage Management (Juan Esteban)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -248,7 +248,7 @@ The Rails API uses PostgreSQL as the permanent source of truth. It stores users,
 
 </details>
 
-## 7. Multithreading Strategy
+## 7. Multithreading Strategy (Nicole, Juan Esteban)
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -262,7 +262,7 @@ Location-related behavior is also asynchronous. The map and GPS view models requ
 
 </details>
 
-## 8. Cache Strategy
+## 8. Cache Strategy (Nicole)
 <details>
 <summary><b>Explanation</b></summary>
 
