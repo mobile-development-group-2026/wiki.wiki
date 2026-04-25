@@ -32,7 +32,7 @@ Additionally, caching mechanisms and offline persistence ensure that the applica
 
 </details>
 
-## 4. Business Questions and Their Pipelines
+## 4. Business Questions and Their Data Pipelines
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -48,7 +48,7 @@ The fifth business question analyzes which listing price ranges and property typ
 
 </details>
 
-## 5. 3 Eventual Connectivity Strategies Implementation
+## 5. Eventual Connectivity Strategies Implementation
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -62,7 +62,7 @@ These strategies ensure reliability, data consistency, and a seamless user exper
 
 </details>
 
-## 6. Global or Situational Local Storage Management
+## 6. Local Storage Management
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -74,7 +74,7 @@ In-memory caching is used for images, ensuring smooth performance and efficient 
 
 </details>
 
-## 7. Global or Situational Multithreading Strategy
+## 7. Multithreading Strategy
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -144,7 +144,7 @@ The sprint also includes connectivity services, local draft persistence, offline
 
 </details>
 
-## 4. Business Questions and Their Pipelines
+## 4. Business Questions and Their Data Pipelines
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -172,7 +172,7 @@ The third implemented strategy is automatic synchronization after connectivity r
 
 </details>
 
-## 6. Global or Situational Local Storage Management
+## 6. Local Storage Management
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -186,7 +186,7 @@ The Rails API uses PostgreSQL as the permanent source of truth. It stores users,
 
 </details>
 
-## 7. Global or Situational Multithreading Strategy
+## 7. Multithreading Strategy
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -214,16 +214,5 @@ The cache strategy is appropriate because listings are read frequently and can b
 
 </details>
 
-## 9. Important Implementation Notes
-<details>
-<summary><b>Explanation</b></summary>
-
-The classmates’ explanation is partially aligned with the code, but some corrections are necessary. The app does not save every keystroke in every form globally; it specifically autosaves the profile and listing forms through their view models. The offline queue exists and is implemented with SharedPreferences, but it is currently used mainly for profile updates and listing creation.
-
-The Rails API already includes backend support for favorites, applications, and proximity events, which are essential for the business questions. However, the Flutter client does not yet fully implement favorites, applications, or proximity-event synchronization with the backend. This means the data model is ready, but some frontend work is still needed for the analytics pipeline to be complete.
-
-There is also a backend route mismatch in the analytics endpoint. The route defines `get "analytics/gps_landlord", to: "analytics#gps_landlord"`, but the controller currently defines an `index` action instead of `gps_landlord`. This should be corrected either by renaming the controller action or changing the route.
-
-Finally, the backend schema file appears outdated because the migrations include favorites, views count, and proximity events, but the shown schema does not fully reflect all of them. Before final delivery, the database should be migrated and the schema regenerated so that the repository accurately represents the current backend structure.
-
-</details>
+# Ethics Video
+[Team's Ethics Video for Sprint 3](https://youtu.be/LIV12xBv6E4)
