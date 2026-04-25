@@ -97,3 +97,133 @@ Images are cached both in memory and on disk, reducing load times and improving 
 Overall, caching improves performance, reduces network dependency, and enhances the reliability of the application.
 
 </details>
+
+# App Implementation Android
+
+## 1. Eventual Connectivity Strategies Design
+<details>
+<summary><b>Explanation</b></summary>
+
+The Roomora system is composed of a Flutter mobile application and a Rails API backend. The Flutter app follows an offline-first design for the parts of the application that are already implemented in the client, especially landlord profile editing and listing creation. The main idea is that the user should not lose progress when the device loses internet connection. Instead of depending completely on immediate backend responses, the app saves form data locally and creates pending synchronization tasks when an operation cannot be completed online.
+
+The eventual connectivity strategy is implemented mainly through three services in Flutter: `ConnectivityService`, `OfflineQueueService`, and the view models that consume them, especially `ProfileViewModel` and `ListingViewModel`. `ConnectivityService` uses `connectivity_plus` to detect network status changes. `OfflineQueueService` stores pending tasks and drafts in SharedPreferences. The view models listen for connectivity changes and, when internet access returns, they try to synchronize pending operations with the Rails API.
+
+The Rails API acts as the source of truth once synchronization succeeds. It exposes endpoints for authentication synchronization, profiles, listings, listing photos, favorites, applications, and GPS proximity events. The backend is organized around models such as `User`, `Listing`, `Favorite`, `Application`, and `ProximityEvent`, which are the main entities needed to support the business questions of this sprint.
+
+</details>
+
+## 2. Scenarios and Behavior
+<details>
+<summary><b>Explanation</b></summary>
+
+When the user is online, the Flutter app communicates directly with the Rails API. Authentication is handled with Clerk, and after authentication the app calls the backend to synchronize the user through `/api/v1/auth/sync`. Once the user is loaded, the app decides whether to show onboarding or the main discover experience based on the `onboarded` value stored in the backend user profile.
+
+For landlord profile editing, the app automatically saves form progress locally while the user types. The fields are stored as a profile draft in SharedPreferences. If the user submits the profile while online, the app sends the update to the backend using the profile endpoint, saves the returned profile locally, and clears the draft. If the request fails due to connectivity, the profile update is stored as a pending task in the offline queue. When internet connection returns, the app processes the queued profile update and removes it from local storage only after successful synchronization.
+
+For listing creation, the behavior is similar. The listing form saves a local draft continuously, including title, description, rent, deposit, lease length, move-in date, selected amenities, house rules, property type, photos, and cover photo. When the landlord submits the listing online, the app creates the listing through the API, uploads photos, saves the result in the local Hive cache, and clears the draft. If the app cannot reach the backend, it stores a `create_listing` task in the offline queue. Once connectivity returns, the app recreates the listing request from the queued task, sends it to the backend, uploads the stored photo paths when possible, and removes the task after success.
+
+For listing browsing, the app uses the API when online and falls back to cached listings when offline or when the request fails. The listing cache is stored using Hive and has a maximum age of 30 minutes. This means the user can still see previously loaded listing data without depending on a live network request.
+
+For GPS and map behavior, the app requests location permissions, obtains the current device position, loads listings from the API, and filters listings based on distance from the user or the default campus location. The GPS module also has local saved listings and location alerts, allowing the app to notify or mark properties as visited when the student gets near a saved listing. However, the Flutter client does not currently send proximity events to the Rails `/proximity_events/bulk` endpoint, even though the backend endpoint and model exist.
+
+</details>
+
+## 3. Features in This Sprint
+<details>
+<summary><b>Explanation</b></summary>
+
+This sprint implements the foundation of the Roomora Flutter app and connects it with the Rails API. The authentication flow includes sign in, sign up, email verification, Clerk authentication, and user session management. After email verification, the app synchronizes the user with the backend and stores the user profile in the session.
+
+The onboarding flow is implemented through several view models and pages that collect user information depending on the user role. The backend supports this through user profiles, student profiles, landlord profiles, lifestyle profiles, and listing preference profiles. The user’s onboarding status is stored in the `onboarded` field of the `users` table.
+
+The listing system is implemented through models, services, view models, and pages. Landlords can create property listings, select property types, add rent and deposit values, define lease information, choose amenities and house rules, and upload photos using the photo upload widget. Listings are sent to the Rails API and stored in the `listings` table, while listing photos are handled through the `listing_photos` endpoint and model.
+
+The discover and map features allow users to browse properties and visualize listings geographically. The map view model connects to the location service, obtains the user’s location, loads listings from the backend, and filters them by distance. The GPS view model works with saved listings and location alerts to determine whether a student is near a saved property.
+
+The sprint also includes connectivity services, local draft persistence, offline queue management, local listing cache, profile cache, image/photo selection, field validation, and synchronization feedback through progress streams. These implementation details support the offline-first behavior expected from the mobile application.
+
+</details>
+
+## 4. Business Questions and Their Pipelines
+<details>
+<summary><b>Explanation</b></summary>
+
+BQ1 asks what percentage of registered users have completed onboarding, segmented by role. The backend already supports this question through the `users` table, which stores `role` and `onboarded`. The data pipeline begins when a user signs up with Clerk and the Flutter app calls `/api/v1/auth/sync`. The Rails API creates or updates the user and stores the role. During onboarding, the app updates the user profile and eventually sets `onboarded` to true. The analytics calculation should group users by role and calculate the percentage of users where `onboarded = true` over the total number of registered users in each role.
+
+BQ2 asks what percentage of students who favorited a listing went on to apply for it. The Rails API already has the necessary backend structure through the `favorites` and `applications` models. A favorite connects a user to a listing, and an application connects a student to a listing. The intended pipeline is that a student favorites a listing, the backend stores the event in `favorites`, and later, if the same student applies to the same listing, the backend stores that in `applications`. The conversion rate is calculated by joining favorites and applications using `user_id/student_id` and `listing_id`. However, in the Flutter code reviewed, the client-side favorite and application flows are not fully implemented yet, so the backend supports this BQ but the Flutter app still needs the UI and service methods to generate the data consistently.
+
+BQ3 asks what the application approval rate is per listing and whether including a preferred viewing datetime increases the approval rate. The Rails API supports this through the `applications` table, which includes `listing_id`, `student_id`, `status`, `preferred_visit_at`, `student_notes`, `landlord_notes`, and `reviewed_at`. The pipeline begins when a student applies to a listing. The landlord later updates the application status to approved or denied. The approval rate is calculated per listing by dividing approved applications by total reviewed applications. To evaluate the impact of the preferred viewing datetime, applications should be split into two groups: those with `preferred_visit_at` and those without it. The approval rate of both groups can then be compared. Again, the backend supports this, but the Flutter client does not yet fully expose application submission and review flows.
+
+BQ4 asks whether GPS tells if students get near a listed property. The Flutter app includes location services, a map view model, a GPS view model, saved listings, and location alerts. The app can get the current position, calculate distances, and detect whether the user is near saved listings. The Rails API also includes a `ProximityEvent` model and a `/api/v1/proximity_events/bulk` endpoint intended to receive GPS proximity events. The intended pipeline is that the mobile app detects proximity locally, creates an event with listing information, location, radius, and timestamp, and later sends those events to the backend. The backend stores them in `proximity_events`, and analytics can group them by sector, city, listing, or date. In the current Flutter code, the local GPS behavior exists, but the client-side synchronization to the backend proximity endpoint is not fully connected yet.
+
+BQ5 asks which listing price ranges and property types have the highest favorites-to-application conversion rate. The backend can support this by combining `listings`, `favorites`, and `applications`. Listings provide `rent` and `property_type`, favorites provide the initial interest signal, and applications provide the stronger conversion signal. The data pipeline groups listings by price bucket and property type, then calculates how many favorites became applications for each segment. As with BQ2, the backend structure exists, but the Flutter client still needs complete favorite and application UI/service integration to reliably produce this data from Android users.
+
+</details>
+
+## 5. 3 Eventual Connectivity Strategies Implementation
+<details>
+<summary><b>Explanation</b></summary>
+
+The first implemented eventual connectivity strategy is draft persistence. In both the profile and listing flows, the app automatically saves form data while the user edits. For profiles, fields such as name, email, phone, bio, and profile photo are saved as a draft in SharedPreferences. For listings, fields such as title, description, rent, deposit, lease length, move-in date, selected house rules, amenities, property type, photos, and cover photo are also saved locally. This ensures that partially completed work is not lost if the app is closed, restarted, or disconnected.
+
+The second implemented strategy is the offline task queue. When a profile update or listing creation cannot be completed because of network failure, the operation is converted into a pending task and stored locally using `OfflineQueueService`. Each task includes an id, a type, the data needed to retry the operation, and a creation timestamp. The listing view model uses the `create_listing` task type, while the profile view model uses the `update_profile` task type. These tasks remain in local storage until synchronization succeeds.
+
+The third implemented strategy is automatic synchronization after connectivity recovery. `ConnectivityService` listens to network changes using `connectivity_plus`. When the app detects that the device is online again and a token is available, the view models call their synchronization methods. Pending tasks are processed one by one. Successful tasks are removed from the queue, while failed tasks remain available for future retries. This creates eventual consistency between the Flutter client and the Rails backend.
+
+</details>
+
+## 6. Global or Situational Local Storage Management
+<details>
+<summary><b>Explanation</b></summary>
+
+The Flutter app uses situational local storage depending on the type of data. SharedPreferences is used for lightweight and persistent key-value storage. It stores pending tasks under the `pending_tasks` key, listing drafts under `listing_draft`, profile drafts under `profile_draft`, and cached landlord profile data under `landlord_profile`. This is appropriate for small JSON-encoded objects that need to survive app restarts.
+
+Hive is used for listing cache management. The `ListingStorageService` opens a Hive box called `listings_cache` and stores cached listings, individual listing records, and a cache timestamp. This is better suited than SharedPreferences for structured listing data because listings are larger and may be accessed as collections or individual objects.
+
+The app also uses in-memory storage for short-lived state inside view models. For example, selected photos, field errors, current listing state, landlord listings, current profile, and progress streams are kept in memory while the screen is active. This avoids unnecessary disk access while still allowing important data to be persisted when needed.
+
+The Rails API uses PostgreSQL as the permanent source of truth. It stores users, profiles, listings, listing photos, favorites, applications, and proximity events. Therefore, the mobile app uses local storage as a temporary or cached layer, while the backend database remains the authoritative storage once synchronization succeeds.
+
+</details>
+
+## 7. Global or Situational Multithreading Strategy
+<details>
+<summary><b>Explanation</b></summary>
+
+The Flutter app uses asynchronous programming rather than manual thread management. Network requests, local storage access, image selection, Hive operations, SharedPreferences operations, location access, and synchronization are handled using `Future`, `async`, and `await`. This keeps the UI responsive while heavier operations are executed asynchronously.
+
+The app also uses reactive streams in the listing view model. `BehaviorSubject` from RxDart is used to expose progress messages and selected photo updates. This allows the UI to react to synchronization stages such as validation, server upload, photo upload, local caching, offline saving, and completion.
+
+Connectivity monitoring runs continuously through the stream provided by `connectivity_plus`. View models subscribe to this stream and respond when network availability changes. This creates a situational background behavior: the app does not constantly synchronize blindly, but reacts when connectivity changes and when there is a current token available.
+
+Location-related behavior is also asynchronous. The map and GPS view models request permissions, obtain device coordinates, load listings, and calculate distances without blocking the interface. This is appropriate because location services and network calls can be slow or delayed, especially on mobile devices.
+
+</details>
+
+## 8. Cache Strategy
+<details>
+<summary><b>Explanation</b></summary>
+
+The cache strategy has two main layers: profile caching and listing caching. Profile data is stored using SharedPreferences and also kept in a small in-memory LRU-style cache inside `LocalStorageService`. The memory cache is limited to 10 items, which prevents unnecessary memory growth while still allowing fast access to recently used profile data.
+
+Listings are cached using Hive through `ListingStorageService`. The service stores a full list of cached listings and a timestamp. Cached listings are considered valid for 30 minutes. If the app is offline or the network request fails, the listing view model attempts to load cached listings instead of showing an empty screen. This improves reliability and gives users access to previously loaded data.
+
+The listing cache also supports individual listing storage, deletion, and full cache clearing. After a listing is successfully created online, the app saves it locally and updates the cached listing collection. This keeps the local cache aligned with recently created backend data.
+
+The cache strategy is appropriate because listings are read frequently and can be expensive to reload every time, while profiles need fast access during session and profile screens. The combination of SharedPreferences, in-memory cache, and Hive allows the app to balance simplicity, speed, and persistence.
+
+</details>
+
+## 9. Important Implementation Notes
+<details>
+<summary><b>Explanation</b></summary>
+
+The classmates’ explanation is partially aligned with the code, but some corrections are necessary. The app does not save every keystroke in every form globally; it specifically autosaves the profile and listing forms through their view models. The offline queue exists and is implemented with SharedPreferences, but it is currently used mainly for profile updates and listing creation.
+
+The Rails API already includes backend support for favorites, applications, and proximity events, which are essential for the business questions. However, the Flutter client does not yet fully implement favorites, applications, or proximity-event synchronization with the backend. This means the data model is ready, but some frontend work is still needed for the analytics pipeline to be complete.
+
+There is also a backend route mismatch in the analytics endpoint. The route defines `get "analytics/gps_landlord", to: "analytics#gps_landlord"`, but the controller currently defines an `index` action instead of `gps_landlord`. This should be corrected either by renaming the controller action or changing the route.
+
+Finally, the backend schema file appears outdated because the migrations include favorites, views count, and proximity events, but the shown schema does not fully reflect all of them. Before final delivery, the database should be migrated and the schema regenerated so that the repository accurately represents the current backend structure.
+
+</details>
