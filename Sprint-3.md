@@ -1,4 +1,7 @@
-# App Implementation iOS
+# Roomora Sprint 3 Implementation Report
+
+<details>
+<summary><b>📱 App Implementation iOS</b></summary>
 
 ## 1. Eventual Connectivity Strategies Design
 <details>
@@ -137,7 +140,10 @@ Overall, caching improves performance, reduces network dependency, and enhances 
 
 </details>
 
-# App Implementation Android
+</details>
+
+<details>
+<summary><b>🤖 App Implementation Android</b></summary>
 
 ## 1. Eventual Connectivity Strategies Design
 <details>
@@ -159,7 +165,7 @@ When the user is online, the Flutter app communicates directly with the Rails AP
 
 For landlord profile editing, the app automatically saves form progress locally while the user types. The fields are stored as a profile draft in SharedPreferences. If the user submits the profile while online, the app sends the update to the backend using the profile endpoint, saves the returned profile locally, and clears the draft. If the request fails due to connectivity, the profile update is stored as a pending task in the offline queue. When internet connection returns, the app processes the queued profile update and removes it from local storage only after successful synchronization.
 
-For listing creation, the behavior is similar. The listing form saves a local draft continuously, including title, description, rent, deposit, lease length, move-in date, selected amenities, house rules, property type, photos, and cover photo. When the landlord submits the listing online, the app creates the listing through the API, uploads photos, saves the result in the local Hive cache, and clears the draft. If the app cannot reach the backend, it stores a `create_listing` task in the offline queue. Once connectivity returns, the app recreates the listing request from the queued task, sends it to the backend, uploads the stored photo paths when possible, and removes the task after success.
+For listing creation, the behavior is similar. The listing form saves a local draft continuously, including title, description, rent, deposit, lease length, move-in date, selected amenities, house rules, property type, photos, and cover photo. When the landlord submits the listing online, the app creates the listing through the API, uploads photos, saves the result in the local Hive cache, and clears the draft. If the app cannot reach the backend, it stores a `Notesing` task in the offline queue. Once connectivity returns, the app recreates the listing request from the queued task, sends it to the backend, uploads the stored photo paths when possible, and removes the task after success.
 
 For listing browsing, the app uses the API when online and falls back to cached listings when offline or when the request fails. The listing cache is stored using Hive and has a maximum age of 30 minutes. This means the user can still see previously loaded listing data without depending on a live network request.
 
@@ -205,7 +211,7 @@ BQ5 asks which listing price ranges and property types have the highest favorite
 
 The first implemented eventual connectivity strategy is draft persistence. In both the profile and listing flows, the app automatically saves form data while the user edits. For profiles, fields such as name, email, phone, bio, and profile photo are saved as a draft in SharedPreferences. For listings, fields such as title, description, rent, deposit, lease length, move-in date, selected house rules, amenities, property type, photos, and cover photo are also saved locally. This ensures that partially completed work is not lost if the app is closed, restarted, or disconnected.
 
-The second implemented strategy is the offline task queue. When a profile update or listing creation cannot be completed because of network failure, the operation is converted into a pending task and stored locally using `OfflineQueueService`. Each task includes an id, a type, the data needed to retry the operation, and a creation timestamp. The listing view model uses the `create_listing` task type, while the profile view model uses the `update_profile` task type. These tasks remain in local storage until synchronization succeeds.
+The second implemented strategy is the offline task queue. When a profile update or listing creation cannot be completed because of network failure, the operation is converted into a pending task and stored locally using `OfflineQueueService`. Each task includes an id, a type, the data needed to retry the operation, and a creation timestamp. The listing view model uses the `Notesing` task type, while the profile view model uses the `update_profile` task type. These tasks remain in local storage until synchronization succeeds.
 
 The third implemented strategy is automatic synchronization after connectivity recovery. `ConnectivityService` listens to network changes using `connectivity_plus`. When the app detects that the device is online again and a token is available, the view models call their synchronization methods. Pending tasks are processed one by one. Successful tasks are removed from the queue, while failed tasks remain available for future retries. This creates eventual consistency between the Flutter client and the Rails backend.
 
@@ -250,6 +256,8 @@ Listings are cached using Hive through `ListingStorageService`. The service stor
 The listing cache also supports individual listing storage, deletion, and full cache clearing. After a listing is successfully created online, the app saves it locally and updates the cached listing collection. This keeps the local cache aligned with recently created backend data.
 
 The cache strategy is appropriate because listings are read frequently and can be expensive to reload every time, while profiles need fast access during session and profile screens. The combination of SharedPreferences, in-memory cache, and Hive allows the app to balance simplicity, speed, and persistence.
+
+</details>
 
 </details>
 
