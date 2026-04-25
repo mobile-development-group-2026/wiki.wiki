@@ -86,7 +86,7 @@ Applications follow a similar but more advanced pattern. When a submission canno
 This model guarantees that no user action is lost, that the UI always reflects the user's intent, and that backend consistency is eventually achieved without requiring manual retries or user intervention.
 
 </details>
-
+</details>
 ## 6. Local Storage Management
 <details>
 <summary><b>Explanation</b></summary>
