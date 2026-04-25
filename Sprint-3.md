@@ -74,6 +74,17 @@ This strategy is used for Action-Oriented Intent. It ensures that the user's des
 
 * Proximity Tracking: Used for background analytics. GPS events are often triggered in basements or high-density areas with poor signal. These are captured as local events and batch-uploaded only when a stable connection is confirmed.
 
+<details>
+<summary><b>Operational Behavior (Persistence + Sync)</b></summary>
+
+The eventual connectivity model is tightly coupled with the persistence layer, ensuring that all user actions are durable and recoverable. Instead of treating offline mode as a failure state, the system treats it as a delayed execution scenario.
+
+For favorites, the system applies changes locally first and records pending operations only when necessary. These operations are replayed in chronological order when connectivity is restored. During synchronization, the system performs reconciliation with the backend to ensure consistency while preserving unresolved local intent. This avoids conflicts such as reintroducing items that the user has removed locally but have not yet been synchronized.
+
+Applications follow a similar but more advanced pattern. When a submission cannot be completed due to lack of connectivity, the system creates a persistent pending operation and injects a synthetic representation of the application into the UI. This ensures that the user perceives the action as completed. Even after an app restart, these synthetic entries are reconstructed from local storage, preserving continuity. Once connectivity returns, pending operations are flushed and replaced with real backend responses.
+
+This model guarantees that no user action is lost, that the UI always reflects the user's intent, and that backend consistency is eventually achieved without requiring manual retries or user intervention.
+
 </details>
 
 ## 6. Local Storage Management
