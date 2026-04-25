@@ -2,6 +2,12 @@
 
 Welcome to the **Mobile Development Group 2026** wiki.  
 
+## Sprints 
+| Sprint | Focus | Link |
+|------|------|------|
+| **Sprint 1** | _Solution Context and Design_ | 🟥   **[[Sprint 1]]** |
+| **Sprint 2** | _App Implementation_ | 🟨   **[[Sprint 2]]** |
+| **Sprint 3** | _App Implementation and Definition_ | 🟩   **[[Sprint 3]]** |
 
 ## Micro Sprints
 
@@ -12,12 +18,6 @@ Welcome to the **Mobile Development Group 2026** wiki.
 | **MS4** | _Analytics-Driven Solution Design and Validation_ | 🟧  **[[MS4]]** |
 | **MS7** | _Value Proposition & Prototype_ | 🟪  **[[MS7]]** |
 
-## Sprints 
-| Sprint | Focus | Link |
-|------|------|------|
-| **Sprint 1** | _Solution Context and Design_ | 🟥   **[[Sprint 1]]** |
-| **Sprint 2** | _App Implementation_ | 🟨   **[[Sprint 2]]** |
-| **Sprint 3** | _App Implementation and Definition_ | 🟩   **[[Sprint 3]]** |
 
 
 
