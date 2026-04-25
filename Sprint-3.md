@@ -3,6 +3,8 @@
 <details>
 <summary><b>📱 App Implementation iOS</b></summary>
 
+[Link iOS repository](https://github.com/mobile-development-group-2026/swift)
+
 ## 1. Eventual Connectivity Strategies Design
 <details>
 <summary><b>Explanation</b></summary>
@@ -154,6 +156,8 @@ Overall, caching improves performance, reduces network dependency, and enhances 
 
 <details>
 <summary><b>🤖 App Implementation Android</b></summary>
+
+[Link Andorid repository](https://github.com/mobile-development-group-2026/flutter)
 
 ## 1. Eventual Connectivity Strategies Design
 <details>
