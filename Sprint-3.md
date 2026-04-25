@@ -87,7 +87,9 @@ This model guarantees that no user action is lost, that the UI always reflects t
 
 </details>
 </details>
+
 ## 6. Local Storage Management
+
 <details>
 <summary><b>Explanation</b></summary>
 
