@@ -68,9 +68,24 @@ These strategies ensure reliability, data consistency, and a seamless user exper
 
 The application uses a hybrid local storage strategy that adapts to the type of data being managed. Structured and persistent data, such as saved listings and pending operations, is handled using SwiftData, providing a reliable offline database.
 
-Lightweight data, such as cached user profiles and proximity events, is stored in UserDefaults for quick access. Additionally, disk-based caching is used for listings and applications, allowing the app to load meaningful data instantly even without network access.
+</details>
 
-In-memory caching is used for images, ensuring smooth performance and efficient resource usage. This combination of storage mechanisms allows the system to remain fast, consistent, and resilient.
+<details>
+<summary><b>iOS Local Storage Implementation (Detailed)</b></summary>
+
+![Local Storage](URL_DE_TU_IMAGEN)
+
+This diagram shows the exact implementation of local storage in the iOS client:
+
+- SwiftData is used for persistent domain models such as saved listings and pending operations.
+- Pending actions (favorites and applications) are flushed using NWPathMonitor when connectivity is restored.
+- UserDefaults stores lightweight session data such as the user profile.
+- Cache layers include:
+  - NSCache for in-memory images
+  - URLCache for HTTP responses
+  - Disk-based JSON cache for listings, applications, and geocoding results
+
+This complements the overall offline-first architecture by ensuring that different types of data are stored using the most appropriate mechanism.
 
 </details>
 
