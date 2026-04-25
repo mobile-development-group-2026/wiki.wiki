@@ -5,7 +5,7 @@
 
 [Link iOS repository](https://github.com/mobile-development-group-2026/swift)
 
-## 1. Eventual Connectivity Strategies Design
+## 1. Strategies Design
 <details>
 <summary><b>Explanation</b></summary>
 
@@ -50,19 +50,15 @@ Additionally, caching mechanisms and offline persistence ensure that the applica
 ## 4. Business Questions and Their Data Pipelines
 <details>
 <summary><b>Explanation</b></summary>
-What % of registered users have completed onboarding, segmented by role?
+
 The first business question analyzes onboarding completion rates segmented by user role. The pipeline starts with authentication and user synchronization, followed by onboarding completion updates. The system then aggregates users by role and calculates the percentage of those who have completed onboarding, providing insight into user activation.
 
-What % of students who favorited a listing went on to apply for it?
 The second business question focuses on the conversion from favorites to applications. When a student favorites a listing, a record is created linking the user and the listing. When the same student applies, an application record is generated. By joining these datasets, the system calculates the percentage of favorites that result in applications, revealing user intent and listing effectiveness.
 
-What is the application approval rate per listing, and does including a preferred viewing datetime increase the approval rate?
 The third business question evaluates application approval rates and the impact of including a preferred viewing datetime. Applications store both status and optional scheduling data. As landlords review applications, their decisions are recorded. The system aggregates this data per listing and compares approval rates between applications with and without preferred visit times to identify patterns that improve outcomes.
 
-Does the GPS tell if students get near a listed property?
 The fourth business question uses GPS data to determine whether students physically approach listed properties. The system captures device location, compares it to listing coordinates, and generates proximity events when users enter a defined radius. These events are stored locally and synchronized later. However, the current radius must be corrected to ensure meaningful results.
 
-Which listing price ranges and property types have the highest favorites-to-application conversion rate?
 The fifth business question analyzes which listing price ranges and property types produce the highest conversion from favorites to applications. By combining listing, favorite, and application data, the system groups listings by price and type and calculates conversion rates, enabling data-driven decisions for optimizing listings.
 
 </details>
@@ -70,14 +66,13 @@ The fifth business question analyzes which listing price ranges and property typ
 ## 5. Eventual Connectivity Strategies Implementation
 <details>
 <summary><b>Explanation</b></summary>
+This strategy is used for Action-Oriented Intent. It ensures that the user's desire to change the state of the system is captured regardless of the network environment.
 
-The application implements three main eventual connectivity strategies. The first applies to favorites, where user actions are stored locally and synchronized later if network requests fail. This ensures instant feedback for frequent interactions.
+* Favorites: Used to ensure the "Save" action is permanent. When a user stars a property, the app creates a PendingFavoriteOp. If the network is down, this operation sits in a queue. Upon reconnection, the app replays these operations to the backend in the exact order they were created.
 
-The second applies to applications, which are critical business events. If an application cannot be sent immediately, it is stored locally with all required data and later synchronized with the backend, while the UI reflects the action instantly.
+* Applications: Used for the high-stakes process of property inquiry. Because applications involve significant data (schedules, bios), the app uses this strategy to prevent data loss. It creates a "synthetic" application locally so the user sees a "Pending" status in their Activity tab immediately, which is later swapped for a real server ID.
 
-The third applies to GPS proximity events. These are generated passively in the background when users approach listings and are stored locally before being sent in bulk once connectivity is restored.
-
-These strategies ensure reliability, data consistency, and a seamless user experience.
+* Proximity Tracking: Used for background analytics. GPS events are often triggered in basements or high-density areas with poor signal. These are captured as local events and batch-uploaded only when a stable connection is confirmed.
 
 </details>
 
@@ -211,20 +206,15 @@ The sprint also includes connectivity services, local draft persistence, offline
 <details>
 <summary><b>Explanation</b></summary>
 
-What % of registered users have completed onboarding, segmented by role?
-The backend already supports this question through the `users` table, which stores `role` and `onboarded`. The data pipeline begins when a user signs up with Clerk and the Flutter app calls `/api/v1/auth/sync`. The Rails API creates or updates the user and stores the role. During onboarding, the app updates the user profile and eventually sets `onboarded` to true. The analytics calculation should group users by role and calculate the percentage of users where `onboarded = true` over the total number of registered users in each role.
+BQ1 asks what percentage of registered users have completed onboarding, segmented by role. The backend already supports this question through the `users` table, which stores `role` and `onboarded`. The data pipeline begins when a user signs up with Clerk and the Flutter app calls `/api/v1/auth/sync`. The Rails API creates or updates the user and stores the role. During onboarding, the app updates the user profile and eventually sets `onboarded` to true. The analytics calculation should group users by role and calculate the percentage of users where `onboarded = true` over the total number of registered users in each role.
 
-What % of students who favorited a listing went on to apply for it?
-The Rails API already has the necessary backend structure through the `favorites` and `applications` models. A favorite connects a user to a listing, and an application connects a student to a listing. The intended pipeline is that a student favorites a listing, the backend stores the event in `favorites`, and later, if the same student applies to the same listing, the backend stores that in `applications`. The conversion rate is calculated by joining favorites and applications using `user_id/student_id` and `listing_id`. However, in the Flutter code reviewed, the client-side favorite and application flows are not fully implemented yet, so the backend supports this BQ but the Flutter app still needs the UI and service methods to generate the data consistently.
+BQ2 asks what percentage of students who favorited a listing went on to apply for it. The Rails API already has the necessary backend structure through the `favorites` and `applications` models. A favorite connects a user to a listing, and an application connects a student to a listing. The intended pipeline is that a student favorites a listing, the backend stores the event in `favorites`, and later, if the same student applies to the same listing, the backend stores that in `applications`. The conversion rate is calculated by joining favorites and applications using `user_id/student_id` and `listing_id`. However, in the Flutter code reviewed, the client-side favorite and application flows are not fully implemented yet, so the backend supports this BQ but the Flutter app still needs the UI and service methods to generate the data consistently.
 
-What is the application approval rate per listing, and does including a preferred viewing datetime increase the approval rate?
-The Rails API supports this through the `applications` table, which includes `listing_id`, `student_id`, `status`, `preferred_visit_at`, `student_notes`, `landlord_notes`, and `reviewed_at`. The pipeline begins when a student applies to a listing. The landlord later updates the application status to approved or denied. The approval rate is calculated per listing by dividing approved applications by total reviewed applications. To evaluate the impact of the preferred viewing datetime, applications should be split into two groups: those with `preferred_visit_at` and those without it. The approval rate of both groups can then be compared. Again, the backend supports this, but the Flutter client does not yet fully expose application submission and review flows.
+BQ3 asks what the application approval rate is per listing and whether including a preferred viewing datetime increases the approval rate. The Rails API supports this through the `applications` table, which includes `listing_id`, `student_id`, `status`, `preferred_visit_at`, `student_notes`, `landlord_notes`, and `reviewed_at`. The pipeline begins when a student applies to a listing. The landlord later updates the application status to approved or denied. The approval rate is calculated per listing by dividing approved applications by total reviewed applications. To evaluate the impact of the preferred viewing datetime, applications should be split into two groups: those with `preferred_visit_at` and those without it. The approval rate of both groups can then be compared. Again, the backend supports this, but the Flutter client does not yet fully expose application submission and review flows.
 
-Does the GPS tell if students get near a listed property?
-The Flutter app includes location services, a map view model, a GPS view model, saved listings, and location alerts. The app can get the current position, calculate distances, and detect whether the user is near saved listings. The Rails API also includes a `ProximityEvent` model and a `/api/v1/proximity_events/bulk` endpoint intended to receive GPS proximity events. The intended pipeline is that the mobile app detects proximity locally, creates an event with listing information, location, radius, and timestamp, and later sends those events to the backend. The backend stores them in `proximity_events`, and analytics can group them by sector, city, listing, or date. In the current Flutter code, the local GPS behavior exists, but the client-side synchronization to the backend proximity endpoint is not fully connected yet.
+BQ4 asks whether GPS tells if students get near a listed property. The Flutter app includes location services, a map view model, a GPS view model, saved listings, and location alerts. The app can get the current position, calculate distances, and detect whether the user is near saved listings. The Rails API also includes a `ProximityEvent` model and a `/api/v1/proximity_events/bulk` endpoint intended to receive GPS proximity events. The intended pipeline is that the mobile app detects proximity locally, creates an event with listing information, location, radius, and timestamp, and later sends those events to the backend. The backend stores them in `proximity_events`, and analytics can group them by sector, city, listing, or date. In the current Flutter code, the local GPS behavior exists, but the client-side synchronization to the backend proximity endpoint is not fully connected yet.
 
-Which listing price ranges and property types have the highest favorites-to-application conversion rate?
-The backend can support this by combining `listings`, `favorites`, and `applications`. Listings provide `rent` and `property_type`, favorites provide the initial interest signal, and applications provide the stronger conversion signal. The data pipeline groups listings by price bucket and property type, then calculates how many favorites became applications for each segment. As with BQ2, the backend structure exists, but the Flutter client still needs complete favorite and application UI/service integration to reliably produce this data from Android users.
+BQ5 asks which listing price ranges and property types have the highest favorites-to-application conversion rate. The backend can support this by combining `listings`, `favorites`, and `applications`. Listings provide `rent` and `property_type`, favorites provide the initial interest signal, and applications provide the stronger conversion signal. The data pipeline groups listings by price bucket and property type, then calculates how many favorites became applications for each segment. As with BQ2, the backend structure exists, but the Flutter client still needs complete favorite and application UI/service integration to reliably produce this data from Android users.
 
 </details>
 
