@@ -85,23 +85,11 @@ The application uses a hybrid local storage strategy that adapts to the type of 
 </details>
 
 <details>
-<summary><b>iOS Local Storage Implementation (Detailed)</b></summary>
+This is used for Data Durability and Critical State. It is reserved for data that must survive if the phone restarts or if the OS tries to clear memory.
 
+* SwiftData: Specifically used for the Transaction Queues. All PendingFavoriteOp and PendingApplicationOp objects are stored here. Because SwiftData is non-evictable, these queues are protected even if the user doesn't open the app for weeks.
 
-![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-3/WhatsApp%20Image%202026-04-25%20at%2000.34.23.jpeg)
-
-
-This diagram shows the exact implementation of local storage in the iOS client:
-
-- SwiftData is used for persistent domain models such as saved listings and pending operations.
-- Pending actions (favorites and applications) are flushed using NWPathMonitor when connectivity is restored.
-- UserDefaults stores lightweight session data such as the user profile.
-- Cache layers include:
-  - NSCache for in-memory images
-  - URLCache for HTTP responses
-  - Disk-based JSON cache for listings, applications, and geocoding results
-
-This complements the overall offline-first architecture by ensuring that different types of data are stored using the most appropriate mechanism.
+* UserDefaults: Used for Session Routing. On app launch, the system must instantly decide whether to show the Login screen, the Onboarding screen, or the Dashboard. By storing the SyncResponse (User Profile) here, the app reads the onboarded flag synchronously, preventing a "flash" of the wrong screen.
 
 </details>
 
@@ -143,12 +131,14 @@ This implementation avoids traditional thread management complexities such as lo
 <details>
 <summary><b>Explanation</b></summary>
 
-The caching strategy follows a stale-while-revalidate approach, where cached data is displayed immediately and refreshed in the background. User profiles, listings, and applications are cached locally, allowing the app to function smoothly even without connectivity.
+This is used for Performance and UI Responsiveness. It follows a "stale-while-revalidate" pattern to eliminate loading spinners.
+* Disk Caching (CacheService): Used for Onboarding Drafts and Feed Data.
+Onboarding: As you enter text for your bio or property rules, the app calls save() to write a Draft struct to disk. If you kill the app and return, restore() pulls that data back.
+Feed: The "listings" key stores the top 50 properties so the Discover tab is never empty on launch.
 
-Images are cached both in memory and on disk, reducing load times and improving the browsing experience. Backend components also cache authentication keys to reduce repeated processing overhead.
+* Map Caching: Used for Geographic Data. Geocoding (turning an address into a coordinate) is expensive and slow. The app uses the geocoords cache to store [id: Coord] pairs. Once an address is geocoded, it is never requested again, saving battery and API costs.
 
-Overall, caching improves performance, reduces network dependency, and enhances the reliability of the application.
-
+* Memory Caching (ImageMemoryCache): Used for Visual Fluidity. It stores listing photos in RAM. This is specifically used during scrolling so that as a user swipes through listings, the images are already "warmed up" and appear instantly without a download delay.
 </details>
 
 </details>
