@@ -124,6 +124,7 @@ This implementation avoids traditional thread management complexities such as lo
 (See full technical breakdown in implementation file)
 
 </details>
+
 ## 8. Cache Strategy
 <details>
 <summary><b>Explanation</b></summary>
