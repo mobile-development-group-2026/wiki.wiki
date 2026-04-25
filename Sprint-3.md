@@ -95,14 +95,35 @@ This complements the overall offline-first architecture by ensuring that differe
 <details>
 <summary><b>Explanation</b></summary>
 
-The multithreading strategy is designed to maintain responsiveness while handling background operations efficiently. The application uses Swift’s async/await model to perform network requests and data processing asynchronously, preventing UI blocking.
+The application uses asynchronous programming to ensure that network operations, local storage, and background processing do not block the UI. Both Flutter and iOS implementations rely on structured concurrency principles, allowing tasks to execute in parallel while maintaining a responsive interface.
 
-UI updates are managed using `@MainActor`, ensuring thread safety and consistency. Background tasks are used for operations such as image prefetching, geocoding, and synchronization of pending actions. Task groups allow multiple operations to run concurrently, improving performance when handling collections of data.
-
-Connectivity monitoring runs on background threads and automatically triggers synchronization processes. This approach ensures that the application remains responsive while efficiently managing complex operations.
+UI updates are always executed on the main thread, while network calls, geolocation, and data processing are handled asynchronously. Connectivity monitoring and synchronization tasks run in the background and are triggered only when needed, ensuring efficient resource usage.
 
 </details>
 
+<details>
+<summary><b>iOS Multithreading Implementation (Detailed)</b></summary>
+
+The iOS implementation uses Swift Structured Concurrency to efficiently parallelize operations such as loading listings, fetching favorites, and geocoding addresses.
+
+Key strategies include:
+
+- `@MainActor` to guarantee UI-safe updates at compile time
+- `async let` to run independent I/O operations in parallel (e.g., listings and favorites)
+- `withTaskGroup` to dynamically parallelize geocoding tasks for multiple listings
+
+This allows the system to reduce latency significantly. For example, instead of processing listings sequentially (which would scale linearly), geocoding tasks are executed concurrently, reducing total execution time to the slowest task.
+
+The execution hierarchy ensures that:
+- UI-related updates always run on the main thread
+- Network and geocoding operations run on background threads
+- All child tasks complete before returning results
+
+This implementation avoids traditional thread management complexities such as locks, dispatch groups, and manual synchronization, relying instead on structured concurrency guarantees.
+
+(See full technical breakdown in implementation file)
+
+</details>
 ## 8. Cache Strategy
 <details>
 <summary><b>Explanation</b></summary>
