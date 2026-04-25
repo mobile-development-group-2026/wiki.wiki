@@ -73,7 +73,7 @@ The application uses a hybrid local storage strategy that adapts to the type of 
 <details>
 <summary><b>iOS Local Storage Implementation (Detailed)</b></summary>
 
-![Local Storage](URL_DE_TU_IMAGEN)
+![Local Storage](sprint-3/WhatsApp Image 2026-04-25 at 00.34.23.jpeg)
 
 This diagram shows the exact implementation of local storage in the iOS client:
 
