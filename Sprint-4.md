@@ -1,30 +1,6 @@
 # Sprint 4 Wiki
 
 ## 1. Sprint 4 General Information
-
-```mermaid
-flowchart TD
-    A[Sprint 4 Deliverable] --> B[App Implementation]
-    A --> C[Definition and Documentation]
-    A --> D[Viva Voce Preparation]
-
-    B --> E[Features from Sprint 2 and Sprint 3 implemented or improved]
-    B --> F[New Sprint 4 features]
-    B --> G[New Sprint 4 views]
-    B --> H[New Sprint 4 Business Questions]
-
-    C --> I[Value Proposition]
-    C --> J[Micro-optimization Strategy]
-    C --> K[Eventual Connectivity Strategy]
-    C --> L[Local Storage Strategy]
-    C --> M[Multi-threading Strategy]
-    C --> N[Caching Strategy]
-
-    D --> O[Real Device Testing]
-    D --> P[Repository Tools Evidence]
-    D --> Q[Firebase App Distribution]
-```
-
 ---
 
 ## 2. Value Proposition
@@ -68,21 +44,7 @@ flowchart TD
 
 > Requirement: List all the features delivered in this sprint, including those already implemented in Sprint 2, and differentiate which functionalities correspond to Sprint 2, Sprint 3, and Sprint 4.
 
-```mermaid
-flowchart LR
-    A[Implemented Functionalities] --> B[Sprint 2 Functionalities]
-    A --> C[Sprint 3 Functionalities]
-    A --> D[Sprint 4 Functionalities]
 
-    B --> B1[Feature S2-1]
-    B --> B2[Feature S2-2]
-
-    C --> C1[Feature S3-1]
-    C --> C2[Feature S3-2]
-
-    D --> D1[Feature S4-1]
-    D --> D2[Feature S4-2]
-```
 
 ### 3.1 Sprint 2 Functionalities
 
@@ -118,23 +80,6 @@ flowchart LR
 | S4-NF1 | `Feature name` | `Team member` | `Platform` | `Description` | `Concurrency / Local Storage / Caching / Eventual Connectivity` | `Link` |
 | S4-NF2 | `Feature name` | `Team member` | `Platform` | `Description` | `Concurrency / Local Storage / Caching / Eventual Connectivity` | `Link` |
 
-### 4.2 New Features Requirement Coverage
-
-```mermaid
-flowchart TD
-    A[Sprint 4 New Features] --> B[Feature 1]
-    A --> C[Feature 2]
-    A --> D[Feature 3]
-
-    B --> E[Different from Sprint 2]
-    B --> F[Different from Sprint 3]
-
-    C --> G[Different from Sprint 2]
-    C --> H[Different from Sprint 3]
-
-    D --> I[Different from Sprint 2]
-    D --> J[Different from Sprint 3]
-```
 
 ---
 
@@ -147,22 +92,7 @@ flowchart TD
 | S4-V1 | `View name` | `Team member` | `Platform` | `Functionality` | Yes | `Link or screenshot` |
 | S4-V2 | `View name` | `Team member` | `Platform` | `Functionality` | Yes | `Link or screenshot` |
 
-```mermaid
-flowchart LR
-    A[Sprint 4 Views] --> B[Platform A Views]
-    A --> C[Platform B Views]
 
-    B --> D[View A1]
-    B --> E[View A2]
-
-    C --> F[View B1]
-    C --> G[View B2]
-
-    D --> H[Total Views = X]
-    E --> H
-    F --> H
-    G --> H
-```
 
 ---
 
@@ -170,16 +100,7 @@ flowchart LR
 
 > Requirement: Specify the BQs for this sprint and differentiate which BQs correspond to Sprint 2, Sprint 3, and Sprint 4.
 
-```mermaid
-flowchart TD
-    A[Business Questions] --> B[Sprint 2 BQs]
-    A --> C[Sprint 3 BQs]
-    A --> D[Sprint 4 BQs]
 
-    B --> B1[BQ S2-1]
-    C --> C1[BQ S3-1]
-    D --> D1[BQ S4-1]
-```
 
 ### 6.1 Sprint 2 Business Questions
 
@@ -210,16 +131,6 @@ flowchart TD
 
 > Requirement: Design, implement, and justify micro-optimization strategies within the app. First evaluate the performance using the profiling tool before the implementation, then implement the optimization, and finally use the profiling tool again to test the modified features.
 
-```mermaid
-flowchart TD
-    A[Micro-optimization Process] --> B[Select feature to optimize]
-    B --> C[Profile before optimization]
-    C --> D[Record baseline results]
-    D --> E[Implement micro-optimization]
-    E --> F[Profile after optimization]
-    F --> G[Compare results]
-    G --> H[Justify improvement]
-```
 
 ### 7.1 Selected Feature or Functionality
 
@@ -279,20 +190,6 @@ Paste code snippet after optimization here.
 
 > Requirement: Specify the eventual connectivity strategy or strategies.
 
-```mermaid
-flowchart TD
-    A[Connectivity State] --> B{Is the device online?}
-
-    B -->|Yes| C[Use remote service]
-    B -->|No| D[Use offline strategy]
-
-    D --> E[Show cached/local data if available]
-    D --> F[Show error or retry state if data is unavailable]
-    D --> G[Queue or postpone operations if applicable]
-
-    C --> H[Sync or update data]
-    H --> I[Display updated information]
-```
 
 ### 8.1 Strategy Description
 
@@ -323,14 +220,6 @@ flowchart TD
 
 > Requirement: Specify the local storage strategy or strategies.
 
-```mermaid
-flowchart TD
-    A[Local Storage Strategy] --> B[Data to store]
-    B --> C[Storage mechanism]
-    C --> D[Read data from local storage]
-    D --> E[Use data in app functionality]
-    E --> F[Update or delete stored data when needed]
-```
 
 ### 9.1 Strategy Description
 
@@ -356,16 +245,6 @@ flowchart TD
 
 > Requirement: Specify the multi-threading strategy or strategies. If selected as the required strategy, at least one new feature must implement it per mobile app, and this functionality must exist in both platforms.
 
-```mermaid
-flowchart TD
-    A[User Action] --> B[Start concurrent/asynchronous operation]
-    B --> C[Do work outside blocking UI flow]
-    C --> D{Operation result}
-
-    D -->|Success| E[Update UI with result]
-    D -->|Error| F[Show error state]
-    D -->|Loading| G[Show loading state]
-```
 
 ### 10.1 Strategy Description
 
@@ -393,19 +272,6 @@ Paste code snippet showing the concurrency or asynchronous strategy here.
 ## 11. Caching Strategy
 
 > Requirement: Specify the caching strategy or strategies.
-
-```mermaid
-flowchart TD
-    A[Request data] --> B{Is data available in cache?}
-
-    B -->|Yes| C[Load data from cache]
-    B -->|No| D[Fetch data from remote source]
-
-    D --> E[Store result in cache]
-    E --> F[Display data]
-
-    C --> F
-```
 
 ### 11.1 Strategy Description
 
