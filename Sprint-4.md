@@ -313,6 +313,8 @@ for op in pendingOps {
 ## 8. Eventual Connectivity Strategy 
 <details>
 <summary><b>(Summary)</b></summary>
+
+
 ### 8.1 Strategy Description
 
 Roomora implements eventual connectivity using a combination of SwiftData persistent queues, `CacheService` (UserDefaults-backed JSON serialization), and `NWPathMonitor` for network state observation. When an action fails due to no network, it is queued locally and replayed automatically when connectivity returns — without requiring user intervention.
@@ -343,6 +345,8 @@ Actions are applied optimistically to the UI immediately (card disappears, star 
 ## 9. Local Storage Strategy 
 <details>
 <summary><b>(Summary)</b></summary>
+
+
 ### 9.1 Strategy Description
 
 Roomora uses two complementary local storage mechanisms: SwiftData for structured, persistent operation queues that survive app restarts, and CacheService (UserDefaults-backed JSON) for lightweight read-through caching of API responses and pending profile saves.
@@ -376,6 +380,8 @@ Roomora uses two complementary local storage mechanisms: SwiftData for structure
 ## 10. Multi-threading / Concurrency Strategy 
 <details>
 <summary><b>(Summary)</b></summary>
+
+
 ### 10.1 Strategy Description
 
 Roomora uses Swift's structured concurrency (`async/await`, `Task`, `async let`) throughout. All network calls are `async throws` functions called from `@MainActor`-isolated ViewModels. Background work (image prefetch, pending op flush, chat polling) runs in detached `Task` instances and publishes results back to the main actor. `NWPathMonitor` callbacks are dispatched to a background queue and bridged back to `@MainActor` via `Task { @MainActor in }`.
@@ -428,6 +434,8 @@ Using async let for parallel feed loading reduces startup time proportionally to
 ## 11. Caching Strategy
 <details>
 <summary><b>(Summary)</b></summary>
+
+
 ### 11.1 Strategy Description
 
 Roomora uses a two-layer cache: an in-memory ImageMemoryCache (NSCache-backed) for decoded `UIImage` objects, and a disk-backed `CacheService` (UserDefaults JSON) for API response data. The image cache enables instant rendering of previously loaded avatars and listing photos. The data cache pre-populates feeds on app launch before the network responds.
@@ -454,6 +462,7 @@ Roomora uses a two-layer cache: an in-memory ImageMemoryCache (NSCache-backed) f
 ### 11.4 Justification
 
 The two-layer approach separates concerns: NSCache handles image lifecycle automatically under memory pressure, while UserDefaults JSON provides explicit control over data freshness with simple overwrite-on-fetch semantics. Prefetching listing cover photo URLs during loadListings means images are in memory before the user scrolls to them, eliminating the common blank-then-pop visual artifact. The geocoordinate cache is persistent because addresses rarely change and CLGeocoder has rate limits, caching indefinitely is the correct policy here.
+
 </details>
 
 
