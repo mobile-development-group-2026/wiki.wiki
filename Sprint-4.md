@@ -430,3 +430,6 @@ The two-layer approach separates concerns: NSCache handles image lifecycle autom
 
 # Ethics Video
 [Team's Ethics Video for Sprint 4](https://youtu.be/40s-6bN6qf8?si=hZG2no7t4diw7hLT)
+
+# Analytics Dashboard
+https://roomora-dashboard-w9gd.onrender.com/
