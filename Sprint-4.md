@@ -100,7 +100,7 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-V4 | MyProfileView | Juan David Ortiz / Nicole Martinez| iOS / Android | Editable student profile screen with lifestyle, housing, and bio sections | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-V5 | RoommateFilterSheet / ListingFilterSheet | Andy Ortiz | iOS | Bottom sheets for applying lifestyle and housing filters to the feed | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 </details>
----
+
 
 ## 6. Sprint 4 Business Questions (iOS)
 <details>
@@ -113,7 +113,7 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-BQ4 | How many messages does the average matched pair exchange before the conversation goes silent (no messages for 7+ days)? | Type 3 | messages, conversations tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-BQ5 | What percentage of users who edit their profile after onboarding receive more likes in the following 7 days compared to the 7 days before? | Type* | users, likes, student_profiles, lifestyle_profiles | Juan David Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 </details>
----
+
 ## 7 Micro-Optimization Strategy
 ## 7.1 Android
 <details>
@@ -161,7 +161,7 @@ The implemented micro-optimization strategy focused on reducing unnecessary rebu
 
 The implemented optimizations improve the application by reducing unnecessary widget rebuilds, lowering memory allocations, and minimizing rendering overhead during intensive operations. The use of const widgets, lazy builders, RepaintBoundary, and selective listeners reduced the number of unnecessary UI updates, improving responsiveness during authentication, navigation, and home scrolling interactions. Image-related optimizations such as CachedNetworkImage and controlled cache sizing reduced RAM consumption and stabilized memory behavior while uploading multiple images. Additionally, removing unnecessary print() statements, improving async handling, and optimizing background operations helped increase application stability during offline and reconnection scenarios. The profiling results support these improvements because the post-optimization traces show smoother scrolling behavior, more stable memory usage patterns, reduced rendering spikes, and better recovery behavior after network interruptions.
 </details>
----
+
 
 ## 7.2 iOS
 <details>
@@ -328,7 +328,7 @@ Actions are applied optimistically to the UI immediately (card disappears, star 
 
 `NWPathMonitor` fires on each connectivity change. When status becomes `.satisfied`, pending queues are flushed in chronological order. Each op is attempted sequentially; if one fails, the flush stops and retries next time connectivity is restored. For favorites, server state is merged back after flush to reconcile any conflicts.
 </details>
----
+
 
 ## 9. Local Storage Strategy 
 <details>
@@ -361,7 +361,7 @@ Roomora uses two complementary local storage mechanisms: SwiftData for structure
 | Profile editing | PendingProfileSave queues failed saves; flushed on reconnect |
 | Map view | Geocoordinate cache avoids redundant CLGeocoder calls per listing |
 </details>
----
+
 
 ## 10. Multi-threading / Concurrency Strategy 
 <details>
@@ -413,7 +413,7 @@ private func startPolling(clerk: Clerk) {
 
 Using async let for parallel feed loading reduces startup time proportionally to the number of independent requests, 5 sequential requests at ~300ms each would take ~1.5s, in parallel they complete in ~300ms total. The chat polling task is cancellable and self-contained, preventing resource leaks when the chat sheet is dismissed. All UI mutations are confined to @MainActor, eliminating data races without explicit locking.
 </details>
----
+
 
 ## 11. Caching Strategy (iOS)
 <details>
