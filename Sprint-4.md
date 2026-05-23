@@ -187,8 +187,12 @@ Flujo: abrir app → tab **Activity** → scroll en la lista → togglear favori
 | # Threads en estabilización | 10 | 9 | — |
 | Thermal State | Fair | Nominal | ok |
  
+
+
 ![](sprint-4/Profiling Android/WhatsApp Image 2026-05-23 at 04.15.33.jpeg)
  
+
+
 ## Causas raíz
  
 1. **`DateFormatter` / `ISO8601DateFormatter` por render** en `StudentHomeView.formatDate()` y `formatDateTime()`, llamados dentro de un `ForEach` → un objeto nuevo por celda visible durante el scroll. Estos formatters son costosos porque cargan locale, timezone y calendario al inicializarse.
