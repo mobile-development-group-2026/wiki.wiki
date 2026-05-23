@@ -20,6 +20,13 @@ Roomora connects university students seeking housing and roommates through a sin
 
 | Sprint | Feature | Description | How it supports the value proposition |
 |---|---|---|---|
+Sprint 2 | GPS Integration | Sends an in-app alert when a student is physically near a saved listing they haven't visited | Encourages spontaneous property visits, reducing the gap between digital browsing and real-world decision-making
+Sprint 2 | Listing Management & Publication | Landlords can create listings with rent, deposit, lease length, move-in date, photos and house rules | Ensures students have complete, structured information to make informed applications, replacing fragmented landlord communication
+Sprint 2 | Offline Browsing | Caches listings locally and queues user actions when connection is poor or unavailable | Ensures continuity of the housing search regardless of connectivity, critical for students browsing on the go
+Sprint 2 | Filter Relaxation | Suggests loosening specific filters when few matches are found | Prevents dead ends in the search experience and keeps students engaged without requiring manual trial and error
+Sprint 2 | Email/Password Authentication | Users register and log in with email and password, selecting a role (Student or Landlord) at signup | Establishes verified identity as the foundation of trust between students and landlords on the platform
+Sprint 2 | Map & Location Services | Displays all available listings as pins on a map with a tappable detail card | Gives students spatial context relative to campus, addressing the problem of evaluating neighborhood proximity across fragmented platforms
+| Sprint 3 | `Feature name` | `Description` | `Justification` |
 | Sprint 4 | Roommate Feed & Like System | Students browse roommate cards and like profiles; mutual likes create a match | Enables students to discover compatible roommates in a familiar, low-friction interaction model |
 | Sprint 4 | Match System | Mutual likes automatically create a match record stored server-side | Gives both users a verified signal of mutual interest before any contact is made |
 | Sprint 4 | In-App Chat | Matched students can message each other via a polling-based chat system | Removes the need to exchange personal contact info before trust is established |
