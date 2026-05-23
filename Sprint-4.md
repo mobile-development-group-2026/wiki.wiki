@@ -395,7 +395,7 @@ private func startPolling(clerk: Clerk) {
 
 ### 10.4 Justification
 
-Using `async let` for parallel feed loading reduces startup time proportionally to the number of independent requests — 5 sequential requests at ~300ms each would take ~1.5s; in parallel they complete in ~300ms total. The chat polling task is cancellable and self-contained, preventing resource leaks when the chat sheet is dismissed. All UI mutations are confined to `@MainActor`, eliminating data races without explicit locking.
+Using async let for parallel feed loading reduces startup time proportionally to the number of independent requests, 5 sequential requests at ~300ms each would take ~1.5s, in parallel they complete in ~300ms total. The chat polling task is cancellable and self-contained, preventing resource leaks when the chat sheet is dismissed. All UI mutations are confined to @MainActor, eliminating data races without explicit locking.
 
 ---
 
@@ -403,7 +403,7 @@ Using `async let` for parallel feed loading reduces startup time proportionally 
 
 ### 11.1 Strategy Description
 
-Roomora uses a two-layer cache: an in-memory `ImageMemoryCache` (NSCache-backed) for decoded `UIImage` objects, and a disk-backed `CacheService` (UserDefaults JSON) for API response data. The image cache enables instant rendering of previously loaded avatars and listing photos. The data cache pre-populates feeds on app launch before the network responds.
+Roomora uses a two-layer cache: an in-memory ImageMemoryCache (NSCache-backed) for decoded `UIImage` objects, and a disk-backed `CacheService` (UserDefaults JSON) for API response data. The image cache enables instant rendering of previously loaded avatars and listing photos. The data cache pre-populates feeds on app launch before the network responds.
 
 ### 11.2 Cached Data
 
@@ -426,7 +426,7 @@ Roomora uses a two-layer cache: an in-memory `ImageMemoryCache` (NSCache-backed)
 
 ### 11.4 Justification
 
-The two-layer approach separates concerns: NSCache handles image lifecycle automatically under memory pressure (OS evicts when needed), while UserDefaults JSON provides explicit control over data freshness with simple overwrite-on-fetch semantics. Prefetching listing cover photo URLs during `loadListings` means images are in memory before the user scrolls to them, eliminating the common blank-then-pop visual artifact. The geocoordinate cache is persistent because addresses rarely change and CLGeocoder has rate limits — caching indefinitely is the correct policy here.
+The two-layer approach separates concerns: NSCache handles image lifecycle automatically under memory pressure, while UserDefaults JSON provides explicit control over data freshness with simple overwrite-on-fetch semantics. Prefetching listing cover photo URLs during loadListings means images are in memory before the user scrolls to them, eliminating the common blank-then-pop visual artifact. The geocoordinate cache is persistent because addresses rarely change and CLGeocoder has rate limits, caching indefinitely is the correct policy here.
 
 # Ethics Video
 [Team's Ethics Video for Sprint 4](https://youtu.be/40s-6bN6qf8?si=hZG2no7t4diw7hLT)
