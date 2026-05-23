@@ -54,7 +54,7 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 </details>
 
 
----
+
 
 ## 3. Functionalities Implemented by Sprint
 <details>
@@ -73,10 +73,12 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-F6 | Feed Filters | Roommate and listing feeds support local filters (sleep schedule, cleanliness, university, move-in month, price, bedrooms, property type) applied only on tap of Apply | iOS / Android | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-F7 | Roommate Profile View | Tapping a roommate card opens the full profile sheet; Contact button only shown to matched users | iOS / Android| Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 </details>
----
+
 ## 4. New Features Summary 
+
 <details>
 <summary><b>(Summary)</b></summary>
+
 | ID | Feature | Owner | Platform | Description | Related requirement | Evidence |
 |---|---|---|---|---|---|---|
 | S4-NF1 | Like & Match System with Eventual Connectivity | Andy Ortiz | iOS | Likes are queued locally via SwiftData PendingLikeOp when offline and flushed automatically on network restore via NWPathMonitor | Eventual Connectivity + Local Storage | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
@@ -85,7 +87,7 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-NF4 | Feed Filters with Local Filtering | Andy Ortiz / Nicole Martinez| iOS / Android| Draft/applied filter pattern; filters computed locally over cached feed data without additional network calls | Caching | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-NF5 | Lottie Match Animation | Andy Ortiz | iOS | Full-screen Lottie animation plays on mutual match detection; heart burst animation plays on like tap | — | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 </details>
----
+
 
 ## 5. Sprint 4 New Views
 <details>
