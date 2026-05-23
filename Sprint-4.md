@@ -283,9 +283,7 @@ for op in pendingOps {
 - Thermal State se mantuvo en **Nominal** durante toda la grabación de Run 2.
 - La memoria se estabilizó más rápido → menos objetos de vida corta gestionados por ARC.
 - La reducción de CPU Time es consistente con eliminar las inicializaciones repetidas de `DateFormatter`.
-## Conclusión
- 
-Las optimizaciones siguen tres principios de micro-optimización en iOS: evitar crear objetos en funciones de render, reutilizar instancias costosas (formatters, decoders) como estáticas, y preferir estructuras de datos eficientes sobre cadenas de operaciones funcionales con colecciones intermedias.
+
 
 ## 8. Eventual Connectivity Strategy (iOS)
 
