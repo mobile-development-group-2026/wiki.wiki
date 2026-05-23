@@ -12,7 +12,7 @@
 
 
 <details>
-
+<summary><b>(Nicole)</b></summary>
 
 ### 2.1 App Value Proposition
 
