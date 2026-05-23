@@ -349,4 +349,4 @@ Paste code snippet showing the concurrency or asynchronous strategy here.
 ---
 
 # Ethics Video
-[Team's Ethics Video for Sprint 3](https://youtu.be/40s-6bN6qf8?si=hZG2no7t4diw7hLT)
+[Team's Ethics Video for Sprint 4](https://youtu.be/40s-6bN6qf8?si=hZG2no7t4diw7hLT)
