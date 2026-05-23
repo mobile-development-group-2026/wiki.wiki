@@ -1,4 +1,7 @@
 ## 1. Sprint 4 General Information
+
+[Android Repository](https://github.com/mobile-development-group-2026/flutter)
+[iOS Repository](https://github.com/mobile-development-group-2026/swift)
 ---
 
 ## 2. Value Proposition
