@@ -80,20 +80,20 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 |---|---|---|---|---|---|---|
 | S4-NF1 | Like & Match System with Eventual Connectivity | Andy Ortiz | iOS | Likes are queued locally via SwiftData PendingLikeOp when offline and flushed automatically on network restore via NWPathMonitor | Eventual Connectivity + Local Storage | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-NF2 | In-App Chat with Polling Concurrency | Andy Ortiz | iOS | Chat polls for new messages every 3 seconds using a cancellable async Task; send is optimistic with local state rollback on failure | Concurrency | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
-| S4-NF3 | Profile Editing with Offline Queue | Juan David Ortiz | iOS | Profile saves are persisted to CacheService when offline and flushed on reconnect via NWPathMonitor; dirty-state detection disables Save until a change is made | Eventual Connectivity + Local Storage | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
-| S4-NF4 | Feed Filters with Local Filtering | Andy Ortiz | iOS | Draft/applied filter pattern; filters computed locally over cached feed data without additional network calls | Caching | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-NF3 | Profile Editing with Offline Queue | Juan David Ortiz / Esteban Quiroga | iOS / Android | Profile saves are persisted to CacheService when offline and flushed on reconnect via NWPathMonitor; dirty-state detection disables Save until a change is made | Eventual Connectivity + Local Storage | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
+| S4-NF4 | Feed Filters with Local Filtering | Andy Ortiz / Nicole Martinez| iOS / Android| Draft/applied filter pattern; filters computed locally over cached feed data without additional network calls | Caching | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-NF5 | Lottie Match Animation | Andy Ortiz | iOS | Full-screen Lottie animation plays on mutual match detection; heart burst animation plays on like tap | — | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ---
 
-## 5. Sprint 4 New Views (iOS)
+## 5. Sprint 4 New Views
 
 | ID | View | Owner | Platform | Related functionality | Different from Sprint 2? | Evidence |
 |---|---|---|---|---|---|---|
-| S4-V1 | RoommateListView | Andy Ortiz | iOS | Roommate feed with like button, match overlay, and profile sheet | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-V1 | RoommateListView | Andy Ortiz / Esteban Quiroga| iOS / Android | Roommate feed with like button, match overlay, and profile sheet | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-V2 | MatchAnimationScreen | Andy Ortiz | iOS | Full-screen Lottie match celebration shown on mutual like | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-V3 | ChatView | Andy Ortiz | iOS | Polling-based in-app messaging between matched students | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
-| S4-V4 | MyProfileView | Juan David Ortiz | iOS | Editable student profile screen with lifestyle, housing, and bio sections | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-V4 | MyProfileView | Juan David Ortiz / Nicole Martinez| iOS / Android | Editable student profile screen with lifestyle, housing, and bio sections | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-V5 | RoommateFilterSheet / ListingFilterSheet | Andy Ortiz | iOS | Bottom sheets for applying lifestyle and housing filters to the feed | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ---
