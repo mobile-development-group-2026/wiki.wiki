@@ -124,13 +124,13 @@
 | S4-BQ2 | `Question` | `Type` | `Data` | `Team member` | `Implemented` | `Link` |
 
 ---
-
-## 7. Micro-Optimization Strategy
+## 7 Micro-Optimization Strategy
+## 7.1 Android
 
 > Requirement: Design, implement, and justify micro-optimization strategies within the app. First evaluate the performance using the profiling tool before the implementation, then implement the optimization, and finally use the profiling tool again to test the modified features.
 
 
-### 7.1 Selected Feature or Functionality
+### 7.1.1 Selected Feature or Functionality
 
 | Field | Description |
 |---|---|
@@ -139,14 +139,14 @@
 | Owner | `Team member` |
 | Optimization goal | `Goal` |
 
-### 7.2 Profiling Tool
+### 7.1.2 Profiling Tool
 
 | Platform | Profiling tool used |
 |---|---|
 | Platform A | `Tool name` |
 | Platform B | `Tool name` |
 
-### 7.3 Performance Before Micro-Optimization
+### 7.1.3 Performance Before Micro-Optimization
 
 | Metric | Before optimization result | Evidence |
 |---|---|---|
@@ -154,23 +154,23 @@
 | `Metric 2` | `Result` | `Screenshot / link` |
 | `Metric 3` | `Result` | `Screenshot / link` |
 
-### 7.4 Code Before Micro-Optimization
+### 7.1.4 Code Before Micro-Optimization
 
 ```text
 Paste code snippet before optimization here.
 ```
 
-### 7.5 Implemented Micro-Optimization
+### 7.1.5 Implemented Micro-Optimization
 
 `Describe the implemented micro-optimization strategy here.`
 
-### 7.6 Code After Micro-Optimization
+### 7.1.6 Code After Micro-Optimization
 
 ```text
 Paste code snippet after optimization here.
 ```
 
-### 7.7 Performance After Micro-Optimization
+### 7.1.7 Performance After Micro-Optimization
 
 | Metric | Before | After | Difference | Evidence |
 |---|---:|---:|---:|---|
@@ -178,12 +178,69 @@ Paste code snippet after optimization here.
 | `Metric 2` | `Value` | `Value` | `Difference` | `Screenshot / link` |
 | `Metric 3` | `Value` | `Value` | `Difference` | `Screenshot / link` |
 
-### 7.8 Justification
+### 7.1.8 Justification
 
 `Explain why the optimization improves the app and how the profiling results support the improvement.`
 
 ---
+## 7.2 iOS
 
+> Requirement: Design, implement, and justify micro-optimization strategies within the app. First evaluate the performance using the profiling tool before the implementation, then implement the optimization, and finally use the profiling tool again to test the modified features.
+
+
+### 7.2.1 Selected Feature or Functionality
+
+| Field | Description |
+|---|---|
+| Feature / Functionality | `Name` |
+| Platform | `Platform` |
+| Owner | `Team member` |
+| Optimization goal | `Goal` |
+
+### 7.2.2 Profiling Tool
+
+| Platform | Profiling tool used |
+|---|---|
+| Platform A | `Tool name` |
+| Platform B | `Tool name` |
+
+### 7.2.3 Performance Before Micro-Optimization
+
+| Metric | Before optimization result | Evidence |
+|---|---|---|
+| `Metric 1` | `Result` | `Screenshot / link` |
+| `Metric 2` | `Result` | `Screenshot / link` |
+| `Metric 3` | `Result` | `Screenshot / link` |
+
+### 7.2.4 Code Before Micro-Optimization
+
+```text
+Paste code snippet before optimization here.
+```
+
+### 7.2.5 Implemented Micro-Optimization
+
+`Describe the implemented micro-optimization strategy here.`
+
+### 7.2.6 Code After Micro-Optimization
+
+```text
+Paste code snippet after optimization here.
+```
+
+### 7.2.7 Performance After Micro-Optimization
+
+| Metric | Before | After | Difference | Evidence |
+|---|---:|---:|---:|---|
+| `Metric 1` | `Value` | `Value` | `Difference` | `Screenshot / link` |
+| `Metric 2` | `Value` | `Value` | `Difference` | `Screenshot / link` |
+| `Metric 3` | `Value` | `Value` | `Difference` | `Screenshot / link` |
+
+### 7.2.8 Justification
+
+`Explain why the optimization improves the app and how the profiling results support the improvement.`
+
+---
 ## 8. Eventual Connectivity Strategy
 
 > Requirement: Specify the eventual connectivity strategy or strategies.
