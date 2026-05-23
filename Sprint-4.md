@@ -187,7 +187,7 @@ Flujo: abrir app → tab **Activity** → scroll en la lista → togglear favori
 | # Threads en estabilización | 10 | 9 | — |
 | Thermal State | Fair | Nominal | ok |
  
-> 📸 _[insertar capturas Run 1 y Run 2]_
+![](sprint-4/Profiling Android/WhatsApp Image 2026-05-23 at 04.15.33.jpeg)
  
 ## Causas raíz
  
