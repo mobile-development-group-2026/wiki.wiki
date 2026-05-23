@@ -14,34 +14,41 @@
 
 ### 2.1 App Value Proposition
 
-Roomora delivers value by addressing the fragmented, unsafe, and high-pressure process students face when searching for off-campus housing and compatible roommates. The platform centralizes what previously required navigating multiple disconnected tools social media groups, general rental sites, and informal interviews into a single verified, student-oriented experience designed to be used intensively during a short critical period and then discarded, without generating artificial long-term dependency. For students, the app provides free access to apartment listings with map based search and lifestyle filters, a mutual like and matching system that surfaces compatible roommates based on sleep schedule, cleanliness, budget, and university, a detailed profile page for informed decision-making before committing to any interaction, and a real-time chat between matched users all backed by an offline-first architecture that queues actions when connectivity is unavailable and syncs automatically when the network returns. For landlords, the platform reduces vacancy time by offering direct visibility to a verified student audience alongside application management tools that remove operational complexity. The freemium model, free browsing with a one-time 30 day unlock for unlimited roommate interactions, and paid listing boosts for landlords, monetizes the platform at the moment of highest user intent without subscriptions or long-term commitments. Crucially, demand renews naturally each semester as new student cohorts enter the housing market, enabling cyclic growth without requiring artificial user retention, and platform analytics including conversion funnels, application approval rates, and proximity-based engagement data provide continuous feedback to improve matching quality and demonstrate measurable value to both sides of the marketplace.
+Roomora connects university students seeking housing and roommates through a single mobile platform. Students who need a place can browse verified listings, apply directly, and find compatible roommates based on lifestyle preferences. Students who already have a place can find vetted roommates. Unlike generic rental platforms, Roomora uses lifestyle compatibility scoring, mutual matching, and in-app messaging to reduce the friction and uncertainty of finding someone you actually want to live with.
 
 ### 2.2 Implemented Features Supporting the Value Proposition
 
 | Sprint | Feature | Description | How it supports the value proposition |
 |---|---|---|---|
-| Sprint 2 | `Feature name` | `Description` | `Justification` |
-| Sprint 3 | `Feature name` | `Description` | `Justification` |
-| Sprint 4 | `Feature name` | `Description` | `Justification` |
+| Sprint 4 | Roommate Feed & Like System | Students browse roommate cards and like profiles; mutual likes create a match | Enables students to discover compatible roommates in a familiar, low-friction interaction model |
+| Sprint 4 | Match System | Mutual likes automatically create a match record stored server-side | Gives both users a verified signal of mutual interest before any contact is made |
+| Sprint 4 | In-App Chat | Matched students can message each other via a polling-based chat system | Removes the need to exchange personal contact info before trust is established |
+| Sprint 4 | Profile Editing | Students can update all lifestyle and housing preferences after onboarding | Keeps matching data accurate as students' situations change |
+| Sprint 4 | Filters | Students can filter the roommate and listing feeds by lifestyle and housing attributes | Helps users narrow results to only the most relevant matches, reducing noise |
+| Sprint 4 | Activity Tab | Shows matches and applications in one place | Gives students a single view of their active social and housing pipeline |
 
 ### 2.3 Implemented Business Questions Supporting the Value Proposition
 
 | Sprint | Business Question | Data used | How it supports the value proposition |
 |---|---|---|---|
-| Sprint 2 | `BQ` | `Data` | `Justification` |
-| Sprint 3 | `BQ` | `Data` | `Justification` |
-| Sprint 4 | `BQ` | `Data` | `Justification` |
+| Sprint 4 | What percentage of users who receive a like also send one back (mutual match rate)? | likes table, matches table | Measures core social loop health; low rates indicate the matching UX needs adjustment |
+| Sprint 4 | Which lifestyle tags appear most frequently among matched users? | lifestyle_profiles, matches | Helps surface which compatibility signals actually drive matches, informing future ranking |
+| Sprint 4 | How many messages does the average matched pair exchange before going silent? | messages table | Indicates whether the chat feature converts matches into real conversations or just noise |
+| Sprint 4 | What is the average time from match creation to first message sent? | matches.created_at, messages.created_at | Measures urgency and engagement; long delays suggest the contact CTA needs improvement |
+| Sprint 4 | Which university has the highest ratio of havePlace to needPlace users? | users, student_profiles, lifestyle_profiles | Reveals supply/demand imbalances per institution, enabling targeted growth campaigns |
 
 ### 2.4 Proposed Revenue Model
 
-`Describe the proposed revenue model here.`
+Roomora operates on a freemium model. Core features — browsing, liking, matching, and messaging — are free. Premium students pay a monthly subscription for boosted profile visibility in the roommate feed, unlimited likes per day (free tier is rate-limited), and priority placement in search results. Landlords pay per listing or a monthly subscription for featured placement and analytics access. A future data monetization layer could offer anonymized housing demand insights to real estate developers and university housing offices.
 
 ### 2.5 Collected Data Used
 
 | Data source | Data collected | Purpose |
 |---|---|---|
-| `Source` | `Data` | `Purpose` |
-| `Source` | `Data` | `Purpose` |
+| Proximity sensor + GPS | Time, location, and listing proximity events | Detect when a student is physically near a listed property to infer interest |
+| User interactions | Likes sent, matches created, messages exchanged | Measure engagement quality and social loop health |
+| Profile data | Sleep schedule, cleanliness, lifestyle tags, university, budget | Drive compatibility matching and feed personalization |
+| Application data | Applications submitted, status, visit requests | Track the housing funnel from discovery to lease |
 
 ---
 
@@ -50,85 +57,52 @@ Roomora delivers value by addressing the fragmented, unsafe, and high-pressure p
 > Requirement: List all the features delivered in this sprint, including those already implemented in Sprint 2, and differentiate which functionalities correspond to Sprint 2, Sprint 3, and Sprint 4.
 
 
-
-### 3.1 Sprint 2 Functionalities
-
-| ID | Functionality | Description | Platform | Status | Evidence |
-|---|---|---|---|---|---|
-| S2-F1 | `Name` | `Description` | `Platform` | `Implemented / Improved` | `Link or screenshot` |
-| S2-F2 | `Name` | `Description` | `Platform` | `Implemented / Improved` | `Link or screenshot` |
-
-### 3.2 Sprint 3 Functionalities
+## 3.1 Sprint 4 Functionalities 
 
 | ID | Functionality | Description | Platform | Status | Evidence |
 |---|---|---|---|---|---|
-| S3-F1 | `Name` | `Description` | `Platform` | `Implemented / Improved` | `Link or screenshot` |
-| S3-F2 | `Name` | `Description` | `Platform` | `Implemented / Improved` | `Link or screenshot` |
-
-### 3.3 Sprint 4 Functionalities
-
-| ID | Functionality | Description | Platform | Status | Evidence |
-|---|---|---|---|---|---|
-| S4-F1 | `Name` | `Description` | `Platform` | `Implemented` | `Link or screenshot` |
-| S4-F2 | `Name` | `Description` | `Platform` | `Implemented` | `Link or screenshot` |
+| S4-F1 | Roommate Feed | Students browse roommate cards filtered by housing situation; havePlace users see needPlace students and vice versa | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-F2 | Like & Match System | Heart button on roommate card queues a like with offline support; mutual likes trigger a match and a Lottie match animation | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-F3 | Activity Tab — Matches & Applications | Unified activity screen showing matches for all users and applications for needPlace users | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-F4 | In-App Chat | Matched students can open a chat sheet from the match card; messages polled every 3 seconds with optimistic send | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-F5 | Profile Editing | Students can edit all onboarding preferences (profile, lifestyle, situation) from the Profile tab with dirty-state detection and offline queue | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-F6 | Feed Filters | Roommate and listing feeds support local filters (sleep schedule, cleanliness, university, move-in month, price, bedrooms, property type) applied only on tap of Apply | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-F7 | Roommate Profile View | Tapping a roommate card opens the full profile sheet; Contact button only shown to matched users | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ---
-
-## 4. Sprint 4 New Features
-
-> Requirement: Implement X new features in the app. These features must be different from the already implemented features in Sprint 2 and Sprint 3.
-
-### 4.1 New Features Summary
+## 4.1 New Features Summary 
 
 | ID | Feature | Owner | Platform | Description | Related requirement | Evidence |
 |---|---|---|---|---|---|---|
-| S4-NF1 | `Feature name` | `Team member` | `Platform` | `Description` | `Concurrency / Local Storage / Caching / Eventual Connectivity` | `Link` |
-| S4-NF2 | `Feature name` | `Team member` | `Platform` | `Description` | `Concurrency / Local Storage / Caching / Eventual Connectivity` | `Link` |
-
+| S4-NF1 | Like & Match System with Eventual Connectivity | Andy Ortiz | iOS | Likes are queued locally via SwiftData PendingLikeOp when offline and flushed automatically on network restore via NWPathMonitor | Eventual Connectivity + Local Storage | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-NF2 | In-App Chat with Polling Concurrency | Andy Ortiz | iOS | Chat polls for new messages every 3 seconds using a cancellable async Task; send is optimistic with local state rollback on failure | Concurrency | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-NF3 | Profile Editing with Offline Queue | Juan David Ortiz | iOS | Profile saves are persisted to CacheService when offline and flushed on reconnect via NWPathMonitor; dirty-state detection disables Save until a change is made | Eventual Connectivity + Local Storage | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-NF4 | Feed Filters with Local Filtering | Andy Ortiz | iOS | Draft/applied filter pattern; filters computed locally over cached feed data without additional network calls | Caching | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-NF5 | Lottie Match Animation | Andy Ortiz | iOS | Full-screen Lottie animation plays on mutual match detection; heart burst animation plays on like tap | — | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ---
 
-## 5. Sprint 4 New Views
-
-> Requirement: Implement X views in total. These views must be different from the ones implemented in Sprint 2. In total means that views in platform A plus platform B equal X.
+## 5. Sprint 4 New Views (iOS)
 
 | ID | View | Owner | Platform | Related functionality | Different from Sprint 2? | Evidence |
 |---|---|---|---|---|---|---|
-| S4-V1 | `View name` | `Team member` | `Platform` | `Functionality` | Yes | `Link or screenshot` |
-| S4-V2 | `View name` | `Team member` | `Platform` | `Functionality` | Yes | `Link or screenshot` |
-
-
+| S4-V1 | RoommateListView | Andy Ortiz | iOS | Roommate feed with like button, match overlay, and profile sheet | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-V2 | MatchAnimationScreen | Andy Ortiz | iOS | Full-screen Lottie match celebration shown on mutual like | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-V3 | ChatView | Andy Ortiz | iOS | Polling-based in-app messaging between matched students | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-V4 | MyProfileView | Juan David Ortiz | iOS | Editable student profile screen with lifestyle, housing, and bio sections | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-V5 | RoommateFilterSheet / ListingFilterSheet | Andy Ortiz | iOS | Bottom sheets for applying lifestyle and housing filters to the feed | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ---
 
-## 6. Business Questions by Sprint
-
-> Requirement: Specify the BQs for this sprint and differentiate which BQs correspond to Sprint 2, Sprint 3, and Sprint 4.
-
-
-
-### 6.1 Sprint 2 Business Questions
-
-| ID | Business Question | Type | Data used | Status | Evidence |
-|---|---|---|---|---|---|
-| S2-BQ1 | `Question` | `Type` | `Data` | `Implemented` | `Link` |
-| S2-BQ2 | `Question` | `Type` | `Data` | `Implemented` | `Link` |
-
-### 6.2 Sprint 3 Business Questions
-
-| ID | Business Question | Type | Data used | Status | Evidence |
-|---|---|---|---|---|---|
-| S3-BQ1 | `Question` | `Type` | `Data` | `Implemented` | `Link` |
-| S3-BQ2 | `Question` | `Type` | `Data` | `Implemented` | `Link` |
-
-### 6.3 Sprint 4 Business Questions
-
-> Requirement: Sprint 4 BQs must be different from the BQs from Sprint 2 and Sprint 3.
+## 6.3 Sprint 4 Business Questions (iOS)
 
 | ID | Business Question | Type | Data used | Owner | Status | Evidence |
 |---|---|---|---|---|---|---|
-| S4-BQ1 | `Question` | `Type` | `Data` | `Team member` | `Implemented` | `Link` |
-| S4-BQ2 | `Question` | `Type` | `Data` | `Team member` | `Implemented` | `Link` |
+| S4-BQ1 | What is the mutual match rate — i.e., what percentage of likes result in a mutual match? | Type 3 | likes, matches tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-BQ2 | What is the average time between a match being created and the first message being sent? | Type 2 | matches.created_at, messages.created_at | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-BQ3 | Which lifestyle tags are most common among users who successfully match? | Type* | lifestyle_profiles, matches | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-BQ4 | How many messages does the average matched pair exchange before the conversation goes silent (no messages for 7+ days)? | Type 3 | messages, conversations tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-BQ5 | What percentage of users who edit their profile after onboarding receive more likes in the following 7 days compared to the 7 days before? | Type* | users, likes, student_profiles, lifestyle_profiles | Juan David Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ---
 ## 7 Micro-Optimization Strategy
