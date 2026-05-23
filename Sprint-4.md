@@ -149,39 +149,28 @@
 | Metric | Before optimization result | Evidence |
 |---|---|---|
 | Authentication performance | Minor rendering spikes during registration and login transitions, but no crashes or critical frame drops were detected | [Flutter DevTools performance traces](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/dart_devtools_2026-05-21_13_42_03.034.json) |
-| Main navigation performance | Navigation remained stable overall, although some frame timing increases were observed during screen transitions | Flutter DevTools performance traces |
-| Memory usage during image uploads | Repeated memory peaks above 500 MB while loading 10 images sequentially during property creation | Memory chart screenshot |
-| Network behavior offline/online | Multiple failed requests and closed sockets were detected while the device was offline, followed by successful reconnection requests once internet access was restored | Network profiling screenshot |
+| Main navigation performance | Navigation remained stable overall, although some frame timing increases were observed during screen transitions | [Flutter DevTools performance traces](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/dart_devtools_2026-05-21_13_47_25.707.json) |
+| Memory usage during image uploads | Repeated memory peaks above 500 MB while loading 10 images sequentially during property creation | [Memory chart screenshot](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/Memory%20before.png) |
+| Network behavior offline/online | Multiple failed requests and closed sockets were detected while the device was offline, followed by successful reconnection requests once internet access was restored | [Network profiling screenshot](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/Network%20before.png) |
 
-### 7.1.4 Code Before Micro-Optimization
+### 7.1.4 Implemented Micro-Optimization
 
-```text
-Paste code snippet before optimization here.
-```
+`The implemented micro-optimization strategy focused on reducing unnecessary rebuilds, memory allocations, and rendering overhead across the Android app. To achieve this, const widgets were added wherever values were static, including const EdgeInsets, const SizedBox, const Duration, and predefined lists to avoid repeated object creation. Deprecated withOpacity() calls were replaced with withValues(alpha:) for better precision and cleaner rendering behavior. In the image upload flow, RepaintBoundary was applied to each photo item and CachedNetworkImage was configured with memCacheWidth and memCacheHeight to reduce RAM usage during image display. In list-heavy screens, ListView.builder was used instead of ListView to allow lazy creation of elements. The codebase was also optimized by removing unnecessary print() statements and unused imports, separating listeners into dedicated methods, adding mounted checks in asynchronous operations, using Future.microtask where post-frame callbacks were unnecessary, and applying unawaited() for background cache operations. These optimizations improved UI smoothness, reduced memory pressure, minimized unnecessary rebuilds, and increased application stability during image-heavy interactions and frequent state updates.`
 
-### 7.1.5 Implemented Micro-Optimization
-
-`Describe the implemented micro-optimization strategy here.`
-
-### 7.1.6 Code After Micro-Optimization
-
-```text
-Paste code snippet after optimization here.
-```
-
-### 7.1.7 Performance After Micro-Optimization
+### 7.1.5 Performance After Micro-Optimization
 
 | Metric | Before | After | Difference | Evidence |
 |---|---:|---:|---:|---|
-| `Metric 1` | `Value` | `Value` | `Difference` | `Screenshot / link` |
-| `Metric 2` | `Value` | `Value` | `Difference` | `Screenshot / link` |
-| `Metric 3` | `Value` | `Value` | `Difference` | `Screenshot / link` |
+| Authentication performance | Minor rendering spikes during login and registration transitions | Smoother transitions with fewer unnecessary rebuilds after applying const widgets and listener optimizations | Improved UI responsiveness | Flutter DevTools performance traces after optimization |
+| Memory usage during image uploads | Repeated memory peaks above 500 MB while loading 10 images sequentially | More stable memory behavior with lower RAM pressure after implementing CachedNetworkImage and RepaintBoundary | Reduced memory consumption and smoother image rendering | Memory chart after optimization |
+| Network behavior offline/online | Multiple failed requests and closed sockets detected during offline mode | Faster and more stable recovery after reconnection with improved async handling and background operations | Improved network stability and reconnection handling | Network profiling screenshot after optimization |
 
-### 7.1.8 Justification
+### 7.1.6 Justification
 
-`Explain why the optimization improves the app and how the profiling results support the improvement.`
+`The implemented optimizations improve the application by reducing unnecessary widget rebuilds, lowering memory allocations, and minimizing rendering overhead during intensive operations. The use of const widgets, lazy builders, and selective listeners reduced the number of unnecessary UI updates, improving responsiveness during authentication and navigation flows. Image-related optimizations such as CachedNetworkImage, RepaintBoundary, and controlled cache sizing reduced RAM consumption and stabilized memory behavior while uploading multiple images. Additionally, removing unnecessary print() statements, improving async handling, and optimizing background operations helped increase application stability during offline and reconnection scenarios. The profiling results support these improvements because the post-optimization traces show smoother rendering behavior, more stable memory usage patterns, and better recovery behavior after network interruptions.`
 
 ---
+
 ## 7.2 iOS
 
 > Requirement: Design, implement, and justify micro-optimization strategies within the app. First evaluate the performance using the profiling tool before the implementation, then implement the optimization, and finally use the profiling tool again to test the modified features.
