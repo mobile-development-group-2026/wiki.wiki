@@ -9,7 +9,7 @@
 ---
 
 ## 2. Value Proposition
-
+<details>
 
 
 ### 2.1 App Value Proposition
@@ -49,7 +49,7 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | User interactions | Likes sent, matches created, messages exchanged | Measure engagement quality and social loop health |
 | Profile data | Sleep schedule, cleanliness, lifestyle tags, university, budget | Drive compatibility matching and feed personalization |
 | Application data | Applications submitted, status, visit requests | Track the housing funnel from discovery to lease |
-
+</details>
 ---
 
 ## 3. Functionalities Implemented by Sprint
