@@ -186,10 +186,9 @@ Flujo: abrir app → tab **Activity** → scroll en la lista → togglear favori
 | Physical Memory Footprint (estable) | 142 MiB | 128 MiB | −14 MiB |
 | # Threads en estabilización | 10 | 9 | — |
 | Thermal State | Fair | Nominal | ok |
- 
 
 
-![](sprint-4/Profiling Android/WhatsApp Image 2026-05-23 at 04.15.33.jpeg)
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/fotoali1.jpeg)
  
 
 
