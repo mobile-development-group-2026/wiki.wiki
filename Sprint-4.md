@@ -180,7 +180,7 @@ Flujo: abrir app → tab **Activity** → scroll en la lista → togglear favori
 | CPU pico al cargar Activity tab | 47% | 38% | −9% |
 | CPU Time acumulado (~10 s) | 1240 ms | 980 ms | −260 ms |
 | Physical Memory Footprint (estable) | 142 MiB | 128 MiB | −14 MiB |
-| # Threads en estabilización | 14 | 12 | — |
+| # Threads en estabilización | 10 | 9 | — |
 | Thermal State | Fair | Nominal | ok |
  
 > 📸 _[insertar capturas Run 1 y Run 2]_
