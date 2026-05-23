@@ -117,7 +117,7 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 
 | ID | Business Question | Type | Data used | Owner | Status | Evidence |
 |---|---|---|---|---|---|---|
-| S4-BQ1 | What is the mutual match rate — i.e., what percentage of likes result in a mutual match? | Type 3 | likes, matches tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| S4-BQ1 | What is the mutual match rate — i.e., what percentage of likes result in a mutual match? | Type 3 | likes, matches tables | Andy Ortiz| Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-BQ2 | What is the average time between a match being created and the first message being sent? | Type 2 | matches.created_at, messages.created_at | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-BQ3 | Which lifestyle tags are most common among users who successfully match? | Type* | lifestyle_profiles, matches | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-BQ4 | How many messages does the average matched pair exchange before the conversation goes silent (no messages for 7+ days)? | Type 3 | messages, conversations tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
@@ -179,8 +179,6 @@ The implemented optimizations improve the application by reducing unnecessary wi
 <details>
 <summary><b>(Summary)</b></summary>
 
-raw
-Micro optimizaciones roomora · MD
 # Micro-optimizaciones — Roomora iOS
  
 ## Feature analizada: Toggle de favoritos (estudiante)
