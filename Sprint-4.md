@@ -189,7 +189,8 @@ Flujo: abrir app → tab **Activity** → scroll en la lista → togglear favori
 
 
 ![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/fotoali1.jpeg)
- 
+
+![](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/fotoali2.jpeg)
 
 
 ## Causas raíz
