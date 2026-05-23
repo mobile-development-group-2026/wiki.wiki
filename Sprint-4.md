@@ -20,13 +20,6 @@ Roomora connects university students seeking housing and roommates through a sin
 
 | Sprint | Feature | Description | How it supports the value proposition |
 |---|---|---|---|
-Sprint 2 | GPS Integration | Sends an in-app alert when a student is physically near a saved listing they haven't visited | Encourages spontaneous property visits, reducing the gap between digital browsing and real-world decision-making
-Sprint 2 | Listing Management & Publication | Landlords can create listings with rent, deposit, lease length, move-in date, photos and house rules | Ensures students have complete, structured information to make informed applications, replacing fragmented landlord communication
-Sprint 2 | Offline Browsing | Caches listings locally and queues user actions when connection is poor or unavailable | Ensures continuity of the housing search regardless of connectivity, critical for students browsing on the go
-Sprint 2 | Filter Relaxation | Suggests loosening specific filters when few matches are found | Prevents dead ends in the search experience and keeps students engaged without requiring manual trial and error
-Sprint 2 | Email/Password Authentication | Users register and log in with email and password, selecting a role (Student or Landlord) at signup | Establishes verified identity as the foundation of trust between students and landlords on the platform
-Sprint 2 | Map & Location Services | Displays all available listings as pins on a map with a tappable detail card | Gives students spatial context relative to campus, addressing the problem of evaluating neighborhood proximity across fragmented platforms
-| Sprint 3 | `Feature name` | `Description` | `Justification` |
 | Sprint 4 | Roommate Feed & Like System | Students browse roommate cards and like profiles; mutual likes create a match | Enables students to discover compatible roommates in a familiar, low-friction interaction model |
 | Sprint 4 | Match System | Mutual likes automatically create a match record stored server-side | Gives both users a verified signal of mutual interest before any contact is made |
 | Sprint 4 | In-App Chat | Matched students can message each other via a polling-based chat system | Removes the need to exchange personal contact info before trust is established |
@@ -162,172 +155,146 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 
 ## 7.2 iOS
 
-> Requirement: Design, implement, and justify micro-optimization strategies within the app. First evaluate the performance using the profiling tool before the implementation, then implement the optimization, and finally use the profiling tool again to test the modified features.
-
-
-### 7.2.1 Selected Feature or Functionality
-
-| Field | Description |
-|---|---|
-| Feature / Functionality | `Name` |
-| Platform | `Platform` |
-| Owner | `Team member` |
-| Optimization goal | `Goal` |
-
-### 7.2.2 Profiling Tool
-
-| Platform | Profiling tool used |
-|---|---|
-| Platform A | `Tool name` |
-| Platform B | `Tool name` |
-
-### 7.2.3 Performance Before Micro-Optimization
-
-| Metric | Before optimization result | Evidence |
-|---|---|---|
-| `Metric 1` | `Result` | `Screenshot / link` |
-| `Metric 2` | `Result` | `Screenshot / link` |
-| `Metric 3` | `Result` | `Screenshot / link` |
-
-### 7.2.4 Code Before Micro-Optimization
-
-```text
-Paste code snippet before optimization here.
-```
-
-### 7.2.5 Implemented Micro-Optimization
-
-`Describe the implemented micro-optimization strategy here.`
-
-### 7.2.6 Code After Micro-Optimization
-
-```text
-Paste code snippet after optimization here.
-```
-
-### 7.2.7 Performance After Micro-Optimization
-
-| Metric | Before | After | Difference | Evidence |
-|---|---:|---:|---:|---|
-| `Metric 1` | `Value` | `Value` | `Difference` | `Screenshot / link` |
-| `Metric 2` | `Value` | `Value` | `Difference` | `Screenshot / link` |
-| `Metric 3` | `Value` | `Value` | `Difference` | `Screenshot / link` |
-
-### 7.2.8 Justification
-
-`Explain why the optimization improves the app and how the profiling results support the improvement.`
-
----
-## 8. Eventual Connectivity Strategy
-
-> Requirement: Specify the eventual connectivity strategy or strategies.
-
+## 8. Eventual Connectivity Strategy (iOS)
 
 ### 8.1 Strategy Description
 
-`Describe the eventual connectivity strategy here.`
+Roomora implements eventual connectivity using a combination of SwiftData persistent queues, `CacheService` (UserDefaults-backed JSON serialization), and `NWPathMonitor` for network state observation. When an action fails due to no network, it is queued locally and replayed automatically when connectivity returns — without requiring user intervention.
 
 ### 8.2 Functionalities Covered
 
 | Functionality | Connectivity behavior | Evidence |
 |---|---|---|
-| `Functionality` | `Behavior when online/offline` | `Link or screenshot` |
-| `Functionality` | `Behavior when online/offline` | `Link or screenshot` |
+| Listing favorites | Toggle stored in SwiftData PendingFavoriteOp; replayed on reconnect; server state merged without overwriting pending ops | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Roommate likes | Like stored in SwiftData PendingLikeOp; card hidden immediately; flushed in order on reconnect | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Listing applications | Application stored in SwiftData PendingApplicationOp; synthetic pending card shown immediately; flushed on reconnect | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Profile edits | Pending save serialized to CacheService as PendingProfileSave; flushed on reconnect; "Saved locally" shown to user | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ### 8.3 Online Behavior
 
-`Describe what the app does when the device has connection.`
+API calls are made immediately. On success, local state is updated and any queued pending ops for that entity are cleared. The UI reflects server state after each successful operation.
 
 ### 8.4 Offline Behavior
 
-`Describe what the app does when the device has no connection.`
+Actions are applied optimistically to the UI immediately (card disappears, star fills, application card appears). The corresponding operation is persisted to SwiftData or CacheService. The user sees the result of their action without an error message, except for profile saves which show "Saved locally — will sync when back online."
 
 ### 8.5 Recovery Behavior
 
-`Describe what the app does when connection is restored.`
+`NWPathMonitor` fires on each connectivity change. When status becomes `.satisfied`, pending queues are flushed in chronological order. Each op is attempted sequentially; if one fails, the flush stops and retries next time connectivity is restored. For favorites, server state is merged back after flush to reconcile any conflicts.
 
 ---
 
-## 9. Local Storage Strategy
-
-> Requirement: Specify the local storage strategy or strategies.
-
+## 9. Local Storage Strategy (iOS)
 
 ### 9.1 Strategy Description
 
-`Describe the local storage strategy here.`
+Roomora uses two complementary local storage mechanisms: SwiftData for structured, persistent operation queues that survive app restarts, and CacheService (UserDefaults-backed JSON) for lightweight read-through caching of API responses and pending profile saves.
 
 ### 9.2 Stored Data
 
 | Data | Reason for storing it | Storage mechanism | Update rule | Evidence |
 |---|---|---|---|---|
-| `Data` | `Reason` | `Mechanism` | `Rule` | `Link` |
-| `Data` | `Reason` | `Mechanism` | `Rule` | `Link` |
+| SavedListing | Favorites must render offline without network | SwiftData | Replaced on server sync; pending adds/removes preserved | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| PendingFavoriteOp | Queue offline favorite toggles for later sync | SwiftData | Deleted on successful server sync | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| PendingLikeOp | Queue offline likes for later sync | SwiftData | Deleted on successful server sync | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| PendingApplicationOp | Queue offline applications for later sync | SwiftData | Deleted on successful server sync or 4xx rejection | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Listings cache | Feed available immediately on app launch | CacheService (UserDefaults) | Overwritten on each successful fetch | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Applications cache | Applications visible offline | CacheService (UserDefaults) | Overwritten on each successful fetch | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| PendingProfileSave | Queue offline profile edits | CacheService (UserDefaults) | Cleared on successful server push | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Geocoordinate cache | Avoid re-geocoding the same listing address | CacheService (UserDefaults) | Persistent; keyed by listing ID; never evicted | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ### 9.3 Related Functionalities
 
 | Functionality | Local storage usage |
 |---|---|
-| `Functionality` | `Usage` |
-| `Functionality` | `Usage` |
+| Listing feed | CacheService pre-populates feed on launch before network responds |
+| Favorites | SwiftData SavedListing enables offline rendering; PendingFavoriteOp queues failed toggles |
+| Roommate likes | PendingLikeOp queues failed likes; liked IDs cached to filter feed on launch |
+| Applications | PendingApplicationOp queues failed submissions; synthetic cards shown immediately |
+| Profile editing | PendingProfileSave queues failed saves; flushed on reconnect |
+| Map view | Geocoordinate cache avoids redundant CLGeocoder calls per listing |
 
 ---
 
-## 10. Multi-threading / Concurrency Strategy
-
-> Requirement: Specify the multi-threading strategy or strategies. If selected as the required strategy, at least one new feature must implement it per mobile app, and this functionality must exist in both platforms.
-
+## 10. Multi-threading / Concurrency Strategy (iOS)
 
 ### 10.1 Strategy Description
 
-`Describe the multi-threading or concurrency strategy here.`
+Roomora uses Swift's structured concurrency (`async/await`, `Task`, `async let`) throughout. All network calls are `async throws` functions called from `@MainActor`-isolated ViewModels. Background work (image prefetch, pending op flush, chat polling) runs in detached `Task` instances and publishes results back to the main actor. `NWPathMonitor` callbacks are dispatched to a background queue and bridged back to `@MainActor` via `Task { @MainActor in }`.
 
 ### 10.2 Related Functionalities
 
 | Functionality | Platform | Concurrency mechanism | Evidence |
 |---|---|---|---|
-| `Functionality` | `Platform` | `Mechanism` | `Link` |
-| `Functionality` | `Platform` | `Mechanism` | `Link` |
+| Chat polling | iOS | Cancellable `Task` loop sleeping 3 seconds between polls; cancelled on view dismiss via `vm.stop()` | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Feed load | iOS | `async let` parallel fetch of listings, roommates, applications, favorites, and matches | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Pending op flush | iOS | `NWPathMonitor` background callback → `Task { @MainActor }` → sequential async flush | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Image prefetch | iOS | `Task` launched from `loadListings` prefetches cover photo URLs concurrently | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Proximity geocoding | iOS | `Task` in `configure(with:)` geocodes each listing address concurrently via `GeocodingService` | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ### 10.3 Code Evidence
 
-```text
-Paste code snippet showing the concurrency or asynchronous strategy here.
+```swift
+// Parallel feed load — all 5 requests fire simultaneously
+.task {
+    async let listings: () = vm.loadListings()
+    async let applications: () = vm.loadMyApplications()
+    async let favorites: () = vm.loadFavorites()
+    async let roommates: () = roommateVM.loadRoommates()
+    async let matches: () = vm.loadMatches()
+    _ = await (listings, applications, favorites, roommates, matches)
+}
+
+// Chat polling — cancellable background task
+private func startPolling(clerk: Clerk) {
+    pollingTask?.cancel()
+    pollingTask = Task {
+        while !Task.isCancelled {
+            try? await Task.sleep(for: .seconds(3))
+            guard !Task.isCancelled, let conversationId else { continue }
+            let fresh = try await APIClient.shared.fetchMessages(
+                clerk: clerk, conversationId: conversationId, after: messages.last?.id
+            )
+            if !fresh.isEmpty { messages.append(contentsOf: fresh) }
+        }
+    }
+}
 ```
 
 ### 10.4 Justification
 
-`Explain why this strategy avoids blocking the app and improves responsiveness.`
+Using `async let` for parallel feed loading reduces startup time proportionally to the number of independent requests — 5 sequential requests at ~300ms each would take ~1.5s; in parallel they complete in ~300ms total. The chat polling task is cancellable and self-contained, preventing resource leaks when the chat sheet is dismissed. All UI mutations are confined to `@MainActor`, eliminating data races without explicit locking.
 
 ---
 
-## 11. Caching Strategy
-
-> Requirement: Specify the caching strategy or strategies.
+## 11. Caching Strategy (iOS)
 
 ### 11.1 Strategy Description
 
-`Describe the caching strategy here.`
+Roomora uses a two-layer cache: an in-memory `ImageMemoryCache` (NSCache-backed) for decoded `UIImage` objects, and a disk-backed `CacheService` (UserDefaults JSON) for API response data. The image cache enables instant rendering of previously loaded avatars and listing photos. The data cache pre-populates feeds on app launch before the network responds.
 
 ### 11.2 Cached Data
 
 | Data | Reason for caching | Cache duration or invalidation rule | Evidence |
 |---|---|---|---|
-| `Data` | `Reason` | `Rule` | `Link` |
-| `Data` | `Reason` | `Rule` | `Link` |
+| Listing cover photos and avatars | Avoid redundant network decodes on scroll and re-entry | In-memory (NSCache); evicted under memory pressure automatically | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Listings API response | Feed available instantly on app launch | UserDefaults JSON; overwritten on each successful fetch; capped at 50 items | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Applications API response | Applications visible on Activity tab without waiting | UserDefaults JSON; overwritten on each successful fetch | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Liked user IDs | Filter already-liked roommates from feed on launch | UserDefaults JSON; updated after each successful like | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+| Geocoordinates | Avoid repeated CLGeocoder calls for same listing | UserDefaults JSON; keyed by listing ID; persistent | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 
 ### 11.3 Related Functionalities
 
 | Functionality | Cache usage |
 |---|---|
-| `Functionality` | `Usage` |
-| `Functionality` | `Usage` |
+| Listing feed | Data cache pre-populates on launch; image cache renders photos instantly on scroll |
+| Roommate feed | Liked IDs cache filters feed before network responds; avatar image cache avoids re-decode |
+| Map view | Geocoordinate cache serves coordinates instantly for previously loaded listings |
+| Favorites | SavedListing in SwiftData serves full listing JSON offline |
 
 ### 11.4 Justification
 
-`Explain how caching improves the app.`
-
----
+The two-layer approach separates concerns: NSCache handles image lifecycle automatically under memory pressure (OS evicts when needed), while UserDefaults JSON provides explicit control over data freshness with simple overwrite-on-fetch semantics. Prefetching listing cover photo URLs during `loadListings` means images are in memory before the user scrolls to them, eliminating the common blank-then-pop visual artifact. The geocoordinate cache is persistent because addresses rarely change and CLGeocoder has rate limits — caching indefinitely is the correct policy here.
 
 # Ethics Video
 [Team's Ethics Video for Sprint 4](https://youtu.be/40s-6bN6qf8?si=hZG2no7t4diw7hLT)
