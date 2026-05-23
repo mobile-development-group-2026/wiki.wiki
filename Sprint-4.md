@@ -102,7 +102,7 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 </details>
 
 
-## 6. Sprint 4 Business Questions (iOS)
+## 6. Sprint 4 Business Questions 
 <details>
 <summary><b>(Summary)</b></summary>
 | ID | Business Question | Type | Data used | Owner | Status | Evidence |
@@ -415,7 +415,7 @@ Using async let for parallel feed loading reduces startup time proportionally to
 </details>
 
 
-## 11. Caching Strategy (iOS)
+## 11. Caching Strategy
 <details>
 <summary><b>(Summary)</b></summary>
 ### 11.1 Strategy Description
