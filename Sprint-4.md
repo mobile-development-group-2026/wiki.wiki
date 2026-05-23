@@ -148,7 +148,7 @@
 
 | Metric | Before optimization result | Evidence |
 |---|---|---|
-| Authentication performance | Minor rendering spikes during registration and login transitions, but no crashes or critical frame drops were detected | (Flutter DevTools performance traces)[https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/dart_devtools_2026-05-21_13_42_03.034.json] |
+| Authentication performance | Minor rendering spikes during registration and login transitions, but no crashes or critical frame drops were detected | [Flutter DevTools performance traces](https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/dart_devtools_2026-05-21_13_42_03.034.json) |
 | Main navigation performance | Navigation remained stable overall, although some frame timing increases were observed during screen transitions | Flutter DevTools performance traces |
 | Memory usage during image uploads | Repeated memory peaks above 500 MB while loading 10 images sequentially during property creation | Memory chart screenshot |
 | Network behavior offline/online | Multiple failed requests and closed sockets were detected while the device was offline, followed by successful reconnection requests once internet access was restored | Network profiling screenshot |
