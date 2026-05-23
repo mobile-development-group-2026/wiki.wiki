@@ -134,25 +134,24 @@
 
 | Field | Description |
 |---|---|
-| Feature / Functionality | `Name` |
-| Platform | `Platform` |
-| Owner | `Team member` |
-| Optimization goal | `Goal` |
+| Feature / Functionality | Registration and login flow, main page navigation, property creation with 10 sequential image uploads, and offline/online network recovery |
+| Platform | Android |
+| Optimization goal | Evaluate performance, memory usage, rendering behavior, and network stability before implementing optimizations |
 
 ### 7.1.2 Profiling Tool
 
 | Platform | Profiling tool used |
 |---|---|
-| Platform A | `Tool name` |
-| Platform B | `Tool name` |
+| Android | Flutter DevTools (Performance, Memory, and Network profiling) |
 
 ### 7.1.3 Performance Before Micro-Optimization
 
 | Metric | Before optimization result | Evidence |
 |---|---|---|
-| `Metric 1` | `Result` | `Screenshot / link` |
-| `Metric 2` | `Result` | `Screenshot / link` |
-| `Metric 3` | `Result` | `Screenshot / link` |
+| Authentication performance | Minor rendering spikes during registration and login transitions, but no crashes or critical frame drops were detected | (Flutter DevTools performance traces)[https://github.com/mobile-development-group-2026/wiki/blob/main/sprint-4/Profiling%20Android/dart_devtools_2026-05-21_13_42_03.034.json] |
+| Main navigation performance | Navigation remained stable overall, although some frame timing increases were observed during screen transitions | Flutter DevTools performance traces |
+| Memory usage during image uploads | Repeated memory peaks above 500 MB while loading 10 images sequentially during property creation | Memory chart screenshot |
+| Network behavior offline/online | Multiple failed requests and closed sockets were detected while the device was offline, followed by successful reconnection requests once internet access was restored | Network profiling screenshot |
 
 ### 7.1.4 Code Before Micro-Optimization
 
