@@ -65,7 +65,7 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 
 | ID | Functionality | Description | Platform | Status | Evidence |
 |---|---|---|---|---|---|
-| S4-F1 | Roommate Feed | Students browse roommate cards filtered by housing situation; havePlace users see needPlace students and vice versa | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo] (https://github.com/mobile-development-group-2026/flutter)|
+| S4-F1 | Roommate Feed | Students browse roommate cards filtered by housing situation; havePlace users see needPlace students and vice versa | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-F2 | Like & Match System | Heart button on roommate card queues a like with offline support; mutual likes trigger a match and a Lottie match animation | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-F3 | Activity Tab — Matches & Applications | Unified activity screen showing matches for all users and applications for needPlace users | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-F4 | In-App Chat | Matched students can open a chat sheet from the match card; messages polled every 3 seconds with optimistic send | iOS | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
