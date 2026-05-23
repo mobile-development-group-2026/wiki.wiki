@@ -57,8 +57,8 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 ---
 
 ## 3. Functionalities Implemented by Sprint
-
-> Requirement: List all the features delivered in this sprint, including those already implemented in Sprint 2, and differentiate which functionalities correspond to Sprint 2, Sprint 3, and Sprint 4.
+<details>
+<summary><b>(Summary)</b></summary>
 
 
 ## 3.1 Sprint 4 Functionalities 
@@ -72,10 +72,11 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-F5 | Profile Editing | Students can edit all onboarding preferences (profile, lifestyle, situation) from the Profile tab with dirty-state detection and offline queue | iOS / Android | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-F6 | Feed Filters | Roommate and listing feeds support local filters (sleep schedule, cleanliness, university, move-in month, price, bedrooms, property type) applied only on tap of Apply | iOS / Android | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-F7 | Roommate Profile View | Tapping a roommate card opens the full profile sheet; Contact button only shown to matched users | iOS / Android| Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
-
+</details>
 ---
-## 4.1 New Features Summary 
-
+## 4. New Features Summary 
+<details>
+<summary><b>(Summary)</b></summary>
 | ID | Feature | Owner | Platform | Description | Related requirement | Evidence |
 |---|---|---|---|---|---|---|
 | S4-NF1 | Like & Match System with Eventual Connectivity | Andy Ortiz | iOS | Likes are queued locally via SwiftData PendingLikeOp when offline and flushed automatically on network restore via NWPathMonitor | Eventual Connectivity + Local Storage | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
@@ -83,11 +84,12 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-NF3 | Profile Editing with Offline Queue | Juan David Ortiz / Esteban Quiroga | iOS / Android | Profile saves are persisted to CacheService when offline and flushed on reconnect via NWPathMonitor; dirty-state detection disables Save until a change is made | Eventual Connectivity + Local Storage | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-NF4 | Feed Filters with Local Filtering | Andy Ortiz / Nicole Martinez| iOS / Android| Draft/applied filter pattern; filters computed locally over cached feed data without additional network calls | Caching | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-NF5 | Lottie Match Animation | Andy Ortiz | iOS | Full-screen Lottie animation plays on mutual match detection; heart burst animation plays on like tap | — | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
-
+</details>
 ---
 
 ## 5. Sprint 4 New Views
-
+<details>
+<summary><b>(Summary)</b></summary>
 | ID | View | Owner | Platform | Related functionality | Different from Sprint 2? | Evidence |
 |---|---|---|---|---|---|---|
 | S4-V1 | RoommateListView | Andy Ortiz / Esteban Quiroga| iOS / Android | Roommate feed with like button, match overlay, and profile sheet | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
@@ -95,11 +97,12 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-V3 | ChatView | Andy Ortiz | iOS | Polling-based in-app messaging between matched students | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-V4 | MyProfileView | Juan David Ortiz / Nicole Martinez| iOS / Android | Editable student profile screen with lifestyle, housing, and bio sections | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) / [Android repo](https://github.com/mobile-development-group-2026/flutter)|
 | S4-V5 | RoommateFilterSheet / ListingFilterSheet | Andy Ortiz | iOS | Bottom sheets for applying lifestyle and housing filters to the feed | Yes | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
-
+</details>
 ---
 
-## 6.3 Sprint 4 Business Questions (iOS)
-
+## 6. Sprint 4 Business Questions (iOS)
+<details>
+<summary><b>(Summary)</b></summary>
 | ID | Business Question | Type | Data used | Owner | Status | Evidence |
 |---|---|---|---|---|---|---|
 | S4-BQ1 | What is the mutual match rate — i.e., what percentage of likes result in a mutual match? | Type 3 | likes, matches tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
@@ -107,11 +110,12 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-BQ3 | Which lifestyle tags are most common among users who successfully match? | Type* | lifestyle_profiles, matches | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-BQ4 | How many messages does the average matched pair exchange before the conversation goes silent (no messages for 7+ days)? | Type 3 | messages, conversations tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-BQ5 | What percentage of users who edit their profile after onboarding receive more likes in the following 7 days compared to the 7 days before? | Type* | users, likes, student_profiles, lifestyle_profiles | Juan David Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
-
+</details>
 ---
 ## 7 Micro-Optimization Strategy
 ## 7.1 Android
-
+<details>
+<summary><b>(Summary)</b></summary>
 > Requirement: Design, implement, and justify micro-optimization strategies within the app. First evaluate the performance using the profiling tool before the implementation, then implement the optimization, and finally use the profiling tool again to test the modified features.
 
 
@@ -154,11 +158,12 @@ The implemented micro-optimization strategy focused on reducing unnecessary rebu
 ### 7.1.6 Justification
 
 The implemented optimizations improve the application by reducing unnecessary widget rebuilds, lowering memory allocations, and minimizing rendering overhead during intensive operations. The use of const widgets, lazy builders, RepaintBoundary, and selective listeners reduced the number of unnecessary UI updates, improving responsiveness during authentication, navigation, and home scrolling interactions. Image-related optimizations such as CachedNetworkImage and controlled cache sizing reduced RAM consumption and stabilized memory behavior while uploading multiple images. Additionally, removing unnecessary print() statements, improving async handling, and optimizing background operations helped increase application stability during offline and reconnection scenarios. The profiling results support these improvements because the post-optimization traces show smoother scrolling behavior, more stable memory usage patterns, reduced rendering spikes, and better recovery behavior after network interruptions.
-
+</details>
 ---
 
 ## 7.2 iOS
-
+<details>
+<summary><b>(Summary)</b></summary>
 
 raw
 Micro optimizaciones roomora · MD
@@ -291,10 +296,11 @@ for op in pendingOps {
 - Thermal State se mantuvo en **Nominal** durante toda la grabación de Run 2.
 - La memoria se estabilizó más rápido → menos objetos de vida corta gestionados por ARC.
 - La reducción de CPU Time es consistente con eliminar las inicializaciones repetidas de `DateFormatter`.
+</details>
 
-
-## 8. Eventual Connectivity Strategy (iOS)
-
+## 8. Eventual Connectivity Strategy 
+<details>
+<summary><b>(Summary)</b></summary>
 ### 8.1 Strategy Description
 
 Roomora implements eventual connectivity using a combination of SwiftData persistent queues, `CacheService` (UserDefaults-backed JSON serialization), and `NWPathMonitor` for network state observation. When an action fails due to no network, it is queued locally and replayed automatically when connectivity returns — without requiring user intervention.
@@ -319,11 +325,12 @@ Actions are applied optimistically to the UI immediately (card disappears, star 
 ### 8.5 Recovery Behavior
 
 `NWPathMonitor` fires on each connectivity change. When status becomes `.satisfied`, pending queues are flushed in chronological order. Each op is attempted sequentially; if one fails, the flush stops and retries next time connectivity is restored. For favorites, server state is merged back after flush to reconcile any conflicts.
-
+</details>
 ---
 
-## 9. Local Storage Strategy (iOS)
-
+## 9. Local Storage Strategy 
+<details>
+<summary><b>(Summary)</b></summary>
 ### 9.1 Strategy Description
 
 Roomora uses two complementary local storage mechanisms: SwiftData for structured, persistent operation queues that survive app restarts, and CacheService (UserDefaults-backed JSON) for lightweight read-through caching of API responses and pending profile saves.
@@ -351,11 +358,12 @@ Roomora uses two complementary local storage mechanisms: SwiftData for structure
 | Applications | PendingApplicationOp queues failed submissions; synthetic cards shown immediately |
 | Profile editing | PendingProfileSave queues failed saves; flushed on reconnect |
 | Map view | Geocoordinate cache avoids redundant CLGeocoder calls per listing |
-
+</details>
 ---
 
-## 10. Multi-threading / Concurrency Strategy (iOS)
-
+## 10. Multi-threading / Concurrency Strategy 
+<details>
+<summary><b>(Summary)</b></summary>
 ### 10.1 Strategy Description
 
 Roomora uses Swift's structured concurrency (`async/await`, `Task`, `async let`) throughout. All network calls are `async throws` functions called from `@MainActor`-isolated ViewModels. Background work (image prefetch, pending op flush, chat polling) runs in detached `Task` instances and publishes results back to the main actor. `NWPathMonitor` callbacks are dispatched to a background queue and bridged back to `@MainActor` via `Task { @MainActor in }`.
@@ -402,11 +410,12 @@ private func startPolling(clerk: Clerk) {
 ### 10.4 Justification
 
 Using async let for parallel feed loading reduces startup time proportionally to the number of independent requests, 5 sequential requests at ~300ms each would take ~1.5s, in parallel they complete in ~300ms total. The chat polling task is cancellable and self-contained, preventing resource leaks when the chat sheet is dismissed. All UI mutations are confined to @MainActor, eliminating data races without explicit locking.
-
+</details>
 ---
 
 ## 11. Caching Strategy (iOS)
-
+<details>
+<summary><b>(Summary)</b></summary>
 ### 11.1 Strategy Description
 
 Roomora uses a two-layer cache: an in-memory ImageMemoryCache (NSCache-backed) for decoded `UIImage` objects, and a disk-backed `CacheService` (UserDefaults JSON) for API response data. The image cache enables instant rendering of previously loaded avatars and listing photos. The data cache pre-populates feeds on app launch before the network responds.
@@ -433,6 +442,8 @@ Roomora uses a two-layer cache: an in-memory ImageMemoryCache (NSCache-backed) f
 ### 11.4 Justification
 
 The two-layer approach separates concerns: NSCache handles image lifecycle automatically under memory pressure, while UserDefaults JSON provides explicit control over data freshness with simple overwrite-on-fetch semantics. Prefetching listing cover photo URLs during loadListings means images are in memory before the user scrolls to them, eliminating the common blank-then-pop visual artifact. The geocoordinate cache is persistent because addresses rarely change and CLGeocoder has rate limits, caching indefinitely is the correct policy here.
+</details>
+
 
 # Ethics Video
 [Team's Ethics Video for Sprint 4](https://youtu.be/40s-6bN6qf8?si=hZG2no7t4diw7hLT)
