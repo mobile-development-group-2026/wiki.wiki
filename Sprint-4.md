@@ -113,6 +113,8 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 ## 6. Sprint 4 Business Questions 
 <details>
 <summary><b>(Summary)</b></summary>
+
+
 | ID | Business Question | Type | Data used | Owner | Status | Evidence |
 |---|---|---|---|---|---|---|
 | S4-BQ1 | What is the mutual match rate — i.e., what percentage of likes result in a mutual match? | Type 3 | likes, matches tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
@@ -120,6 +122,8 @@ Roomora operates on a freemium model. Core features — browsing, liking, matchi
 | S4-BQ3 | Which lifestyle tags are most common among users who successfully match? | Type* | lifestyle_profiles, matches | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-BQ4 | How many messages does the average matched pair exchange before the conversation goes silent (no messages for 7+ days)? | Type 3 | messages, conversations tables | Andy Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
 | S4-BQ5 | What percentage of users who edit their profile after onboarding receive more likes in the following 7 days compared to the 7 days before? | Type* | users, likes, student_profiles, lifestyle_profiles | Juan David Ortiz | Implemented | [iOS Repo](https://github.com/mobile-development-group-2026/swift) |
+
+
 </details>
 
 ## 7 Micro-Optimization Strategy
